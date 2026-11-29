@@ -2,6 +2,8 @@
 
 **날짜** 2026-11-29 · **태그** `#agent` `#herdr` `#Orca` `#오케스트레이션` `#Hermes` `#ClaudeCode` `#MCP` `#OracleCloud` `#control-room` `#tmux`
 
+**한 줄** herdr = tmux의 에이전트 특화판(Rust 단일 바이너리, blocked/done 자동 감지), Orca = Electron 관제 앱 — 기능 중복 70%·상호보완이라 1차는 herdr만 도입 · **읽을 때** 에이전트 병렬 작업대를 무엇부터 도입할지 정할 때
+
 ## 원본 질문 & 맥락
 
 한 세션에서 이어서 물었다(텍스트만, 캡처 없음). 질문 순서와 요지:

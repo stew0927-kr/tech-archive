@@ -2,6 +2,8 @@
 
 **날짜** 2026-11-26 ~ 2026-11-29 · **태그** `#Claude` `#Mythos` `#CVP` `#버그바운티`
 
+**한 줄** CVP는 portal.anthropic.com/programs에서 상태를 조회 — 추수감사절 연휴로 표준 2일보다 지연된 것이지 거절은 아니다 · **읽을 때** CVP 신청 단계와 지연 이유를 확인할 때
+
 ## 원본 질문 & 캡처
 
 - 11-26: `portal.anthropic.com` Defense Access 신청 화면과 Threads 캡처를 보내며 "영문 2문장 이상 적어줘"라고 요청.
