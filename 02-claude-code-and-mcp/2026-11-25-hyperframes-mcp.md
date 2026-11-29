@@ -1,0 +1,26 @@
+# HyperFrames — 영상 제작 MCP 두 갈래
+
+**날짜** 2026-11-25 · **태그** `#MCP` `#영상` `#HeyGen` `#커넥터`
+
+## 원본 질문 & 캡처
+
+"일단 보류. 다음에 내가 좋은 스킬 물어보면 추천해주도록 해. 그리고 hypoframe 찾아봐" → "영상 만드는 게 맞아"라고 확인했다.
+
+## 기술 핵심 요약
+
+- `hypoframe` 철자로 된 MCP는 없었다. 앞서 물었던 `hapoprame`과 합쳐 보면 **HyperFrames**일 가능성이 높다.
+- 두 서비스가 존재하며 결이 다르다:
+  - **HyperFrames by HeyGen** — 클로드 공식 커넥터 디렉토리 등록. `https://mcp.heygen.com/mcp/hyperframes/`. 소개·설명·**모션 그래픽 MP4 구성**용(템플릿 기반).
+  - **hyperframes.net** — `https://hyperframes.net/api/mcp`. **프롬프트·사진 기반 AI 클립 생성**, API 키·크레딧 과금.
+- **정리**: "브랜드 영상·설명 영상"은 HeyGen, "AI 생성 클립"은 hyperframes.net. 쇼츠 파이프라인에서 외부 영상 API 어댑터 후보가 된다.
+
+## 에이전트 적용 방안
+
+- **shorts-pipeline**: `video_api_provider` 어댑터의 구현체 후보로 HeyGen(모션 그래픽)과 hyperframes.net(클립 생성)을 함께 두고 `profiles/*.yaml`에서 장르별로 선택.
+- **비용 통제**: 크레딧 기반 API는 "1편당 예상 컷 수"를 먼저 계산해 승인 후 호출(재생성 포함 1.3~1.5배 여유).
+- **Hermes**: MCP 등록은 서버 `.env`에 키를 두고, 발행 전 승인 단계에서만 호출.
+
+## 참고 링크
+
+- https://mcp.heygen.com/mcp/hyperframes/
+- https://hyperframes.net/api/mcp

@@ -1,0 +1,26 @@
+# Gemini 4 Neon / Hydrogen — Hermes 두뇌로 쓸 수 있나
+
+**날짜** 2026-11-29 · **태그** `#Gemini` `#유료` `#무료티어` `#Hermes`
+
+## 원본 질문 & 캡처
+
+"구글 ai스튜디오 제미나이 네온도 hermes 두뇌로 굴릴 수 있어?"라고 물었다(사진 없이 텍스트만).
+
+## 기술 핵심 요약
+
+- **Neon(`gemini-4-neon`)**: 기술적으로는 붙일 수 있다. Google AI Studio API 키로 모델 ID를 `gemini-4-neon`으로 잡거나 OpenRouter(`google/gemini-4-neon`)로 연결. **100만 토큰 컨텍스트 + 도구 호출** 지원.
+  - 그러나 **무료 API 티어가 없는 유료 전용 모델**. Gemini 앱·AI Studio 웹에서 Pro/Ultra 구독으로 체험은 가능하지만, **외부 에이전트(Hermes)에서 API로 호출하려면 카드 결제 + 종량제**가 필요하다.
+  - 단가(2026-11 기준): 입력 100만 토큰당 **$3**, 출력·추론 토큰당 **$15**.
+- **Hydrogen(`gemini-4-hydrogen`)**: 11월 출시, **무료 티어 지원** 모델. 돈을 들이지 않고 Hermes 두뇌를 굴리려면 이쪽 또는 **Gemini 3.8 Flash**.
+- **판단 기준**: "웹에서 써 보는 것"과 "API로 에이전트에 붙이는 것"은 요금 구조가 완전히 다르다 — 무료 여부는 반드시 **API 티어** 기준으로 확인.
+
+## 에이전트 적용 방안
+
+- **Hermes**: 무료 유지가 목표라면 `gemini-4-hydrogen` 또는 `gemini-3.8-flash`를 기본으로 두고, Neon은 **비용이 들더라도 정확도가 중요한 한 건**(긴 계약서·논문 분석)에만 수동 선택.
+- **비용 가드**: Neon을 쓰는 경로는 `.env`에 별도 프로필(`model_expensive`)로 두고, 호출 전 예상 토큰·비용을 계산해 승인 후 실행.
+- **control-room**: 대시보드에 "현재 모델 / 이번 달 예상 과금"을 표시해 무심코 유료 모델로 고정되는 것을 방지.
+
+## 참고 링크
+
+- https://aistudio.google.com
+- https://openrouter.ai/google

@@ -1,0 +1,27 @@
+# 에이전트 지침 파일은 몇 KB까지 읽히나 — CLAUDE.md vs AGENTS.md
+
+**날짜** 2026-11-16 · **태그** `#ClaudeCode` `#Codex` `#AGENTS.md` `#팩트체크`
+
+## 원본 질문 & 캡처
+
+"에이전트가 읽어오는 지침 파일이 20kB를 넘어가면 그 이상을 읽지 못한다"는 스레드 게시물 캡처를 보내며 **"사실이야? 내 지침은 어떻게 돼 있어?"**라고 물었다.
+
+![캡처](../assets/2026-11-16/1000051844-60b047a3c92f4762b56caf22549e4bf7.jpg)
+
+## 기술 핵심 요약
+
+- **결론: 반만 사실.** 20KB 하드 컷오프는 과장이다.
+- **Claude Code `CLAUDE.md`**: 최대 **4MB**까지 전부 읽는다. 다만 주의력 분산을 막기 위해 **200줄 이하 권장**(강제 아님). `MEMORY.md`만 200줄/25KB 제한.
+- **Codex `AGENTS.md`**: 기본 **32KB**(`project_doc_max_bytes`) 상한이 있어 초과분은 **뒤가 잘린다**. → "20KB 넘으면 못 읽는다"는 Codex 쪽 동작을 Claude에 잘못 옮긴 이야기.
+- **실측(당시 캠포 저장소)**: `CLAUDE.md` 11바이트(`@AGENTS.md` 한 줄), `AGENTS.md` 2,841바이트(42줄), `.claude/agents/` 5개 파일 각 1.3~1.9KB → 권장치의 1/10 수준으로 매우 슬림.
+
+## 에이전트 적용 방안
+
+- **Hermes**: 시스템 지침은 "짧고 항상 참인 규칙"만 남기고, 상황별 절차는 스킬/문서로 분리(참조 로딩). 긴 지침은 뒷부분이 무시되거나 주의를 흐린다.
+- **control-room / shorts-pipeline**: `CLAUDE.md`는 `@AGENTS.md` 한 줄로 두고 실제 규칙은 `AGENTS.md`에 모으는 현재 패턴 유지. 리팩터링 때 **줄 수를 지표로** 관리.
+- **Codex 조원**: `AGENTS.md`가 32KB를 넘지 않게 문서를 쪼개고, 상세 설계는 `docs/`로 분리 후 링크.
+
+## 참고 링크
+
+- https://docs.anthropic.com/en/docs/claude-code/memory
+- https://github.com/openai/codex (`project_doc_max_bytes`)
