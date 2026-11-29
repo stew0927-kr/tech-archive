@@ -70,3 +70,4 @@
 - https://aistudio.google.com
 - https://console.groq.com
 - https://github.com/StablyAI/orca
+- 대안 작업대·1차 전략: [`herdr · Orca 비교와 1차 전략`](2026-11-29-herdr-and-orca-strategy.md) — 서버·구독제 CLI 오케스트레이션 구조와 "1차는 `herdr`만" 결정
