@@ -22,5 +22,6 @@
 
 ## 참고 링크
 
+- 같은 날 이어진 설계 논의: [`Gemini 4 Neon 대시보드 오케스트레이터 설계 (Orca/agy + Groq 라우터)`](../01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) — 종량제 대신 구독 세션(`agy`/Orca) 활용
 - https://aistudio.google.com
 - https://openrouter.ai/google

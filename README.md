@@ -14,13 +14,13 @@
 | 항목 | 값 |
 |---|---|
 | 기간 | 2026-11-11 ~ 2026-11-29 |
-| 문서 수 | **41** |
+| 문서 수 | **42** |
 | 카테고리 | 6개 |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
 ## 카테고리
 
-- [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱 (9개)
+- [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱 (10개)
 - [`02-claude-code-and-mcp/`](02-claude-code-and-mcp/) **Claude Code & MCP** — 클로드 코드 모드·CLI·스킬·플러그인·Mod, MCP 커넥터, Duet/Mythos (13개)
 - [`03-models-and-apis/`](03-models-and-apis/) **모델 & API** — 무료 LLM 비교, Gemini 4 계열, Hermes 다중 모델/폴백 (2개)
 - [`04-video-and-content-ai/`](04-video-and-content-ai/) **영상·콘텐츠 AI** — Higgsfield·OpenDesign·Isom Studio·papercraft 쇼츠 파이프라인 (4개)
@@ -40,6 +40,7 @@
 | 2026-11-29 | [aside-discord-remote](01-agents-and-orchestration/2026-11-29-aside-discord-remote.md) | Aside + 디스코드 vs Claude 리모트 컨트롤 | ✅ 2장 |
 | 2026-11-29 | [agent-office-ui](01-agents-and-orchestration/2026-11-29-agent-office-ui.md) | 가상 오피스 UI — 서브에이전트를 눈으로 보는 스킬 | ✅ |
 | 2026-11-29 | [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) | Hermes 훅 하네스 — 프롬프트 말고 코드로 강제하기 | — |
+| 2026-11-29 | [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) | Neon을 대시보드 오케스트레이터로 — agy/Orca 세션 + Groq 라우터 | — |
 
 ## Claude Code & MCP (02-claude-code-and-mcp)
 
