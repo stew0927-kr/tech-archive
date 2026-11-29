@@ -14,13 +14,13 @@
 | 항목 | 값 |
 |---|---|
 | 기간 | 2026-11-11 ~ 2026-11-29 |
-| 문서 수 | **43** |
+| 문서 수 | **44** |
 | 카테고리 | 6개 |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
 ## 카테고리
 
-- [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱 (11개)
+- [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구 (12개)
 - [`02-claude-code-and-mcp/`](02-claude-code-and-mcp/) **Claude Code & MCP** — 클로드 코드 모드·CLI·스킬·플러그인·Mod, MCP 커넥터, Duet/Mythos (13개)
 - [`03-models-and-apis/`](03-models-and-apis/) **모델 & API** — 무료 LLM 비교, Gemini 4 계열, Hermes 다중 모델/폴백 (2개)
 - [`04-video-and-content-ai/`](04-video-and-content-ai/) **영상·콘텐츠 AI** — Higgsfield·OpenDesign·Isom Studio·papercraft 쇼츠 파이프라인 (4개)
@@ -42,6 +42,7 @@
 | 2026-11-29 | [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) | Hermes 훅 하네스 — 프롬프트 말고 코드로 강제하기 | — |
 | 2026-11-29 | [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) | Neon을 대시보드 오케스트레이터로 — agy/Orca 세션 + Groq 라우터 | — |
 | 2026-11-29 | [herdr-and-orca-strategy](01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md) | herdr vs Orca — 중복 70%·상호보완, 오라클+구독 CLI 구조, 1차는 herdr만 | — |
+| 2026-11-29 | [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) | 피클·대시보드 비동기 공유 창구 — `inbox/` 폴더 이동 선점으로 동시성 제어 | — |
 
 ## Claude Code & MCP (02-claude-code-and-mcp)
 
