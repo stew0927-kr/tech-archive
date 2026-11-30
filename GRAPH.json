@@ -2,14 +2,14 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 57,
-    "edges": 94,
+    "documents": 58,
+    "edges": 99,
     "not_connected": 3,
     "by_type": {
       "alternative": 25,
-      "synergy": 51,
-      "depends_on": 14,
-      "guards": 4
+      "synergy": 54,
+      "depends_on": 15,
+      "guards": 5
     }
   },
   "types": {
@@ -190,7 +190,7 @@
         "#스킬"
       ],
       "out_degree": 1,
-      "in_degree": 5
+      "in_degree": 6
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
@@ -561,7 +561,7 @@
         "#토큰절약"
       ],
       "out_degree": 1,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-29-claude-duet.md",
@@ -611,7 +611,7 @@
         "#campo"
       ],
       "out_degree": 5,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
@@ -654,6 +654,27 @@
       "in_degree": 0
     },
     {
+      "id": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "Playwright vs Playwriter — 격리 브라우저를 새로 띄울 것인가, 내 크롬 탭에 붙을 것인가",
+      "date": "2026-12-01",
+      "summary": "둘은 같은 축의 경쟁이 아니다 — **Playwright**(1.65.1, Microsoft)는 *새 브라우저를 띄우는*(headless·CI·서버 표준) 쪽이고, **Playwriter**(0.13.0, MIT)는 *이미 로그인된 내 크롬 탭에 확장 아이콘 한 번으로 붙는*(`localhost:19988` WebSocket 릴레이 + `execute` 툴 하나) 쪽이며, 두 진영 모두 \"코딩 에이전트는 MCP보다 **CLI+skill**\"이라고 공식 안내한다 — 어느 쪽도 보안 경계가 아니므로 안전은 도구가 아니라 *탭 범위·모델 선택·승인 게이트*로 만든다",
+      "tags": [
+        "#Playwright",
+        "#Playwriter",
+        "#브라우저자동화",
+        "#MCP",
+        "#CLI",
+        "#CDP",
+        "#WSL2",
+        "#프롬프트인젝션",
+        "#Hermes",
+        "#campo"
+      ],
+      "out_degree": 5,
+      "in_degree": 0
+    },
+    {
       "id": "03-models-and-apis/2026-11-29-free-llm-compare.md",
       "category": "03-models-and-apis",
       "title": "무료 LLM 3종 비교 — Nemotron 3 Ultra · Gemini 3.8 Flash · Groq",
@@ -668,7 +689,7 @@
         "#Hermes"
       ],
       "out_degree": 1,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
@@ -933,7 +954,7 @@
         "#자동화"
       ],
       "out_degree": 1,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "05-infra-and-device/2026-11-29-oracle-free-tier-risks.md",
@@ -1468,6 +1489,41 @@
       "note": "같은 '링크 한 줄로 스킬 묶음 설치' 패턴 — 34개 목록 밖의 스킬 사례"
     },
     {
+      "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "target": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "스냅샷은 곧 프롬프트다 — 전송·결제·삭제 직전에 사람 승인 게이트를 두는 문법"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "target": "02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "'툴 스키마 대신 코드/CLI로' — 같은 결론을 브라우저 영역에서 확인"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "이 문서 4순위였던 'Playwright MCP'를 CLI+skill로 바꿀지 판단하는 근거가 여기 있다"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "target": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "무료 티어는 입력이 학습에 쓰일 수 있다 — 로그인된 사적 페이지 스냅샷을 무료 모델에 넘기지 않는 안전선"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "target": "05-infra-and-device/2026-11-29-oracle-a1-retry-script.md",
+      "type": "depends_on",
+      "weight": 1.0,
+      "note": "Hermes 무인 배치의 전제 — A1 2 OCPU·12GB, Ubuntu 24.04 arm64"
+    },
+    {
       "source": "03-models-and-apis/2026-11-29-free-llm-compare.md",
       "target": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
       "type": "alternative",
@@ -1720,6 +1776,13 @@
       "type": "guards",
       "weight": 0.7,
       "note": "이 묶음의 risk/broker 게이트(주문 하나마다 '예')는 승인 범위 안에서만 실행하는 하네스의 실제 사례"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "스냅샷은 곧 프롬프트다 — 전송·결제·삭제 직전에 사람 승인 게이트를 두는 문법"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
@@ -2037,6 +2100,13 @@
       "note": "같은 '클로드 코드에 붙이는 도구'를 Mod/마켓플레이스 쪽에서 고른 목록"
     },
     {
+      "source": "02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "'툴 스키마 대신 코드/CLI로' — 같은 결론을 브라우저 영역에서 확인"
+    },
+    {
       "source": "02-claude-code-and-mcp/2026-11-29-claude-mythos-cvp.md",
       "target": "02-claude-code-and-mcp/2026-11-29-claude-duet.md",
       "type": "alternative",
@@ -2056,6 +2126,13 @@
       "type": "synergy",
       "weight": 0.5,
       "note": "같은 '링크 한 줄로 스킬 묶음 설치' 패턴 — 34개 목록 밖의 스킬 사례"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "이 문서 4순위였던 'Playwright MCP'를 CLI+skill로 바꿀지 판단하는 근거가 여기 있다"
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
@@ -2098,6 +2175,13 @@
       "type": "depends_on",
       "weight": 0.8,
       "note": "폴백에 쓸 무료 모델의 한도·품질 비교가 전제"
+    },
+    {
+      "source": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "무료 티어는 입력이 학습에 쓰일 수 있다 — 로그인된 사적 페이지 스냅샷을 무료 모델에 넘기지 않는 안전선"
     },
     {
       "source": "03-models-and-apis/2026-11-29-free-llm-compare.md",
@@ -2280,6 +2364,13 @@
       "type": "depends_on",
       "weight": 0.9,
       "note": "Phase 0 기반 인스턴스 확보 절차"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-29-oracle-a1-retry-script.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "type": "depends_on",
+      "weight": 1.0,
+      "note": "Hermes 무인 배치의 전제 — A1 2 OCPU·12GB, Ubuntu 24.04 arm64"
     },
     {
       "source": "05-infra-and-device/2026-11-29-oracle-a1-retry-script.md",

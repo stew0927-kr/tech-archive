@@ -44,6 +44,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | **매일 1~2문제로 수학·전공 감 유지**(간격 반복 푸시 봇: 퀴즈 규약·상태 파일·문항 DB) | [srs-quiz-reminder-pattern](01-agents-and-orchestration/2026-11-30-srs-quiz-reminder-pattern.md) → [claude-7-agent-patterns](01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md) |
 | **SEC 공시·미국 주식 원자료**를 직접 읽기, `읽기 전용+승인 게이트` 스킬 설계 참고 | [claude-trader-skill-sec](02-claude-code-and-mcp/2026-11-30-claude-trader-skill-sec.md) → [dryforge-bounded-autonomy](01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) |
 | **MCP**를 붙일지, 토큰을 줄일지 | [mcp-4kinds](02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md) → [mcp-code-mode](02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md) |
+| **브라우저 자동화를 어디에 붙일지**(내 로그인 크롬 탭 vs 격리 headless), WSL2에서 릴레이가 안 붙을 때 | [playwright-vs-playwriter](02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) → [claude-code-34-plugins](02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) |
 | **긴 로그·JSON을 LLM에 넣기 전에** 토큰·크레딧 아끼기(Neon $10·Hermes) | [headroom-token-compression](01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) → [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) |
 | **무료·저가 모델** 고르기, 폴백 구성 | [free-llm-compare](03-models-and-apis/2026-11-29-free-llm-compare.md) → [gemini-4-neon-hydrogen](03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md) |
 | **오라클 무료 서버** 띄우기·리스크 확인 | [oracle-signup-card](05-infra-and-device/2026-11-28-oracle-signup-card.md) → [oracle-free-tier-risks](05-infra-and-device/2026-11-29-oracle-free-tier-risks.md) → [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) |
@@ -63,16 +64,16 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | 프로젝트 | 관련 문서 |
 |---|---|
 | **전체 적용 순서** | [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — Phase 0~4·의존성·다음 3개 |
-| **Hermes** (24시간 에이전트) | [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) · [hermes-claude-code-oauth](01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md) · [free-llm-compare](03-models-and-apis/2026-11-29-free-llm-compare.md) · [gemini-4-neon-hydrogen](03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [dryforge-bounded-autonomy](01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) |
+| **Hermes** (24시간 에이전트) | [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) · [hermes-claude-code-oauth](01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md) · [free-llm-compare](03-models-and-apis/2026-11-29-free-llm-compare.md) · [gemini-4-neon-hydrogen](03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [dryforge-bounded-autonomy](01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) · [playwright-vs-playwriter](02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) |
 | **control-room** (대시보드·관제) | [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) · [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) · [headroom-token-compression](01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) · [orca](01-agents-and-orchestration/2026-11-29-orca.md) · [herdr-and-orca-strategy](01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md) · [aside-discord-remote](01-agents-and-orchestration/2026-11-29-aside-discord-remote.md) · [basic-memory-mcp](01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md) |
 | **shorts-pipeline** (영상 제작) | [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) · [isom-studio](04-video-and-content-ai/2026-11-29-isom-studio.md) · [opendesign-go](04-video-and-content-ai/2026-11-29-opendesign-go.md) · [higgsfield-pricing](04-video-and-content-ai/2026-11-29-higgsfield-pricing.md) · [claude-shorts-reels-guide](04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) · [earshot-sfx-guide](04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md) · [shorts-customer-persona-review](04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md) · [code-structure-for-review](06-tools-and-ui/2026-11-29-code-structure-for-review.md) |
-| **campo** (캠포 앱) | [vworld-ngii-api](05-infra-and-device/2026-11-16-vworld-ngii-api.md) · [cloudflare-pages-upload](05-infra-and-device/2026-11-26-cloudflare-pages-upload.md) · [skills-install-paths](02-claude-code-and-mcp/2026-11-15-skills-install-paths.md) · [claude-code-34-plugins](02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) |
+| **campo** (캠포 앱) | [vworld-ngii-api](05-infra-and-device/2026-11-16-vworld-ngii-api.md) · [cloudflare-pages-upload](05-infra-and-device/2026-11-26-cloudflare-pages-upload.md) · [skills-install-paths](02-claude-code-and-mcp/2026-11-15-skills-install-paths.md) · [claude-code-34-plugins](02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) · [playwright-vs-playwriter](02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) |
 | **오라클 서버·VPS** | [oracle-signup-card](05-infra-and-device/2026-11-28-oracle-signup-card.md) · [oracle-free-tier-risks](05-infra-and-device/2026-11-29-oracle-free-tier-risks.md) · [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [linux-server-docker-trina](05-infra-and-device/2026-11-27-linux-server-docker-trina.md) |
 | **폰 자동화** (갤럭시 S21) | [shizuku-autojs6](05-infra-and-device/2026-11-29-shizuku-autojs6.md) · [app-cloning-freeze](05-infra-and-device/2026-11-29-app-cloning-freeze.md) |
 
 ## 문서 관계 지도 (Knowledge Graph)
 
-문서 57개는 서로 **관계(relations)** 로 이어져 있습니다. 관계는 각 문서 제목(H1) 바로 아래 YAML로 적혀 있고(GitHub 화면에는 보이지 않음), 문서 맨 아래 `GRAPH_LINKS` 블록과 저장소 루트 `GRAPH.json`은 스크립트가 자동으로 만듭니다.
+문서 58개는 서로 **관계(relations)** 로 이어져 있습니다. 관계는 각 문서 제목(H1) 바로 아래 YAML로 적혀 있고(GitHub 화면에는 보이지 않음), 문서 맨 아래 `GRAPH_LINKS` 블록과 저장소 루트 `GRAPH.json`은 스크립트가 자동으로 만듭니다.
 
 | `type` | 뜻 | 기본 `weight` |
 |---|---|---|
@@ -99,16 +100,16 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 항목 | 값 |
 |---|---|
 | 기간 | 2026-11-11 ~ 2026-12-01 |
-| 문서 수 | **57** |
+| 문서 수 | **58** |
 | 카테고리 | 6개 |
-| 문서 관계 | **94개** — `synergy` 51 · `alternative` 25 · `depends_on` 14 · `guards` 4 |
+| 문서 관계 | **99개** — `synergy` 54 · `alternative` 25 · `depends_on` 15 · `guards` 5 |
 | 미연결 문서 | 3개 (`github-device-auth`, `agent-instruction-file-limits`, `vworld-ngii-api`) |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
 ## 카테고리
 
 - [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구, 통합 로드맵, 지식 그래프, 7가지 에이전트 패턴, Basic Memory 공용 기억, SRS 퀴즈·리마인드 패턴, headroom 입력 토큰 압축 (19개)
-- [`02-claude-code-and-mcp/`](02-claude-code-and-mcp/) **Claude Code & MCP** — 클로드 코드 모드·CLI·스킬·플러그인·Mod, MCP 커넥터, Duet/Mythos, 한도 폴백, 플러그인 34개 목록·트레이더 스킬 (16개)
+- [`02-claude-code-and-mcp/`](02-claude-code-and-mcp/) **Claude Code & MCP** — 클로드 코드 모드·CLI·스킬·플러그인·Mod, MCP 커넥터, Duet/Mythos, 한도 폴백, 플러그인 34개 목록·트레이더 스킬, 브라우저 자동화(Playwright vs Playwriter) (17개)
 - [`03-models-and-apis/`](03-models-and-apis/) **모델 & API** — 무료 LLM 비교, Gemini 4 계열, Hermes 다중 모델/폴백 (2개)
 - [`04-video-and-content-ai/`](04-video-and-content-ai/) **영상·콘텐츠 AI** — Higgsfield·OpenDesign·Isom Studio·papercraft 쇼츠 파이프라인·클로드 코드 릴스 편집 가이드·Earshot 효과음·판촉 쇼츠 페르소나 검수 (7개)
 - [`05-infra-and-device/`](05-infra-and-device/) **인프라 & 디바이스** — 오라클 클라우드·VPS·도커·Cloudflare·맥미니·안드로이드 기기 자동화 (11개)
@@ -158,6 +159,7 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 2026-11-30 | [claude-code-local-limit-switch](02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md) | 한도 소진 시 `exit`→`keep going`·`StopFailure` 훅으로 로컬·무료 모델에 이어 붙이기, 기기별 성능 | — |
 | 2026-11-30 | [claude-code-34-plugins](02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) | 클로드 코드 플러그인·스킬·MCP 34개 — 설치 명령·별·라이선스 전수 목록, 우리 환경에 쓸 6개 선별 | — |
 | 2026-11-30 | [claude-trader-skill-sec](02-claude-code-and-mcp/2026-11-30-claude-trader-skill-sec.md) | 트레이더 스킬 11개 — SEC 13F·10-Q/K·8-K·의원 거래를 공개 자료로 읽기, 읽기전용+승인 게이트 설계 | — |
+| 2026-12-01 | [playwright-vs-playwriter](02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) | Playwright(격리 headless·CI·서버) vs Playwriter(내 크롬 탭·`localhost:19988`·`execute` 하나), 둘 다 MCP보다 CLI+skill — WSL2 릴레이·프롬프트 인젝션 주의 | — |
 
 ## 모델 & API (03-models-and-apis)
 

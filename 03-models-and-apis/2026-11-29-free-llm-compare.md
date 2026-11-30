@@ -57,6 +57,7 @@ relations:
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🔗 이 문서를 선행 조건으로 참조함 (0.8): [Claude Code 한도 소진 시 갈아타기 — `claude-code-local`(`keep going`)과 `StopFailure` 훅](../02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md) — 폴백에 쓸 무료 모델의 한도·품질 비교가 전제
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [Playwright vs Playwriter — 격리 브라우저를 새로 띄울 것인가, 내 크롬 탭에 붙을 것인가](../02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) — 무료 티어는 입력이 학습에 쓰일 수 있다 — 로그인된 사적 페이지 스냅샷을 무료 모델에 넘기지 않는 안전선
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [판촉 쇼츠 커스토머 페르소나 검수 — 렌더 전·후 2단계 품질 필터 설계](../04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md) — 무료 티어는 입력이 학습에 쓰일 수 있다 — 남의 상품 영상을 무료 모델에 올리지 않는 안전선
 - 🤝 이 문서와 함께 쓰기 (0.7): [Gemini 4 Neon 대시보드 오케스트레이터 설계 (Orca/agy + Groq 라우터)](../01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) — Groq 라우터 모델의 무료 한도·품질 근거
 

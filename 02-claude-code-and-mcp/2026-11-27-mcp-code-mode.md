@@ -45,4 +45,8 @@ relations:
 
 - ↔️ 비교/대안 (0.3): [MCP 4종 조사 — 구글·Composio·Baalda·(미확인)hapoprame](2026-11-25-mcp-4kinds.md) — 도구를 여러 개 붙이는 방식 vs 도구 2~3개만 노출하고 코드로 실행
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [Playwright vs Playwriter — 격리 브라우저를 새로 띄울 것인가, 내 크롬 탭에 붙을 것인가](2026-12-01-playwright-vs-playwriter.md) — '툴 스키마 대신 코드/CLI로' — 같은 결론을 브라우저 영역에서 확인
+
 <!-- GRAPH_LINKS_END -->
