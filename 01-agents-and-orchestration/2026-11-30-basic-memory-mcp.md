@@ -42,6 +42,10 @@ relations:
 - 구조: AI 앱 ↔ **MCP**(`bm_search` · `bm_read` · `bm_write`) ↔ 내 노트 폴더(`~/basic-memory`, `.md`).
 - 저장소·설치: `basicmemory.com` / `uv tool install basic-memory` 또는 `curl -LsSf https://basicmemory.com/install/latest.sh | sh` / Homebrew(`brew tap basicmachines-co/basic-memory` → `brew install basic-memory`).
 - 확인: `basic-memory --version` (버전이 뜨면 성공). 노트 기본 위치는 홈 폴더의 `basic-memory`, 바꾸려면 프로젝트를 만들고 기본으로 지정한 뒤 AI 앱 재시작.
+  ```
+  basic-memory project add "my-notes" ~/Documents/my-notes
+  basic-memory project default "my-notes"
+  ```
 
 ### 로컬이냐 클라우드냐 (아티팩트 표 그대로)
 
