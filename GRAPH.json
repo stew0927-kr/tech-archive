@@ -2,14 +2,14 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 56,
-    "edges": 89,
+    "documents": 57,
+    "edges": 94,
     "not_connected": 3,
     "by_type": {
       "alternative": 25,
-      "synergy": 48,
-      "depends_on": 13,
-      "guards": 3
+      "synergy": 51,
+      "depends_on": 14,
+      "guards": 4
     }
   },
   "types": {
@@ -190,7 +190,7 @@
         "#스킬"
       ],
       "out_degree": 1,
-      "in_degree": 4
+      "in_degree": 5
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
@@ -668,7 +668,7 @@
         "#Hermes"
       ],
       "out_degree": 1,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
@@ -683,7 +683,7 @@
         "#Hermes"
       ],
       "out_degree": 0,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "04-video-and-content-ai/2026-11-29-higgsfield-pricing.md",
@@ -743,7 +743,7 @@
         "#파이프라인"
       ],
       "out_degree": 1,
-      "in_degree": 7
+      "in_degree": 8
     },
     {
       "id": "04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md",
@@ -759,7 +759,7 @@
         "#워크플로우"
       ],
       "out_degree": 3,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md",
@@ -778,6 +778,26 @@
       ],
       "out_degree": 4,
       "in_degree": 1
+    },
+    {
+      "id": "04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md",
+      "category": "04-video-and-content-ai",
+      "title": "판촉 쇼츠 커스토머 페르소나 검수 — 렌더 전·후 2단계 품질 필터 설계",
+      "date": "2026-12-01",
+      "summary": "페르소나 3~5인을 **렌더 전(대본·타임라인)과 렌더 후(mp4)** 두 번, 각각 격리 호출로 돌려 `3초 훅·광고 냄새·가격·CTA`를 JSON 점수와 이탈 타임스탬프로 뽑고 `plan_script → persona_review → revise_or_render` 루프로 묶는다 — 단 그 결과는 **자동 폐기 신호가 아니라 사람에게 올리는 트리거**이고, 5인이 찬성해도 실결제 전환율의 증거는 아니다",
+      "tags": [
+        "#shorts",
+        "#shorts-pipeline",
+        "#페르소나",
+        "#커스토머",
+        "#검수",
+        "#멀티모달",
+        "#Gemini",
+        "#적대적프롬프트",
+        "#JSON스키마"
+      ],
+      "out_degree": 5,
+      "in_degree": 0
     },
     {
       "id": "05-infra-and-device/2026-11-16-vworld-ngii-api.md",
@@ -1532,6 +1552,41 @@
       "note": "원문이 브랜드 시트 항목으로 말한 '효과음'을 실제로 채우는 도구"
     },
     {
+      "source": "04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md",
+      "target": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "평가 결과를 '자동 폐기'가 아니라 '사람에게 올리는 트리거'로 쓰는 승인 게이트 문법"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md",
+      "target": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "무료 티어는 입력이 학습에 쓰일 수 있다 — 남의 상품 영상을 무료 모델에 올리지 않는 안전선"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md",
+      "target": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
+      "type": "depends_on",
+      "weight": 1.0,
+      "note": "Stage 2 멀티모달 검수의 모델 선택(무료 hydrogen vs 유료 neon)과 단가 전제"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md",
+      "target": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "검수 단계를 끼워 넣을 파이프라인 구조와 렌더 비용 기준"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md",
+      "target": "04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "스토리보드 승인처럼 '사람이 마지막에 보는' 자리를 페르소나 검수 뒤에 붙인다"
+    },
+    {
       "source": "05-infra-and-device/2026-11-26-cloudflare-pages-upload.md",
       "target": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",
       "type": "alternative",
@@ -1665,6 +1720,13 @@
       "type": "guards",
       "weight": 0.7,
       "note": "이 묶음의 risk/broker 게이트(주문 하나마다 '예')는 승인 범위 안에서만 실행하는 하네스의 실제 사례"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
+      "target": "04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "평가 결과를 '자동 폐기'가 아니라 '사람에게 올리는 트리거'로 쓰는 승인 게이트 문법"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
@@ -2038,6 +2100,13 @@
       "note": "폴백에 쓸 무료 모델의 한도·품질 비교가 전제"
     },
     {
+      "source": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "target": "04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "무료 티어는 입력이 학습에 쓰일 수 있다 — 남의 상품 영상을 무료 모델에 올리지 않는 안전선"
+    },
+    {
       "source": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
       "target": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
       "type": "depends_on",
@@ -2057,6 +2126,13 @@
       "type": "alternative",
       "weight": 0.3,
       "note": "무료 3종 vs 유료 전용 Neon — 같은 비교 축"
+    },
+    {
+      "source": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
+      "target": "04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md",
+      "type": "depends_on",
+      "weight": 1.0,
+      "note": "Stage 2 멀티모달 검수의 모델 선택(무료 hydrogen vs 유료 neon)과 단가 전제"
     },
     {
       "source": "04-video-and-content-ai/2026-11-29-higgsfield-pricing.md",
@@ -2130,6 +2206,13 @@
     },
     {
       "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "target": "04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "검수 단계를 끼워 넣을 파이프라인 구조와 렌더 비용 기준"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
       "target": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",
       "type": "synergy",
       "weight": 0.7,
@@ -2148,6 +2231,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "원문이 브랜드 시트 항목으로 말한 '효과음'을 실제로 채우는 도구"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md",
+      "target": "04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "스토리보드 승인처럼 '사람이 마지막에 보는' 자리를 페르소나 검수 뒤에 붙인다"
     },
     {
       "source": "04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md",

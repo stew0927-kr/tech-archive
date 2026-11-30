@@ -1,6 +1,6 @@
 # 기술 아카이브 (tech-archive)
 
-스레드·레딧·인스타·커뮤니티에서 가져온 **AI·에이전트·자동화·인프라 기술 질문**과 그때의 조사·설계를 원본 캡처와 함께 정리한 개인 아카이브입니다. 날짜는 질문한 날(2026-11-11 ~ 2026-11-30) 기준입니다.
+스레드·레딧·인스타·커뮤니티에서 가져온 **AI·에이전트·자동화·인프라 기술 질문**과 그때의 조사·설계를 원본 캡처와 함께 정리한 개인 아카이브입니다. 날짜는 질문한 날(2026-11-11 ~ 2026-12-01) 기준입니다.
 
 **이 저장소는 "정답 문서"가 아니라 "그때 확인한 사실 + 내 환경에 붙이는 설계" 기록입니다.** 가격·한도·버전·정책은 문서의 `**날짜**` 시점 값이므로, 실제로 실행하기 전에는 각 문서 `## 참고 링크`의 원본에서 다시 확인하세요.
 
@@ -50,6 +50,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | 서버·도커·**배포 경로** | [linux-server-docker-trina](05-infra-and-device/2026-11-27-linux-server-docker-trina.md) → [cloudflare-pages-upload](05-infra-and-device/2026-11-26-cloudflare-pages-upload.md) → [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) |
 | **쇼츠 파이프라인** 구조·편집기·영상 API 단가 | [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) → [isom-studio](04-video-and-content-ai/2026-11-29-isom-studio.md) → [higgsfield-pricing](04-video-and-content-ai/2026-11-29-higgsfield-pricing.md) |
 | **촬영본을 클로드 코드로 릴스 편집**(폴더 셋·브랜드 시트·무음 컷·스토리보드 승인) | [claude-shorts-reels-guide](04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) → [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) |
+| **판촉·물건 소개 쇼츠를 렌더 전/후에 타깃 고객 페르소나로 검수**(3초 이탈·광고 냄새·가격·CTA 게이트) | [shorts-customer-persona-review](04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md) → [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) |
 | 영상에 **효과음**을 붙이기(252개에서 고르기·코드로 새 소리 만들기) | [earshot-sfx-guide](04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md) → [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) |
 | **폰 화면 자동화**(안드로이드, 루팅 없이) | [shizuku-autojs6](05-infra-and-device/2026-11-29-shizuku-autojs6.md) → [app-cloning-freeze](05-infra-and-device/2026-11-29-app-cloning-freeze.md) |
 | **지도·공공 API** 붙이기 | [vworld-ngii-api](05-infra-and-device/2026-11-16-vworld-ngii-api.md) |
@@ -64,14 +65,14 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | **전체 적용 순서** | [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — Phase 0~4·의존성·다음 3개 |
 | **Hermes** (24시간 에이전트) | [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) · [hermes-claude-code-oauth](01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md) · [free-llm-compare](03-models-and-apis/2026-11-29-free-llm-compare.md) · [gemini-4-neon-hydrogen](03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [dryforge-bounded-autonomy](01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) |
 | **control-room** (대시보드·관제) | [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) · [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) · [headroom-token-compression](01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) · [orca](01-agents-and-orchestration/2026-11-29-orca.md) · [herdr-and-orca-strategy](01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md) · [aside-discord-remote](01-agents-and-orchestration/2026-11-29-aside-discord-remote.md) · [basic-memory-mcp](01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md) |
-| **shorts-pipeline** (영상 제작) | [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) · [isom-studio](04-video-and-content-ai/2026-11-29-isom-studio.md) · [opendesign-go](04-video-and-content-ai/2026-11-29-opendesign-go.md) · [higgsfield-pricing](04-video-and-content-ai/2026-11-29-higgsfield-pricing.md) · [claude-shorts-reels-guide](04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) · [earshot-sfx-guide](04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md) · [code-structure-for-review](06-tools-and-ui/2026-11-29-code-structure-for-review.md) |
+| **shorts-pipeline** (영상 제작) | [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) · [isom-studio](04-video-and-content-ai/2026-11-29-isom-studio.md) · [opendesign-go](04-video-and-content-ai/2026-11-29-opendesign-go.md) · [higgsfield-pricing](04-video-and-content-ai/2026-11-29-higgsfield-pricing.md) · [claude-shorts-reels-guide](04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) · [earshot-sfx-guide](04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md) · [shorts-customer-persona-review](04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md) · [code-structure-for-review](06-tools-and-ui/2026-11-29-code-structure-for-review.md) |
 | **campo** (캠포 앱) | [vworld-ngii-api](05-infra-and-device/2026-11-16-vworld-ngii-api.md) · [cloudflare-pages-upload](05-infra-and-device/2026-11-26-cloudflare-pages-upload.md) · [skills-install-paths](02-claude-code-and-mcp/2026-11-15-skills-install-paths.md) · [claude-code-34-plugins](02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) |
 | **오라클 서버·VPS** | [oracle-signup-card](05-infra-and-device/2026-11-28-oracle-signup-card.md) · [oracle-free-tier-risks](05-infra-and-device/2026-11-29-oracle-free-tier-risks.md) · [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [linux-server-docker-trina](05-infra-and-device/2026-11-27-linux-server-docker-trina.md) |
 | **폰 자동화** (갤럭시 S21) | [shizuku-autojs6](05-infra-and-device/2026-11-29-shizuku-autojs6.md) · [app-cloning-freeze](05-infra-and-device/2026-11-29-app-cloning-freeze.md) |
 
 ## 문서 관계 지도 (Knowledge Graph)
 
-문서 56개는 서로 **관계(relations)** 로 이어져 있습니다. 관계는 각 문서 제목(H1) 바로 아래 YAML로 적혀 있고(GitHub 화면에는 보이지 않음), 문서 맨 아래 `GRAPH_LINKS` 블록과 저장소 루트 `GRAPH.json`은 스크립트가 자동으로 만듭니다.
+문서 57개는 서로 **관계(relations)** 로 이어져 있습니다. 관계는 각 문서 제목(H1) 바로 아래 YAML로 적혀 있고(GitHub 화면에는 보이지 않음), 문서 맨 아래 `GRAPH_LINKS` 블록과 저장소 루트 `GRAPH.json`은 스크립트가 자동으로 만듭니다.
 
 | `type` | 뜻 | 기본 `weight` |
 |---|---|---|
@@ -97,10 +98,10 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 
 | 항목 | 값 |
 |---|---|
-| 기간 | 2026-11-11 ~ 2026-11-30 |
-| 문서 수 | **56** |
+| 기간 | 2026-11-11 ~ 2026-12-01 |
+| 문서 수 | **57** |
 | 카테고리 | 6개 |
-| 문서 관계 | **89개** — `synergy` 48 · `alternative` 25 · `depends_on` 13 · `guards` 3 |
+| 문서 관계 | **94개** — `synergy` 51 · `alternative` 25 · `depends_on` 14 · `guards` 4 |
 | 미연결 문서 | 3개 (`github-device-auth`, `agent-instruction-file-limits`, `vworld-ngii-api`) |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
@@ -109,7 +110,7 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 - [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구, 통합 로드맵, 지식 그래프, 7가지 에이전트 패턴, Basic Memory 공용 기억, SRS 퀴즈·리마인드 패턴, headroom 입력 토큰 압축 (19개)
 - [`02-claude-code-and-mcp/`](02-claude-code-and-mcp/) **Claude Code & MCP** — 클로드 코드 모드·CLI·스킬·플러그인·Mod, MCP 커넥터, Duet/Mythos, 한도 폴백, 플러그인 34개 목록·트레이더 스킬 (16개)
 - [`03-models-and-apis/`](03-models-and-apis/) **모델 & API** — 무료 LLM 비교, Gemini 4 계열, Hermes 다중 모델/폴백 (2개)
-- [`04-video-and-content-ai/`](04-video-and-content-ai/) **영상·콘텐츠 AI** — Higgsfield·OpenDesign·Isom Studio·papercraft 쇼츠 파이프라인·클로드 코드 릴스 편집 가이드·Earshot 효과음 (6개)
+- [`04-video-and-content-ai/`](04-video-and-content-ai/) **영상·콘텐츠 AI** — Higgsfield·OpenDesign·Isom Studio·papercraft 쇼츠 파이프라인·클로드 코드 릴스 편집 가이드·Earshot 효과음·판촉 쇼츠 페르소나 검수 (7개)
 - [`05-infra-and-device/`](05-infra-and-device/) **인프라 & 디바이스** — 오라클 클라우드·VPS·도커·Cloudflare·맥미니·안드로이드 기기 자동화 (11개)
 - [`06-tools-and-ui/`](06-tools-and-ui/) **툴 & 기타** — 자동화 경계/정책, 코드 구조 원칙 (2개)
 
@@ -175,6 +176,7 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 2026-11-29 | [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) | 종이인형 신화 쇼츠 — papercraft 엔진과 반자동 파이프라인 | — |
 | 2026-11-30 | [claude-shorts-reels-guide](04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) | 클로드 코드 + 폴더 셋·프롬프트 셋으로 릴스 편집 — 브랜드 시트·0.1초 무음 컷·스토리보드 승인 | — |
 | 2026-11-30 | [earshot-sfx-guide](04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md) | Earshot — 소리를 말·점수·스펙트로그램으로 바꿔 클로드가 효과음 252개를 고르고 코드로 만듬(MIT) | — |
+| 2026-12-01 | [shorts-customer-persona-review](04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md) | 판촉 쇼츠 커스토머 검수 — 페르소나 3~5인을 렌더 전(대본)·후(mp4) 2단계로 격리 실행, 3초 훅·광고 냄새·CTA를 JSON 게이트로 | — |
 
 ## 인프라 & 디바이스 (05-infra-and-device)
 

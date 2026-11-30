@@ -38,6 +38,7 @@
 
 - 🔗 이 문서를 선행 조건으로 참조함 (1.0): [Gemini 4 Neon 대시보드 오케스트레이터 설계 (Orca/agy + Groq 라우터)](../01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) — Neon 단가와 '무료 API 티어 없음'이 이 우회 설계의 전제
 - 🔗 이 문서를 선행 조건으로 참조함 (1.0): [headroom — LLM에 보내기 전 긴 로그·JSON을 가역 압축 (Neon $10 API · Hermes 적용)](../01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) — Neon 입력 $3 / 출력 $15 per 1M 단가와 '무료 API 티어 없음'이 절감 계산의 기준
+- 🔗 이 문서를 선행 조건으로 참조함 (1.0): [판촉 쇼츠 커스토머 페르소나 검수 — 렌더 전·후 2단계 품질 필터 설계](../04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md) — Stage 2 멀티모달 검수의 모델 선택(무료 hydrogen vs 유료 neon)과 단가 전제
 - ↔️ 비교/대안으로 참조함 (0.3): [무료 LLM 3종 비교 — Nemotron 3 Ultra · Gemini 3.8 Flash · Groq](2026-11-29-free-llm-compare.md) — 무료 3종 vs 유료 전용 Neon — 같은 비교 축
 
 <!-- GRAPH_LINKS_END -->

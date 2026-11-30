@@ -159,5 +159,6 @@ your-project/
 - 🛡️ 이 문서를 안전장치로 참조함 (0.7): [클로드 트레이더 스킬(Trader Skill) — SEC 공시·실적·의원 거래를 공개 자료로 직접 읽기 (learn.bizni.us 원문 수록)](../02-claude-code-and-mcp/2026-11-30-claude-trader-skill-sec.md) — 이 묶음의 risk/broker 게이트(주문 하나마다 '예')는 승인 범위 안에서만 실행하는 하네스의 실제 사례
 - 🤝 이 문서와 함께 쓰기 (0.7): [피클·대시보드 비동기 공유 창구와 다중 에이전트 선점(inbox) 프로토콜](2026-11-29-async-agent-inbox-protocol.md) — 승인 기록을 inbox에 남겨 Dryforge 승인 게이트와 연결
 - 🤝 이 문서와 함께 쓰기 (0.7): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](2026-11-30-claude-7-agent-patterns.md) — 승인 범위 안에서만 실행하는 bounded autonomy와 같은 결론
+- 🤝 이 문서와 함께 쓰기 (0.6): [판촉 쇼츠 커스토머 페르소나 검수 — 렌더 전·후 2단계 품질 필터 설계](../04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md) — 평가 결과를 '자동 폐기'가 아니라 '사람에게 올리는 트리거'로 쓰는 승인 게이트 문법
 
 <!-- GRAPH_LINKS_END -->
