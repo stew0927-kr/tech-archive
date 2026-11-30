@@ -91,10 +91,10 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | 2026-11-29 | [agent-office-ui](01-agents-and-orchestration/2026-11-29-agent-office-ui.md) | 가상 오피스 UI — 서브에이전트를 눈으로 보는 스킬 | ✅ |
 | 2026-11-29 | [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) | Hermes 훅 하네스 — 프롬프트 말고 코드로 강제하기 | — |
 | 2026-11-29 | [dryforge-bounded-autonomy](01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) | Dryforge — 승인된 의도(`.dryforge/` 3-doc) 안에서만 구현·검증하는 하네스, 훅과 역할 분리 | — |
-| 2026-11-29 | [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) | Neon을 대시보드 오케스트레이터로 — `agy` 필수·Pro 한도·`BrainAdapter` 2단계(11-30 보강) | — |
+| 2026-11-29 | [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) | Neon을 대시보드 오케스트레이터로 — `agy` 필수·Pro 한도·`BrainAdapter` 2단계·3단 라우팅(Groq 라벨+에스컬레이션)(11-30 보강) | — |
 | 2026-11-29 | [herdr-and-orca-strategy](01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md) | herdr vs Orca — 중복 70%·상호보완, 오라클+구독 CLI 구조, 1차는 herdr만 | — |
 | 2026-11-29 | [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) | 피클·대시보드 비동기 공유 창구 — `control-room` 중앙 `agent-inbox/`, 폴더 이동 선점 + 하트비트 1시간/3시간 판단 | — |
-| 2026-11-30 | [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) | 통합 로드맵 — Phase 0~4 적용 순서·의존성, Phase 2는 PC만으로 선행 | — |
+| 2026-11-30 | [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) | 통합 로드맵 — Phase 0~4 적용 순서·의존성, Phase 2는 PC만으로 선행(3단 라우팅 포함) | — |
 
 ## Claude Code & MCP (02-claude-code-and-mcp)
 

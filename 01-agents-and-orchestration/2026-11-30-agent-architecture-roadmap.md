@@ -17,7 +17,7 @@
         │
         ▼
 [Phase 2 두뇌] control-room 백엔드 (PC, FastAPI)
-   ├─ 앞단: 무료 Groq 라우터 (분류 JSON 한 줄)
+   ├─ 앞단: 무료 Groq 라우터 (3단: 코드 하드룰 → Groq 라벨 → 자동 에스컬레이션)
    ├─ BrainAdapter ── LocalSessionAdapter ── agy -p / stream-json  (Gemini 4 Neon, PC 로컬 세션)
    └─ /mcp · /mcp-agenda  (LMS·일정·작업·결정 도구)
         │
@@ -38,7 +38,7 @@
 |---|---|---|---|---|
 | **0 기반** | 오라클 무료 A1 + Windows PC + 이 아카이브 | — | 공인 IP로 SSH 접속 성공 · `systemctl` 동작 | 🔴 **A1 미확보(미확인)** / PC·아카이브 ✅ |
 | **1 작업대·24h** | herdr 통일, Hermes·control-room 상시 가동 | 0(서버 부분) | 재부팅 후 자동 복귀 로그 · SSH 끊김에도 pane 유지 | 🟡 PC 쪽 착수 가능, 서버 대기 |
-| **2 두뇌·라우팅** | `BrainAdapter` + Groq 라우터 + `agy` Neon | **PC만 있으면 됨** | 원문 패스스루 로그 · 한도 소진 폴백 로그 · 어댑터 계약 테스트 4종 통과 | 🟡 설계 확정, 코드 미착수 |
+| **2 두뇌·라우팅** | `BrainAdapter` + Groq 3단 라우터 + `agy` Neon | **PC만 있으면 됨** | 원문 패스스루 로그 · 3단 라우팅·에스컬레이션 로그 · 한도 소진 폴백 로그 · 어댑터 계약 테스트 4종 통과 | 🟡 설계 확정, 코드 미착수 |
 | **3 협업·안전망** | agent-inbox + 훅 + Dryforge | 1(herdr) + 2(두뇌) | 동시 claim 1건만 성공 · 승인 없는 PR 생성 차단 로그 · 결정 카드 3버튼 | ⚪ 설계 확정, 미착수 |
 | **4 실무 연결** | shorts-pipeline MCP 6종 | 2(MCP 도구 노출) · 3(승인 창구, 선택) | 대시보드→MCP→`story.json` 생성·렌더 `done`+mp4 경로 | ⚪ 도구·문서 준비됨(`cb779c0`), 연결 미착수 |
 
@@ -72,15 +72,20 @@
 - [ ] **`/mcp` 연결**: `agy mcp add --type http …`(또는 stdio)로 `control-room`의 `/mcp`·`/mcp-agenda`를 등록. `control-room`은 **Bearer 토큰 필수**이므로 `--header "Authorization: Bearer …"`가 필요하고, **그 토큰이 `mcp_config.json`에 평문으로 남는다** → 저장소 밖 경로·좁은 파일 권한·재발급 가능한 토큰.
 - [ ] **`BrainAdapter` 인터페이스**: `ask/stream/close` 3개만 노출하고 `agy`의 명령·플래그·출력 파싱은 `LocalSessionAdapter` 안에 가둔다. **UI·DB·`/mcp`·라우터는 어댑터를 모른다.**
 - [ ] **`LocalSessionAdapter`**: `agy --input-format stream-json --output-format stream-json` **프로세스 하나를 유지**하며 턴을 밀어 넣는다(매 턴 `-p` 재기동보다 빠르고 "한 세션 한 작업" 제약을 지킨다). `conversation_id`를 `session_id`로 저장.
-- [ ] **앞단 Groq 라우터**: `{"route":"groq|hydrogen|neon","reason":"…"}` **한 줄 JSON**만 뽑는다(토큰·지연 최소). 잡무는 Groq(`gpt-oss-120b`·`qwen3.8-27b`, 모델당 하루 1,000회) 또는 `gemini-4-hydrogen` 무료 티어가 직접 답한다.
+- [ ] **앞단 Groq 라우터**: `{"route":"groq|hydrogen|neon","reason":"…"}` **한 줄 JSON**만 뽑는다(토큰·지연 최소). 잡무는 Groq(`gpt-oss-120b`·`qwen3.8-27b`, 모델당 하루 1,000회) 또는 `gemini-4-hydrogen` 무료 티어가 직접 답한다. 3단 구조에서는 분류기에 **`simple`/`neon` 두 값만** 묻고, 어느 무료 모델이 답할지는 백엔드가 정한다(아래 항목).
+- [ ] **3단 라우팅·에스컬레이션(2026-11-30 확정)**: 프롬프트 제약만으로는 Groq이 원문을 요약·왜곡하거나 임의로 처리할 수 있으므로, **원문 전달·문단속은 Python 코드, 유연한 예외 판단만 Groq**에 맡기는 3단으로 짠다. 근거·계약: [`gemini-neon-dashboard-orchestrator`](2026-11-29-gemini-neon-dashboard-orchestrator.md)의 「2026-11-30 보강 ②」 절.
+  - **1차 · Python 하드 룰(무조건 직행)**: `/neon` 접두어, 코드 수정·파일 쓰기·일정 쓰기·삭제·결제·발송 키워드, **바로 직전 턴이 Neon**인 경우 → Groq을 거치지 않고 원문 그대로 `agy`로.
+  - **2차 · Groq 문맥 분류(라벨만)**: 1차에 안 걸린 자연어만 읽고 `{"route":"simple"|"neon"}` 한 줄만 반환. Groq에 재작성·전달 권한을 주지 않고, `neon`이면 백엔드가 보관한 **원본 입력 그대로** 패스스루.
+  - **3차 · 자동 에스컬레이션 + UI 버튼**: `simple`로 처리하다 도구 부족·예외가 나면 추측·생성을 멈추고 `escalate: true`만 반환 → Python이 보관 원문을 Neon으로 재전송. 응답 하단에 **`[Neon으로 다시 묻기]`** 버튼(1클릭 재질의).
+  - **주의**: 쓰기 도구가 이미 실행된 턴의 재전송은 중복 실행 위험이 있으니 쓰기는 1차 하드룰로 보내고, 재전송에는 `retry_of`/`input_id`를 붙인다.
 - [ ] **패스스루 규칙(위반 금지)**: 사용자 입력을 **한 글자도 바꾸지 않고** 넘기고, Neon의 `response`도 재작성 없이 반환한다. **전달 계층에 LLM을 프록시로 끼우지 않는다.**
 - [ ] **폴백**: 한도 소진·인증 실패는 **구조화된 오류**로 올리고 라우터가 무료 모델로 내린다. 조용히 다른 모델이 답하지 않는다. 인증 만료는 `결정` 탭 카드("재로그인 필요").
 - [ ] **`OfficialNeonAdapter` 자리**: 구글이 공식 구독 OAuth/연동 API를 열면 **구현체만** 추가. 1단계에서 계약 테스트 4종(패스스루·오류 승격·세션 없이 동작·스트리밍 순서)을 먼저 만든다.
 - [ ] **기억 연결**: 매 턴 요약 1줄을 `control-room` DB에 저장하고 새 세션 첫 턴에 시스템 프롬프트로 주입(단방향 동기화).
-- 완료 증거: 대시보드 입력과 Neon `response`의 대응 로그, 한도 소진 시 폴백 로그, 어댑터 계약 테스트 통과, `usage` 토큰이 작업 카드에 남음.
+- 완료 증거: 대시보드 입력과 Neon `response`의 대응 로그, 한도 소진 시 폴백 로그, 어댑터 계약 테스트 통과, `usage` 토큰이 작업 카드에 남음, **라우팅 로그에 `by`(하드룰·Groq·직전 턴)와 `escalate` 사유가 남고 `[Neon으로 다시 묻기]`가 1클릭으로 동작**함.
 
 **의존성**: **Phase 0의 PC만 필요** — `agy`는 로컬 세션이라 오라클 서버가 없어도 된다. 다만 Phase 3의 'herdr-mcp로 워커 지휘'는 Phase 1의 herdr가 있어야 한다.
-**근거**: [`gemini-neon-dashboard-orchestrator`](2026-11-29-gemini-neon-dashboard-orchestrator.md) (2026-11-30 보강 절에 진입 경로·한도·헤드리스 명령·`BrainAdapter` 설계).
+**근거**: [`gemini-neon-dashboard-orchestrator`](2026-11-29-gemini-neon-dashboard-orchestrator.md) (2026-11-30 보강 ①에 진입 경로·한도·헤드리스 명령·`BrainAdapter` 설계, 보강 ②에 3단 라우팅·에스컬레이션).
 
 ## 5) Phase 3 — 다중 에이전트 협업 & 안전망
 
