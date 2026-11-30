@@ -47,6 +47,7 @@ relations:
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🤝 이 문서와 함께 쓰기 (0.7): [CLI-Anything & CLI-Hub — GUI 데스크톱 앱을 에이전트용 CLI로 바꾸는 하네스](2026-12-01-cli-anything.md) — 에이전트에게 무거운 MCP 대신 CLI + SKILL.md를 주는 같은 방향성
 - 🤝 이 문서와 함께 쓰기 (0.7): [Playwright vs Playwriter — 격리 브라우저를 새로 띄울 것인가, 내 크롬 탭에 붙을 것인가](2026-12-01-playwright-vs-playwriter.md) — '툴 스키마 대신 코드/CLI로' — 같은 결론을 브라우저 영역에서 확인
 
 <!-- GRAPH_LINKS_END -->

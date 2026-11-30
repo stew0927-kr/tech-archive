@@ -2,14 +2,14 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 58,
-    "edges": 99,
+    "documents": 60,
+    "edges": 104,
     "not_connected": 3,
     "by_type": {
-      "alternative": 25,
-      "synergy": 54,
+      "alternative": 26,
+      "synergy": 57,
       "depends_on": 15,
-      "guards": 5
+      "guards": 6
     }
   },
   "types": {
@@ -561,7 +561,7 @@
         "#토큰절약"
       ],
       "out_degree": 1,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-29-claude-duet.md",
@@ -611,7 +611,7 @@
         "#campo"
       ],
       "out_degree": 5,
-      "in_degree": 4
+      "in_degree": 5
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
@@ -654,6 +654,24 @@
       "in_degree": 0
     },
     {
+      "id": "02-claude-code-and-mcp/2026-12-01-cli-anything.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "CLI-Anything & CLI-Hub — GUI 데스크톱 앱을 에이전트용 CLI로 바꾸는 하네스",
+      "date": "2026-12-01",
+      "summary": "`HKUDS/CLI-Anything`은 GIMP·Blender·LibreOffice·draw.io·OBS 같은 데스크톱 GUI 앱을 에이전트가 바로 부릴 수 있는 상태 기반 CLI(`--json`, REPL, undo/redo)로 바꾸거나(`CLI-Anything` 플러그인), 이미 만들어진 하네스를 받아 쓰는(`CLI-Hub`) 도구다 — 새 CLI 자동 생성은 토큰을 많이 먹으므로, 실전에서는 **`CLI-Hub` 메타 스킬**을 먼저 깔아 다이어그램·문서 변환에 쓰는 편이 가성비가 높다",
+      "tags": [
+        "#CLI-Anything",
+        "#CLI-Hub",
+        "#ClaudeCode",
+        "#Hermes",
+        "#SKILL",
+        "#GUI자동화",
+        "#오픈소스"
+      ],
+      "out_degree": 3,
+      "in_degree": 0
+    },
+    {
       "id": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
       "category": "02-claude-code-and-mcp",
       "title": "Playwright vs Playwriter — 격리 브라우저를 새로 띄울 것인가, 내 크롬 탭에 붙을 것인가",
@@ -672,7 +690,7 @@
         "#campo"
       ],
       "out_degree": 5,
-      "in_degree": 0
+      "in_degree": 2
     },
     {
       "id": "03-models-and-apis/2026-11-29-free-llm-compare.md",
@@ -689,7 +707,7 @@
         "#Hermes"
       ],
       "out_degree": 1,
-      "in_degree": 4
+      "in_degree": 5
     },
     {
       "id": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
@@ -1013,6 +1031,25 @@
         "#테스트",
         "#리팩터링",
         "#shorts-pipeline"
+      ],
+      "out_degree": 2,
+      "in_degree": 0
+    },
+    {
+      "id": "06-tools-and-ui/2026-12-01-spottedinprod-agent-workflow.md",
+      "category": "06-tools-and-ui",
+      "title": "Spotted in Prod — 에이전트 기반 프로덕션 UI·모션 레퍼런스 수집",
+      "date": "2026-12-01",
+      "summary": "`spottedinprod.com/clips`는 실제 출시된 iOS 앱의 UI·인터랙션 클립 1,216건 이상을 **로그인·봇 차단 없이** 열람하고 원본 `.mp4`까지 접근할 수 있어 에이전트가 자동 탐색·레퍼런스 수집을 하기 좋다 — 다만 텍스트 스냅샷과 정지 캡처만으로는 모션의 탄성·타이밍을 읽지 못하므로 **핵심 프레임 캡처 또는 멀티모달 영상 분석(`.mp4`)과 함께** 써야 실효성이 난다",
+      "tags": [
+        "#SpottedInProd",
+        "#UI레퍼런스",
+        "#모션",
+        "#Playwright",
+        "#Playwriter",
+        "#멀티모달",
+        "#디자인",
+        "#campo"
       ],
       "out_degree": 2,
       "in_degree": 0
@@ -1489,6 +1526,27 @@
       "note": "같은 '링크 한 줄로 스킬 묶음 설치' 패턴 — 34개 목록 밖의 스킬 사례"
     },
     {
+      "source": "02-claude-code-and-mcp/2026-12-01-cli-anything.md",
+      "target": "02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "에이전트에게 무거운 MCP 대신 CLI + SKILL.md를 주는 같은 방향성"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-cli-anything.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "type": "alternative",
+      "weight": 0.6,
+      "note": "웹 앱 제어는 Playwright/Playwriter, 로컬 데스크톱 GUI 앱 제어는 CLI-Anything"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-cli-anything.md",
+      "target": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "type": "guards",
+      "weight": 0.5,
+      "note": "/cli-anything 7단계 자동 생성은 토큰 소모가 커서 Claude Pro 한도 관리 필요"
+    },
+    {
       "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
       "target": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
       "type": "synergy",
@@ -1711,6 +1769,20 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "이 원칙으로 shorts-pipeline PR을 쪼갠다"
+    },
+    {
+      "source": "06-tools-and-ui/2026-12-01-spottedinprod-agent-workflow.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "수집한 레퍼런스를 Impeccable·UI 디자인 스킬과 함께 시안 개선에 활용"
+    },
+    {
+      "source": "06-tools-and-ui/2026-12-01-spottedinprod-agent-workflow.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "Playwright/Playwriter로 로그인 없이 클립 목록·태그·mp4 URL을 수집하는 구조"
     }
   ],
   "backlinks": [
@@ -2101,6 +2173,13 @@
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-cli-anything.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "에이전트에게 무거운 MCP 대신 CLI + SKILL.md를 주는 같은 방향성"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md",
       "target": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
       "type": "synergy",
       "weight": 0.7,
@@ -2142,6 +2221,13 @@
       "note": "플러그인 34개 목록의 '영상·이미지·소리' 칸에 있던 항목을 단독으로 확장"
     },
     {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "target": "06-tools-and-ui/2026-12-01-spottedinprod-agent-workflow.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "수집한 레퍼런스를 Impeccable·UI 디자인 스킬과 함께 시안 개선에 활용"
+    },
+    {
       "source": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
       "target": "01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md",
       "type": "synergy",
@@ -2163,6 +2249,20 @@
       "note": "모델·사용량 운용의 연장 — 한도가 바닥날 때"
     },
     {
+      "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-cli-anything.md",
+      "type": "alternative",
+      "weight": 0.6,
+      "note": "웹 앱 제어는 Playwright/Playwriter, 로컬 데스크톱 GUI 앱 제어는 CLI-Anything"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "target": "06-tools-and-ui/2026-12-01-spottedinprod-agent-workflow.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "Playwright/Playwriter로 로그인 없이 클립 목록·태그·mp4 URL을 수집하는 구조"
+    },
+    {
       "source": "03-models-and-apis/2026-11-29-free-llm-compare.md",
       "target": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
       "type": "synergy",
@@ -2175,6 +2275,13 @@
       "type": "depends_on",
       "weight": 0.8,
       "note": "폴백에 쓸 무료 모델의 한도·품질 비교가 전제"
+    },
+    {
+      "source": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-cli-anything.md",
+      "type": "guards",
+      "weight": 0.5,
+      "note": "/cli-anything 7단계 자동 생성은 토큰 소모가 커서 Claude Pro 한도 관리 필요"
     },
     {
       "source": "03-models-and-apis/2026-11-29-free-llm-compare.md",
