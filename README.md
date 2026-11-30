@@ -1,10 +1,12 @@
 # 기술 아카이브 (tech-archive)
 
-스레드·레딧·인스타·커뮤니티에서 가져온 **AI·에이전트·자동화·인프라 기술 질문**과 그때의 조사·설계를 원본 캡처와 함께 정리한 개인 아카이브입니다. 날짜는 질문한 날(2026-11-11 ~ 2026-11-29) 기준입니다.
+스레드·레딧·인스타·커뮤니티에서 가져온 **AI·에이전트·자동화·인프라 기술 질문**과 그때의 조사·설계를 원본 캡처와 함께 정리한 개인 아카이브입니다. 날짜는 질문한 날(2026-11-11 ~ 2026-11-30) 기준입니다.
 
 **이 저장소는 "정답 문서"가 아니라 "그때 확인한 사실 + 내 환경에 붙이는 설계" 기록입니다.** 가격·한도·버전·정책은 문서의 `**날짜**` 시점 값이므로, 실제로 실행하기 전에는 각 문서 `## 참고 링크`의 원본에서 다시 확인하세요.
 
 ## 이 저장소를 읽는 법 (클로드·에이전트용)
+
+> **지금 에이전트 환경을 "어떤 순서로" 붙일지 정하는 중이라면 [통합 로드맵](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md)을 먼저 읽습니다.** Phase 0~4 체크리스트·의존성·완료 증거가 한 장에 있고, 나머지 문서는 그 단계의 세부입니다.
 
 1. **상황으로 고르기** — 아래 [상황별 인덱스](#상황별-인덱스-when-to-read-matrix)에서 지금 하려는 일에 해당하는 줄을 찾아 문서 1~2개만 고릅니다. 전체를 읽지 않습니다.
 2. **맞는 문서인지 10초 확인** — 문서 상단의 `**한 줄**`(결론)과 `**읽을 때**`(적용 시점)를 보고 판단합니다.
@@ -23,6 +25,8 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 
 | 지금 하려는 일 | 먼저 읽을 문서 |
 |---|---|
+| **에이전트 환경 전체를 어떤 순서로** 붙일지, 지금 다음 단계 정하기 | [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) |
+| **Claude 한도가 바닥났을 때** 작업을 이어 가기(로컬·무료 모델) | [claude-code-local-limit-switch](02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md) → [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) |
 | 에이전트에 **승인 게이트·작업 순서 규약**을 넣기 | [dryforge-bounded-autonomy](01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) → [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) |
 | **프롬프트가 무시되는 동작**을 코드로 막기(훅) | [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) |
 | 피클·클로드·Hermes 사이 **지시·승인 창구** 만들기 | [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) |
@@ -47,6 +51,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 
 | 프로젝트 | 관련 문서 |
 |---|---|
+| **전체 적용 순서** | [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — Phase 0~4·의존성·다음 3개 |
 | **Hermes** (24시간 에이전트) | [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) · [hermes-claude-code-oauth](01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md) · [free-llm-compare](03-models-and-apis/2026-11-29-free-llm-compare.md) · [gemini-4-neon-hydrogen](03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [dryforge-bounded-autonomy](01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) |
 | **control-room** (대시보드·관제) | [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) · [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) · [orca](01-agents-and-orchestration/2026-11-29-orca.md) · [herdr-and-orca-strategy](01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md) · [aside-discord-remote](01-agents-and-orchestration/2026-11-29-aside-discord-remote.md) |
 | **shorts-pipeline** (영상 제작) | [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) · [isom-studio](04-video-and-content-ai/2026-11-29-isom-studio.md) · [opendesign-go](04-video-and-content-ai/2026-11-29-opendesign-go.md) · [higgsfield-pricing](04-video-and-content-ai/2026-11-29-higgsfield-pricing.md) · [code-structure-for-review](06-tools-and-ui/2026-11-29-code-structure-for-review.md) |
@@ -58,15 +63,15 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 
 | 항목 | 값 |
 |---|---|
-| 기간 | 2026-11-11 ~ 2026-11-29 |
-| 문서 수 | **45** |
+| 기간 | 2026-11-11 ~ 2026-11-30 |
+| 문서 수 | **47** |
 | 카테고리 | 6개 |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
 ## 카테고리
 
-- [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구 (13개)
-- [`02-claude-code-and-mcp/`](02-claude-code-and-mcp/) **Claude Code & MCP** — 클로드 코드 모드·CLI·스킬·플러그인·Mod, MCP 커넥터, Duet/Mythos (13개)
+- [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구, 통합 로드맵 (14개)
+- [`02-claude-code-and-mcp/`](02-claude-code-and-mcp/) **Claude Code & MCP** — 클로드 코드 모드·CLI·스킬·플러그인·Mod, MCP 커넥터, Duet/Mythos, 한도 폴백 (14개)
 - [`03-models-and-apis/`](03-models-and-apis/) **모델 & API** — 무료 LLM 비교, Gemini 4 계열, Hermes 다중 모델/폴백 (2개)
 - [`04-video-and-content-ai/`](04-video-and-content-ai/) **영상·콘텐츠 AI** — Higgsfield·OpenDesign·Isom Studio·papercraft 쇼츠 파이프라인 (4개)
 - [`05-infra-and-device/`](05-infra-and-device/) **인프라 & 디바이스** — 오라클 클라우드·VPS·도커·Cloudflare·맥미니·안드로이드 기기 자동화 (11개)
@@ -86,9 +91,10 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | 2026-11-29 | [agent-office-ui](01-agents-and-orchestration/2026-11-29-agent-office-ui.md) | 가상 오피스 UI — 서브에이전트를 눈으로 보는 스킬 | ✅ |
 | 2026-11-29 | [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) | Hermes 훅 하네스 — 프롬프트 말고 코드로 강제하기 | — |
 | 2026-11-29 | [dryforge-bounded-autonomy](01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) | Dryforge — 승인된 의도(`.dryforge/` 3-doc) 안에서만 구현·검증하는 하네스, 훅과 역할 분리 | — |
-| 2026-11-29 | [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) | Neon을 대시보드 오케스트레이터로 — agy/Orca 세션 + Groq 라우터 | — |
+| 2026-11-29 | [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) | Neon을 대시보드 오케스트레이터로 — `agy` 필수·Pro 한도·`BrainAdapter` 2단계(11-30 보강) | — |
 | 2026-11-29 | [herdr-and-orca-strategy](01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md) | herdr vs Orca — 중복 70%·상호보완, 오라클+구독 CLI 구조, 1차는 herdr만 | — |
 | 2026-11-29 | [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) | 피클·대시보드 비동기 공유 창구 — `control-room` 중앙 `agent-inbox/`, 폴더 이동 선점 + 하트비트 1시간/3시간 판단 | — |
+| 2026-11-30 | [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) | 통합 로드맵 — Phase 0~4 적용 순서·의존성, Phase 2는 PC만으로 선행 | — |
 
 ## Claude Code & MCP (02-claude-code-and-mcp)
 
@@ -107,6 +113,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | 2026-11-27 | [mcp-code-mode](02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md) | "MCP 시대가 끝나가고 있다" — Code Mode와 Programmatic Tool Calling | ✅ |
 | 2026-11-29 | [claude-duet](02-claude-code-and-mcp/2026-11-29-claude-duet.md) | Claude Duet 대기신청 — 입력 항목과 조건 | ✅ |
 | 2026-11-29 | [claude-mythos-cvp](02-claude-code-and-mcp/2026-11-29-claude-mythos-cvp.md) | Claude Mythos / CVP — 신청·심사 단계·통과 가능성 | ✅ 2장 |
+| 2026-11-30 | [claude-code-local-limit-switch](02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md) | 한도 소진 시 `exit`→`keep going`·`StopFailure` 훅으로 로컬·무료 모델에 이어 붙이기, 기기별 성능 | — |
 
 ## 모델 & API (03-models-and-apis)
 
@@ -164,7 +171,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 ```
 
 - `**한 줄**`은 제목을 반복하지 않고 **결론·수치**를 담습니다. `**읽을 때**`는 "언제 이 문서를 꺼내야 하는가"입니다.
-- 예외: 설계 로그 성격인 3개 문서(`async-agent-inbox-protocol`, `gemini-neon-dashboard-orchestrator`, `herdr-and-orca-strategy`)는 `## 원본 질문 & 맥락` 아래에 번호별 설계 섹션(`## 1)`, `## 2)` …)으로 구성되어 `## 에이전트 적용 방안`이 없습니다. 내용은 같은 원칙을 따릅니다.
+- 예외: 설계 로그 성격인 4개 문서(`async-agent-inbox-protocol`, `gemini-neon-dashboard-orchestrator`, `herdr-and-orca-strategy`, `agent-architecture-roadmap`)는 `## 원본 질문 & 맥락` 아래에 번호별 설계 섹션(`## 1)`, `## 2)` …)으로 구성되어 `## 에이전트 적용 방안`이 없습니다. 내용은 같은 원칙을 따릅니다.
 
 ## 태그로 찾기
 
@@ -176,7 +183,7 @@ repo:stew0927-kr/tech-archive OracleCloud
 repo:stew0927-kr/tech-archive MCP
 ```
 
-주요 태그: `#agent` `#Hermes` `#ClaudeCode` `#MCP` `#스킬` `#하네스` `#bounded-autonomy` `#dryforge` `#훅` `#LLM` `#OracleCloud` `#VPS` `#도커` `#Cloudflare` `#안드로이드` `#영상AI` `#shorts-pipeline` `#control-room` `#herdr` `#Orca` `#tmux` `#약관`
+주요 태그: `#agent` `#Hermes` `#ClaudeCode` `#MCP` `#스킬` `#하네스` `#bounded-autonomy` `#dryforge` `#훅` `#LLM` `#OracleCloud` `#VPS` `#도커` `#Cloudflare` `#안드로이드` `#영상AI` `#shorts-pipeline` `#control-room` `#herdr` `#Orca` `#tmux` `#약관` `#로드맵` `#phase` `#agy` `#Neon` `#quota` `#로컬모델` `#fallback`
 
 ## 수록 기준
 

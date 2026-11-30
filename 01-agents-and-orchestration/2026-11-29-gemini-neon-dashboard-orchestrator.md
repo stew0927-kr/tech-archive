@@ -1,8 +1,8 @@
 # Gemini 4 Neon 대시보드 오케스트레이터 설계 (Orca/agy + Groq 라우터)
 
-**날짜** 2026-11-29 · **태그** `#Gemini` `#Neon` `#오케스트레이션` `#Groq` `#Orca` `#control-room` `#MCP`
+**날짜** 2026-11-29 (2026-11-30 보강) · **태그** `#Gemini` `#Neon` `#오케스트레이션` `#Groq` `#Orca` `#control-room` `#MCP` `#agy` `#AntigravityCLI` `#GoogleAIPro` `#quota` `#BrainAdapter`
 
-**한 줄** 사용자 입력을 한 글자도 바꾸지 않고 agy/Orca 세션에 넘기고 원문을 그대로 반환 — 전달 계층에 LLM(Groq)을 프록시로 끼우면 요약·의역으로 왜곡된다 · **읽을 때** 여러 에이전트 세션을 대시보드에서 지휘하는 구조를 짤 때
+**한 줄** 사용자 입력을 한 글자도 바꾸지 않고 agy/Orca 세션에 넘기고 원문을 그대로 반환 — 전달 계층에 LLM(Groq)을 프록시로 끼우면 요약·의역으로 왜곡된다 · **읽을 때** 여러 에이전트 세션을 대시보드에서 지휘하는 구조를 짤 때, Google AI Pro 구독 세션으로 Neon을 붙일 때
 
 ## 원본 질문 & 맥락
 
@@ -63,9 +63,87 @@
 - **두 기억의 연결**: 매 턴 요약을 `control-room` DB에 저장하고, 세션 시작 시 그 요약을 시스템 프롬프트로 주입해 "대시보드 기억 → 세션 기억" 단방향 동기화부터 붙인다.
 - **어댑터 구조 유지**: 대시보드 쪽은 `brain` 인터페이스(호출·스트리밍·MCP 도구 목록) 하나만 의존하고 구현체를 `agy-session` / `gemini-4-neon-api`로 갈아끼운다. 나중에 유료 API로 전환해도 라우터·UI·DB 코드는 그대로 두고 어댑터만 교체하면 된다.
 
+## 2026-11-30 보강 — 학생 할인 Google AI Pro의 실제 진입 경로·한도·`BrainAdapter` 2단계 전환
+
+> 2026-11-30에 `antigravity.google/docs/models`·`/docs/plans`·`/docs/cli/headless`와 `google-gemini/gemini-cli` Discussion #27274를 직접 대조했다. 앞의 설계(원문 패스스루 + 앞단 라우터)는 그대로 유효하고, 이 절은 **무엇으로·얼마나** 호출하는지를 확정한다.
+
+### 1) 진입 경로 — `gemini` CLI가 아니라 `agy` 하나뿐
+
+- 2026-05-19 구글 공지(Discussion #27274)로 터미널 경험이 **`Gemini CLI` → `Antigravity CLI`(`agy`, Go로 작성)** 로 넘어갔다. **2026-06-18부로 `Gemini CLI`는 Google AI Pro·Ultra 및 무료 사용자 요청을 받지 않는다**(Gemini Code Assist IDE 확장·GitHub 연동분도 동일). 기업 라이선스(Gemini Code Assist Standard/Enterprise, Google Cloud)와 **유료 API 키**는 계속 지원된다.
+- 따라서 **월 7,300원 학생 할인 Google AI Pro 구독으로 Neon을 쓰는 경로는 `agy` 하나**다. `gemini` CLI를 유료 API 키로 돌리는 것은 구독 세션이 아니라 종량제(입력 $3·출력 $15/1M)다.
+- `agy`는 Agent Skills·Hooks·Subagents·Extensions(Antigravity 플러그인)를 그대로 갖는다 — Dryforge 플러그인도 `agy plugin install …/antigravity` 경로를 지원한다([`dryforge-bounded-autonomy`](2026-11-29-dryforge-bounded-autonomy.md)).
+
+### 2) Google AI Pro에서 실제로 열리는 것
+
+공식 모델 표(2026-11-30 확인):
+
+| 모델 | Free·AI Plus | Google AI Pro(유료) | 비고 |
+|---|---|---|---|
+| `Gemini 4 Neon` | ❌ | ✅ | 새 대화의 기본 모델, 컨텍스트 최대 **512K** |
+| `Gemini 4 Carbon` · `Gemini 4 Argon` | ❌ | ✅ | |
+| `Gemini 4 Hydrogen` | ✅ | ✅ | 실행(executor) 기본값, 무료 플랜의 기본 모델 |
+| `Orchestrator` | ❌ | ✅ | 플래너 기본 Neon + 실행기 기본 Hydrogen |
+
+- **추론 강도**: `low` · `medium`(기본) · `high` · `Extra`. CLI에서는 `low`/`medium`/`high`/`xhigh`이고 `--model gemini-4-neon-xhigh` 또는 `--effort xhigh`처럼 준다.
+- **`Orchestrator`는 앞단 라우터와 층이 다르다**: 프롬프트를 한 번 분류해 한 모델로 보내는 라우터가 아니라, 한 대화 안에서 플래너(Neon)가 계획·검토하고 실행기(Hydrogen)가 검색·편집·빌드·테스트를 하는 **두 모델 협업 모드**다. "대시보드 → (파이썬) 라우터 → Neon 세션" 구조를 대체하지 않고, **Neon 세션 안에서 토큰을 아끼는 옵션**으로 본다.
+- **모델 은퇴 주의(2026-11-30부)**: `Gemini 4 Argon` · `Gemini 3.8 Flash` · `GPT-OSS-120b` · `Claude 4.6` 계열이 이날자로 빠진다. **`--model`·모델 ID를 코드에 하드코딩하지 말고 설정값으로 두고, 그날 `agy --help`와 모델 선택창에서 실제 이름을 확인**해 쓴다.
+
+### 3) 한도(Quota) 구조 — 2중이고, Neon은 Gemini 풀을 나눠 쓴다
+
+- 공식 `Plans` 문서: Ultra는 "5시간마다 갱신되는 최대 쿼터 + 최고 주간 한도", **유료 Pro는 "5시간마다 갱신되는 넉넉한 쿼터(주간 한도에 닿을 때까지) + 더 높은 주간 한도"**. 모델 선택창에 뜨는 **`Weekly Limit Remaining`·`Five Hour Limit Remaining`** 두 줄이 이 구조다.
+- **차감은 횟수가 아니라 일한 양**: "rate limits correlate with the amount of work done by the agent" — 단순한 작업은 프롬프트를 더 받고, 복잡한 작업은 쿼터를 더 먹는다. 그래서 "프롬프트 N회"로 셀 수 없다.
+- **풀 분리**: Neon·Carbon·Argon은 **shared Gemini quota** 안에서 Hydrogen과 한도를 나눠 쓴다(Neon이 따로 우대받지 않는다). **Claude·GPT 계열은 별도 풀**이다. → **무거운 코딩을 Claude Code(Claude 풀)에 넘기면 Gemini 쿼터는 줄지 않는다**는 뜻이라, Phase 2·3의 역할 분담(Neon은 판단, Claude Code는 구현)이 한도 면에서도 맞다.
+- **남은 양 확인**: 모델 선택창과 Settings 페이지(모델별 baseline 쿼터 사용량). 대화형 CLI의 `/usage`·`/quota`도 안내되지만 **버전에 따라 이름이 다를 수 있으니 `agy --help`로 한 번 확인**한다.
+- **초과분은 기본으로 막아 둔다**: Pro·Ultra는 AI 크레딧(또는 1회성 프로모션 크레딧)으로 baseline 너머를 쓸 수 있고, Settings의 `AI Credit Overages`가 `Never`/`Always`다. **`Never`면 한도가 바닥나도 결제가 자동으로 나가지 않는다** — 자동화에는 `Never`가 기본값이어야 한다.
+- **공식 수치 비공개**: 용량 기반이라 주간 한도의 절대 토큰·달러 값은 공식 문서에 없다. 커뮤니티의 "주간 API 환산 약 $520"은 **비공식 추정**이므로 계획 근거로 쓰지 않는다.
+- **운영 결론**: 앞단 무료 Groq 라우터로 잡무를 쳐내고 **Neon은 `medium` 위주로 "무엇을 누구에게 시킬지" 판단에만** 쓴다. `Neon high/xhigh`로 무거운 코딩을 직접 돌리면 주간 한도가 며칠 만에 닳는다는 사용자 후기가 많다(체감값, 비공식).
+
+### 4) 호출 방법 — `LocalSessionAdapter`가 실제로 부를 명령
+
+`agy`는 헤드리스(print) 모드를 공식 지원한다. `control-room` 백엔드는 이걸 서브프로세스로 부르고 **stdout만** 응답으로 쓴다(진단·인증 안내는 stderr로 가서 원문이 오염되지 않는다).
+
+| 목적 | 명령 | 돌려받는 것 |
+|---|---|---|
+| 한 번 묻고 끝 | `agy -p "<원문>" --output-format json` | `conversation_id`·`status`·`response`·`usage`(input/output/thinking/cache_read/total)·`duration_seconds` |
+| 이어 묻기 | `agy -p "…" --continue` 또는 `--conversation <conversation_id>` | 같은 형태, 기억 유지 |
+| 한 프로세스로 여러 턴 | `agy --input-format stream-json --output-format stream-json` (stdin에 `{"event":"user","message":{"content":"…"}}`) | `init` → `step_update`(델타) → 턴마다 `result` |
+| 구조 고정 출력 | `--json-schema '{…}'` | `structured_output` (라우터 분류 JSON에도 쓸 수 있다) |
+| 모델·강도 | `--model gemini-4-neon` · `--effort medium` | — |
+
+- **지속 세션**: 대시보드는 **`--input-format stream-json` 프로세스 하나를 띄워 두고 턴을 밀어 넣는 방식**이 맞다. 매 턴 새 프로세스를 띄우는 `-p`+`--conversation`보다 기동·워밍업 비용이 없고, "한 세션은 한 번에 한 작업" 제약도 그대로 지킨다.
+- **자격증명**: 헤드리스는 **대화형 `agy`로 한 번 로그인해 둔 캐시 자격증명**을 쓴다. 터미널이 없는 곳에서 미인증이면 매달리지 않고 `authentication required`로 끝난다 → **재로그인 필요를 대시보드가 감지해 `결정` 탭에 카드로 띄우는** 처리가 필요하다.
+- **MCP 등록**: `agy mcp add [--type stdio|http] [--header "…"] <이름> <명령|URL>`, 확인은 `agy mcp list`/`enable`/`disable`, 대화형은 `/mcp` 패널. 설정 파일은 전역 `~/.gemini/config/mcp_config.json`, 워크스페이스 `.agents/mcp_config.json`(수동 편집)로 알려져 있으나 **공식 MCP 문서 페이지가 이날 열리지 않아 경로는 2차 출처 기준**이다 — `agy mcp list`와 `agy mcp add --help`로 1회 확인한다. **플래그는 이름 앞에 와야 하고**, 인자 순서도 `agy mcp add --help`로 확인한다(문서·블로그가 갈린다).
+- **`control-room` 쪽 주의**: `control-room`은 `/mcp`·`/mcp-agenda`를 FastAPI 앱에 얹어 노출하고 에이전트 호출은 **Bearer 토큰**(`bearer_matches`, 토큰 미설정 시 전원 거부)으로 막는다. `agy mcp add --header "Authorization: Bearer …"`로 넣으면 **그 토큰이 `mcp_config.json`에 평문으로 저장**되므로 ① 저장소 밖 경로에만 두고 ② 파일 권한을 좁히고 ③ 재발급 가능한 토큰만 쓴다(셸 변수로 넘겨도 파일에는 확장된 값이 남는다).
+- **로컬 전용 경계**: 이 구조는 PC에서 도는 로컬 세션이다. 오라클 리눅스로 옮겨 서버처럼 쓰는 것은 구글 로그인·자격증명 문제로 권하지 않는다(2026-11-29 결론 그대로).
+
+### 5) `BrainAdapter` 2단계 전환 — 지금 갈아끼울 수 있게
+
+```python
+# backend/app/brain/base.py (제안)
+class BrainAdapter(Protocol):
+    name: str
+    def ask(self, messages: list[Message], *, tools: list[ToolSpec] | None,
+            session_id: str | None, model: str, effort: str) -> BrainReply: ...
+    def stream(self, messages, *, tools=None, session_id=None, ...) -> Iterator[BrainChunk]: ...
+    def close(self) -> None: ...
+```
+
+- **1단계(현재) `LocalSessionAdapter`**: 위 `agy` 헤드리스 세션을 서브프로세스로 잡고 원문을 그대로 넣어 `response`를 그대로 돌려준다. `conversation_id`를 `session_id`로 저장해 이어 붙인다.
+- **2단계(추후) `OfficialNeonAdapter`**: 구글이 구독 OAuth/연동 API를 공식 지원하면 **이 구현체만** 추가한다. **UI·DB·`/mcp`·Groq 라우터·`결정` 탭 코드는 한 줄도 바뀌지 않아야 한다** — 그래서 1단계부터 `agy`의 명령·플래그·출력 파싱을 전부 `BrainAdapter` 뒤에 가둔다.
+- **계약(공통 테스트)**: ① 응답 패스스루(사용자 원문과 `response`가 왜곡 없이 대응) ② 한도 소진·인증 실패를 **구조화된 오류**로 올림(조용히 다른 모델로 바꿔 답하지 않음 — 라우터가 결정) ③ `session_id` 없이도 동작 ④ 스트리밍 델타 순서 보존. 이 4개를 어댑터 공통 테스트로 두면 구현체 교체가 안전하다.
+- **기억 연결**: 매 턴 요약 1줄을 `control-room` DB에 남기고, 새 세션 첫 턴에 그 요약을 시스템 프롬프트로 주입한다(세션 기억 ↔ 대시보드 DB 단방향 동기화).
+
+### 6) 프라이버시 — "구독이니 안전하다"고 말하면 안 되는 부분
+
+- **Gemini 앱**(개인 Google 계정)은 Google `Gemini Apps Privacy Hub`(2026-12-02 갱신, Privacy Notice 2026-11-16) 기준으로, 데이터를 "Maintain and improve our services" 목적으로 쓰고 "These uses extend to the generative AI models…"라고 적는다. **유료 Pro 예외 조항이 없고**, 일부는 사람 검토자가 본다. 대신 2026-11-16 업데이트로 **기록 보관(History)과 학습 사용(chat content incl. text & attachments) 설정이 분리**되어, 기록을 유지하면서 학습만 끄는 선택이 생겼다.
+- **학습 제외가 명시된 쪽**은 Workspace(회사·학교) 데이터와 **유료 API 키**다. 즉 "구독 세션이라 프라이버시가 안전"이 아니라 **"API 키가 아니라서 종량 과금이 없다"** 가 정확한 차이다.
+- **`agy`(Antigravity CLI)로 주고받는 코드·프롬프트의 학습 사용 여부는 공식 문서에서 확인하지 못했다(미확인)**. 사적인 문서·민감 코드를 넣을 때는 이 점을 전제로 다룬다.
+
 ## 참고 링크
 
 - 모델 스펙·가격·무료 티어: [`Gemini 4 Neon / Hydrogen`](../03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md)
+- 2026-11-30 보강 원문: https://antigravity.google/docs/models · https://antigravity.google/docs/plans · https://antigravity.google/docs/cli/headless · https://github.com/google-gemini/gemini-cli/discussions/27274 · https://support.google.com/gemini/answer/13594961
+- 전체 적용 순서: [`에이전트 환경 통합 로드맵(Phase 0~4)`](2026-11-30-agent-architecture-roadmap.md)
 - 관제 앱·세션 층위: [`Orca`](2026-11-29-orca.md)
 - 구독 세션으로 위임하는 선례: [`Hermes에 Claude Code를 OAuth로 붙이기`](2026-11-28-hermes-claude-code-oauth.md)
 - 무료 모델 한도(Groq·Hydrogen): [`무료 LLM 3종 비교`](../03-models-and-apis/2026-11-29-free-llm-compare.md)

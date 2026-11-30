@@ -1,8 +1,10 @@
 # tech-archive — 에이전트용 읽기 안내
 
-이 저장소는 사용자의 **개인 기술 아카이브**다. 2026-11-11 ~ 2026-11-29 사이에 조사한 AI·에이전트·자동화·인프라 주제를 문서 45개로 정리했고, 각 문서는 "그때 확인한 사실 + 사용자 환경(Hermes·control-room·shorts-pipeline·campo·오라클 서버)에 붙이는 설계"다.
+이 저장소는 사용자의 **개인 기술 아카이브**다. 2026-11-11 ~ 2026-11-30 사이에 조사한 AI·에이전트·자동화·인프라 주제를 문서 47개로 정리했고, 각 문서는 "그때 확인한 사실 + 사용자 환경(Hermes·control-room·shorts-pipeline·campo·오라클 서버)에 붙이는 설계"다.
 
 **답을 찾을 때 이 파일을 다 읽지 말고 `README.md`의 [상황별 인덱스] 표에서 1~2개 문서를 고른 뒤, 그 문서의 `**한 줄**`(결론)과 `**읽을 때**`(적용 시점)를 확인하고 `## 에이전트 적용 방안`부터 읽는다.**
+
+**"무엇부터 붙이지"를 정할 때는 예외로 [`01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md`](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md)를 먼저 본다** — Phase 0~4 체크리스트·의존성·완료 증거·하지 말 것이 한 장에 있다.
 
 ## 반드시 지킬 것
 
@@ -15,6 +17,8 @@
 
 | 필요한 것 | 위치 |
 |---|---|
+| **적용 순서·Phase·다음 단계** | `01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md` |
+| **Claude 한도 소진 대응**(로컬·무료 모델 폴백) | `02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md` |
 | 상황 → 문서 고르기 | `README.md` §상황별 인덱스 |
 | 프로젝트별 관련 문서 | `README.md` §프로젝트별 지도 |
 | 문서 목록·한 줄 요약 | `README.md` §카테고리별 표 |
