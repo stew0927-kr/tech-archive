@@ -39,5 +39,6 @@
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.7): [클로드 스킬 설치 경로와 보안 감사 스킬 적용 시점](2026-11-15-skills-install-paths.md) — 설치 경로 규칙 위에 실제 디자인 스킬 5종을 얹은 기록
+- 🤝 이 문서와 함께 쓰기 (0.7): [Spotted in Prod에서 고른 캠포 UI 레퍼런스 7개 — 지도 핀·지도↔리스트·사진 앨범·Liquid Glass 탭·온보딩·경로 애니메이션](../06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md) — 이 레퍼런스를 클로드 디자인 스킬(impeccable·ui-ux-pro-max·apple liquid glass)에 물려 UI 개선을 시킬 때
 
 <!-- GRAPH_LINKS_END -->

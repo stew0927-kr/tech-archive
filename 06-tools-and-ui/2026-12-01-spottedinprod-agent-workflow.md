@@ -72,4 +72,8 @@ relations:
 - 🤝 함께 쓰기 (0.8): [Playwright vs Playwriter — 격리 브라우저를 새로 띄울 것인가, 내 크롬 탭에 붙을 것인가](../02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) — Playwright/Playwriter로 로그인 없이 클립 목록·태그·mp4 URL을 수집하는 구조
 - 🤝 함께 쓰기 (0.6): [클로드 코드 플러그인 34가지 — 설치 명령·저장소·라이선스 한 번에 (learn.bizni.us 원문 수록)](../02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) — 수집한 레퍼런스를 Impeccable·UI 디자인 스킬과 함께 시안 개선에 활용
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [Spotted in Prod에서 고른 캠포 UI 레퍼런스 7개 — 지도 핀·지도↔리스트·사진 앨범·Liquid Glass 탭·온보딩·경로 애니메이션](2026-12-01-spottedinprod-campo-ui-references.md) — 같은 사이트에서 클립을 모으는 절차·함정은 그 문서, 고른 결과가 이 문서
+
 <!-- GRAPH_LINKS_END -->

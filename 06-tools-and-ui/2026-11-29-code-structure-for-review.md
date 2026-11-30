@@ -54,4 +54,8 @@ relations:
 - 🤝 함께 쓰기 (0.7): [Hermes 훅 하네스 — "프롬프트 말고 코드로 강제하기"](../01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) — 결정론적 강제는 코드로 — 같은 원칙의 실행 사례
 - 🤝 함께 쓰기 (0.7): [종이인형 신화 쇼츠 — papercraft 엔진과 반자동 파이프라인](../04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) — 이 원칙으로 shorts-pipeline PR을 쪼갠다
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [Spotted in Prod에서 고른 캠포 UI 레퍼런스 7개 — 지도 핀·지도↔리스트·사진 앨범·Liquid Glass 탭·온보딩·경로 애니메이션](2026-12-01-spottedinprod-campo-ui-references.md) — 레퍼런스 값을 컴포넌트 상수로 뽑아 상위 모델이 다시 뜯어볼 수 있게 (캠포 앱 코드)
+
 <!-- GRAPH_LINKS_END -->

@@ -2,12 +2,12 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 60,
-    "edges": 104,
+    "documents": 61,
+    "edges": 107,
     "not_connected": 3,
     "by_type": {
       "alternative": 26,
-      "synergy": 57,
+      "synergy": 60,
       "depends_on": 15,
       "guards": 6
     }
@@ -531,7 +531,7 @@
         "#설치"
       ],
       "out_degree": 0,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-27-claude-code-mods-4.md",
@@ -1033,7 +1033,7 @@
         "#shorts-pipeline"
       ],
       "out_degree": 2,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "06-tools-and-ui/2026-12-01-spottedinprod-agent-workflow.md",
@@ -1052,6 +1052,26 @@
         "#campo"
       ],
       "out_degree": 2,
+      "in_degree": 1
+    },
+    {
+      "id": "06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md",
+      "category": "06-tools-and-ui",
+      "title": "Spotted in Prod에서 고른 캠포 UI 레퍼런스 7개 — 지도 핀·지도↔리스트·사진 앨범·Liquid Glass 탭·온보딩·경로 애니메이션",
+      "date": "2026-12-01",
+      "summary": "Spotted in Prod에서 캠포 화면에 맞는 클립 7개를 골라 클립 ID·태그·저장 수·기록일·`.mp4` URL까지 확인 — 지도·시트 모션은 정지 캡처가 아니라 6컷 프레임 스트립이나 mp4 자체를 클로드에 넘겨야 재현된다",
+      "tags": [
+        "#campo",
+        "#UI레퍼런스",
+        "#SpottedInProd",
+        "#LiquidGlass",
+        "#바텀시트",
+        "#지도UI",
+        "#온보딩",
+        "#멀티모달",
+        "#클로드코드"
+      ],
+      "out_degree": 3,
       "in_degree": 0
     }
   ],
@@ -1783,6 +1803,27 @@
       "type": "synergy",
       "weight": 0.8,
       "note": "Playwright/Playwriter로 로그인 없이 클립 목록·태그·mp4 URL을 수집하는 구조"
+    },
+    {
+      "source": "06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md",
+      "target": "02-claude-code-and-mcp/2026-11-26-design-skills-5.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "이 레퍼런스를 클로드 디자인 스킬(impeccable·ui-ux-pro-max·apple liquid glass)에 물려 UI 개선을 시킬 때"
+    },
+    {
+      "source": "06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md",
+      "target": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "레퍼런스 값을 컴포넌트 상수로 뽑아 상위 모델이 다시 뜯어볼 수 있게 (캠포 앱 코드)"
+    },
+    {
+      "source": "06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md",
+      "target": "06-tools-and-ui/2026-12-01-spottedinprod-agent-workflow.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 사이트에서 클립을 모으는 절차·함정은 그 문서, 고른 결과가 이 문서"
     }
   ],
   "backlinks": [
@@ -2151,6 +2192,13 @@
       "note": "설치 경로 규칙 위에 실제 디자인 스킬 5종을 얹은 기록"
     },
     {
+      "source": "02-claude-code-and-mcp/2026-11-26-design-skills-5.md",
+      "target": "06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "이 레퍼런스를 클로드 디자인 스킬(impeccable·ui-ux-pro-max·apple liquid glass)에 물려 UI 개선을 시킬 때"
+    },
+    {
       "source": "02-claude-code-and-mcp/2026-11-27-claude-code-mods-4.md",
       "target": "01-agents-and-orchestration/2026-11-29-orca.md",
       "type": "alternative",
@@ -2513,6 +2561,20 @@
       "type": "guards",
       "weight": 0.8,
       "note": "폰 화면 자동화가 약관상 어디까지 위험한지 먼저 확인하는 안전장치"
+    },
+    {
+      "source": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",
+      "target": "06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "레퍼런스 값을 컴포넌트 상수로 뽑아 상위 모델이 다시 뜯어볼 수 있게 (캠포 앱 코드)"
+    },
+    {
+      "source": "06-tools-and-ui/2026-12-01-spottedinprod-agent-workflow.md",
+      "target": "06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 사이트에서 클립을 모으는 절차·함정은 그 문서, 고른 결과가 이 문서"
     }
   ]
 }
