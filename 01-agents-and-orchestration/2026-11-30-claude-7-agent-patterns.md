@@ -426,4 +426,8 @@ tools: [쓸 도구, 비워두면 전부 상속]
 - 🤝 함께 쓰기 (0.7): [MCP 4종 조사 — 구글·Composio·Baalda·(미확인)hapoprame](../02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md) — 도구 에이전트를 만들 때 고르는 MCP 서버 목록
 - 🤝 함께 쓰기 (0.6): [클로드 스킬 설치 경로와 보안 감사 스킬 적용 시점](../02-claude-code-and-mcp/2026-11-15-skills-install-paths.md) — 스킬 에이전트의 설치 경로(.claude/skills vs ~/.claude/skills)
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.5): [Basic Memory — 마크다운 폴더 하나를 모든 AI의 공용 기억으로 (Claude 아티팩트 세팅 가이드 정리 + 우리 환경 비교)](2026-11-30-basic-memory-mcp.md) — 도구·스킬 패턴에 '기억'을 더하는 층 — MCP 서버 한 개로 붙는 가장 싼 형태
+
 <!-- GRAPH_LINKS_END -->

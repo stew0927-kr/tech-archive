@@ -216,5 +216,6 @@ control-room/
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🔗 이 문서를 선행 조건으로 참조함 (0.9): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](2026-11-30-agent-architecture-roadmap.md) — Phase 3 협업 창구 규약
+- ↔️ 비교/대안으로 참조함 (0.4): [Basic Memory — 마크다운 폴더 하나를 모든 AI의 공용 기억으로 (Claude 아티팩트 세팅 가이드 정리 + 우리 환경 비교)](2026-11-30-basic-memory-mcp.md) — 에이전트끼리 상태를 넘기는 두 방식 — 폴더 이동(우리 쪽) vs MCP 읽기·쓰기(Basic Memory)
 
 <!-- GRAPH_LINKS_END -->

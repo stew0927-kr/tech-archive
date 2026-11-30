@@ -165,4 +165,9 @@ Claude Code 데스크톱 앱 문서(`code.claude.com/docs/en/desktop`), 데스�
 - 🤝 함께 쓰기 (0.5): [Isom Studio 구조 이식 — 편(Episode) 단위 편집기 설계](2026-11-29-isom-studio.md) — 대화형 편집(글) vs 편 단위 편집기(우리 UI)의 역할 분담
 - ↔️ 비교/대안 (0.5): [HyperFrames — 영상 제작 MCP 두 갈래](../02-claude-code-and-mcp/2026-11-25-hyperframes-mcp.md) — HyperFrames를 클로드 코드에 CLI로 설치하는 길 vs HeyGen MCP 커넥터로 붙이는 길; 라이선스(Apache 2.0) 확인
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [클로드 코드 플러그인 34가지 — 설치 명령·저장소·라이선스 한 번에 (learn.bizni.us 원문 수록)](../02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) — HyperFrames·Remotion·whisper를 같은 클로드 코드 폴더 셋 위에서 쓰는 실제 작업 순서
+- 🤝 이 문서와 함께 쓰기 (0.7): [이어샷(Earshot) — 클로드에게 '귀'를 달아 효과음을 코드로 고르고 만들기 (learn.bizni.us 원문 수록)](2026-11-30-earshot-sfx-guide.md) — 원문이 브랜드 시트 항목으로 말한 '효과음'을 실제로 채우는 도구
+
 <!-- GRAPH_LINKS_END -->

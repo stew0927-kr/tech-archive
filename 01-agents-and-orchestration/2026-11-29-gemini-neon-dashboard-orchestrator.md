@@ -234,6 +234,7 @@ class BrainAdapter(Protocol):
 - 🔗 이 문서를 선행 조건으로 참조함 (1.0): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](2026-11-30-agent-architecture-roadmap.md) — Phase 2 두뇌·라우팅 설계의 원문
 - 🤝 이 문서와 함께 쓰기 (0.8): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](2026-11-30-claude-7-agent-patterns.md) — 라우터·오케스트레이터 패턴의 현재 구현(3단 라우팅·BrainAdapter)
 - 🤝 이 문서와 함께 쓰기 (0.7): [가상 오피스 UI — 서브에이전트를 눈으로 보는 스킬](2026-11-29-agent-office-ui.md) — 대시보드에 얹을 진행 시각화 뷰 후보
+- 🤝 이 문서와 함께 쓰기 (0.7): [Basic Memory — 마크다운 폴더 하나를 모든 AI의 공용 기억으로 (Claude 아티팩트 세팅 가이드 정리 + 우리 환경 비교)](2026-11-30-basic-memory-mcp.md) — Claude 한도 소진 후 agy·Neon으로 넘어갈 때 '작업 맥락'을 들고 가는 통로
 - 🤝 이 문서와 함께 쓰기 (0.5): [지식 그래프(relations) — 문서끼리 관계를 적어 에이전트가 최신 문서를 스스로 찾게 하기](2026-11-30-knowledge-graph-relations.md) — GRAPH.json을 대시보드가 읽어 문서 지도를 그리는 용도
 
 <!-- GRAPH_LINKS_END -->

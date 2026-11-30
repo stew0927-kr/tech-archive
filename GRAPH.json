@@ -2,14 +2,14 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 50,
-    "edges": 65,
+    "documents": 54,
+    "edges": 82,
     "not_connected": 3,
     "by_type": {
-      "alternative": 21,
-      "synergy": 32,
+      "alternative": 25,
+      "synergy": 44,
       "depends_on": 10,
-      "guards": 2
+      "guards": 3
     }
   },
   "types": {
@@ -169,7 +169,7 @@
         "#decisions"
       ],
       "out_degree": 3,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
@@ -190,7 +190,7 @@
         "#스킬"
       ],
       "out_degree": 1,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
@@ -213,7 +213,7 @@
         "#BrainAdapter"
       ],
       "out_degree": 3,
-      "in_degree": 4
+      "in_degree": 5
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
@@ -288,7 +288,27 @@
         "#MCP"
       ],
       "out_degree": 8,
-      "in_degree": 2
+      "in_degree": 3
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "category": "01-agents-and-orchestration",
+      "title": "Basic Memory — 마크다운 폴더 하나를 모든 AI의 공용 기억으로 (Claude 아티팩트 세팅 가이드 정리 + 우리 환경 비교)",
+      "date": "2026-11-30",
+      "summary": "Basic Memory는 `~/basic-memory` 같은 **내 마크다운 폴더**를 MCP(`bm_search`·`bm_read`·`bm_write`)로 노출해 Claude Desktop·Claude Code·Cursor·ChatGPT가 같은 노트를 읽고 쓰게 하는 무료 오픈소스 도구로, 대화 중 저장한 결정·버그가 다음 세션·다른 모델에서 그대로 이어진다(로컬 무료 / 클라우드는 유료)",
+      "tags": [
+        "#BasicMemory",
+        "#MCP",
+        "#기억",
+        "#마크다운",
+        "#Obsidian",
+        "#tech-archive",
+        "#control-room",
+        "#ClaudeCode",
+        "#로컬"
+      ],
+      "out_degree": 5,
+      "in_degree": 1
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
@@ -313,7 +333,7 @@
         "#원문수록"
       ],
       "out_degree": 7,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
@@ -333,7 +353,7 @@
         "#control-room"
       ],
       "out_degree": 3,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-11-claude-code-modes.md",
@@ -363,7 +383,7 @@
         "#설치경로"
       ],
       "out_degree": 1,
-      "in_degree": 1
+      "in_degree": 3
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-16-agent-instruction-file-limits.md",
@@ -438,7 +458,7 @@
         "#커넥터"
       ],
       "out_degree": 2,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md",
@@ -482,7 +502,7 @@
         "#모니터링"
       ],
       "out_degree": 0,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md",
@@ -530,6 +550,26 @@
       "in_degree": 1
     },
     {
+      "id": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "클로드 코드 플러그인 34가지 — 설치 명령·저장소·라이선스 한 번에 (learn.bizni.us 원문 수록)",
+      "date": "2026-11-30 (원문 게시 2026-11-29)",
+      "summary": "클로드 코드에 붙일 수 있는 플러그인·스킬·MCP 34개를 설치 명령·별 수·라이선스까지 한 표로 정리한 글(33개 무료, Higgsfield MCP만 사용량 과금) — 그중 지금 우리 환경에 실제로 값이 나오는 것은 5~6개뿐이고, 나머지는 라이선스 표기가 없거나 이미 있는 도구와 겹친다",
+      "tags": [
+        "#ClaudeCode",
+        "#플러그인",
+        "#스킬",
+        "#MCP",
+        "#설치가이드",
+        "#라이선스",
+        "#토큰절약",
+        "#shorts-pipeline",
+        "#campo"
+      ],
+      "out_degree": 5,
+      "in_degree": 2
+    },
+    {
       "id": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
       "category": "02-claude-code-and-mcp",
       "title": "Claude Code 한도 소진 시 갈아타기 — `claude-code-local`(`keep going`)과 `StopFailure` 훅",
@@ -549,6 +589,25 @@
       ],
       "out_degree": 2,
       "in_degree": 3
+    },
+    {
+      "id": "02-claude-code-and-mcp/2026-11-30-claude-trader-skill-sec.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "클로드 트레이더 스킬(Trader Skill) — SEC 공시·실적·의원 거래를 공개 자료로 직접 읽기 (learn.bizni.us 원문 수록)",
+      "date": "2026-11-30 (원문 게시 2026-11-22)",
+      "summary": "트레이더 스킬은 MIT 무료 스킬 11개 묶음으로, SEC 13F·10-Q/10-K·8-K와 미국 하원 거래 공시를 **공개 자료에서 직접** 읽어 표로 만들고, 주문으로 이어지는 것은 `broker` 하나뿐이며 그마저 주문마다 명시적 '예'를 받게 설계돼 있다(종목 추천·수익 약속 없음, 국내 공시 미지원, 공시는 최대 45일 지연)",
+      "tags": [
+        "#클로드스킬",
+        "#미국주식",
+        "#SEC",
+        "#13F",
+        "#공시",
+        "#MCP",
+        "#투자도구",
+        "#오픈소스"
+      ],
+      "out_degree": 3,
+      "in_degree": 0
     },
     {
       "id": "03-models-and-apis/2026-11-29-free-llm-compare.md",
@@ -640,7 +699,7 @@
         "#파이프라인"
       ],
       "out_degree": 1,
-      "in_degree": 6
+      "in_degree": 7
     },
     {
       "id": "04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md",
@@ -656,7 +715,25 @@
         "#워크플로우"
       ],
       "out_degree": 3,
-      "in_degree": 0
+      "in_degree": 2
+    },
+    {
+      "id": "04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md",
+      "category": "04-video-and-content-ai",
+      "title": "이어샷(Earshot) — 클로드에게 '귀'를 달아 효과음을 코드로 고르고 만들기 (learn.bizni.us 원문 수록)",
+      "date": "2026-11-30 (원문 게시 2026-11-17)",
+      "summary": "이어샷은 소리 파일을 「말·점수·스펙트로그램」으로 바꿔 클로드가 **소리를 읽고 판단**하게 하는 MIT 오픈소스 MCP 서버로, 코드로 들어 있는 효과음 252개 중에서 고르고 없으면 물리 합성 코드로 만들어 스스로 다듬는다(uv·ffmpeg·모델 1.1GB 전제, CPU로 동작)",
+      "tags": [
+        "#Earshot",
+        "#효과음",
+        "#MCP",
+        "#영상AI",
+        "#shorts-pipeline",
+        "#오픈소스",
+        "#클로드코드"
+      ],
+      "out_degree": 4,
+      "in_degree": 1
     },
     {
       "id": "05-infra-and-device/2026-11-16-vworld-ngii-api.md",
@@ -1033,6 +1110,41 @@
       "note": "Phase 0 기반 인스턴스 확보 절차"
     },
     {
+      "source": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "target": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "에이전트끼리 상태를 넘기는 두 방식 — 폴더 이동(우리 쪽) vs MCP 읽기·쓰기(Basic Memory)"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "target": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Claude 한도 소진 후 agy·Neon으로 넘어갈 때 '작업 맥락'을 들고 가는 통로"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Phase 2~3에서 모델을 갈아탈 때 세션 맥락을 넘기는 자리에 이 MCP를 놓을 수 있는지"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "target": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "도구·스킬 패턴에 '기억'을 더하는 층 — MCP 서버 한 개로 붙는 가장 싼 형태"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "target": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 '문서를 잇는 지식 그래프'지만 이쪽은 가중치·관계 타입이 없는 [[링크]] 수준 — 대체가 아니라 역할 분담"
+    },
+    {
       "source": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
       "target": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
       "type": "synergy",
@@ -1173,6 +1285,41 @@
       "note": "둘 다 Anthropic의 신청·대기 프로그램 — 조건과 심사가 다르다"
     },
     {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "target": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "Claude-Mem·Graphify와 Basic Memory가 겹치는 '세션 간 기억' 자리를 어디에 둘지"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "target": "02-claude-code-and-mcp/2026-11-15-skills-install-paths.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "플러그인 vs 스킬 폴더 vs MCP 등록 — 설치 위치가 갈리는 지점"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "target": "02-claude-code-and-mcp/2026-11-27-claude-code-mods-4.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "같은 '클로드 코드에 붙이는 도구'를 Mod/마켓플레이스 쪽에서 고른 목록"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "target": "04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "HyperFrames·Remotion·whisper를 같은 클로드 코드 폴더 셋 위에서 쓰는 실제 작업 순서"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "target": "04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "이 목록의 '영상·이미지·소리' 칸에 있는 Earshot을 단독 문서로 확장한 것"
+    },
+    {
       "source": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
       "target": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
       "type": "alternative",
@@ -1185,6 +1332,27 @@
       "type": "depends_on",
       "weight": 0.8,
       "note": "폴백에 쓸 무료 모델의 한도·품질 비교가 전제"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-trader-skill-sec.md",
+      "target": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
+      "type": "guards",
+      "weight": 0.7,
+      "note": "이 묶음의 risk/broker 게이트(주문 하나마다 '예')는 승인 범위 안에서만 실행하는 하네스의 실제 사례"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-trader-skill-sec.md",
+      "target": "02-claude-code-and-mcp/2026-11-15-skills-install-paths.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "플러그인 설치 vs ~/.claude/skills 직접 복사 — 이름 앞에 묶음 이름이 붙는 차이"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-trader-skill-sec.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "같은 '링크 한 줄로 스킬 묶음 설치' 패턴 — 34개 목록 밖의 스킬 사례"
     },
     {
       "source": "03-models-and-apis/2026-11-29-free-llm-compare.md",
@@ -1241,6 +1409,34 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "브랜드 시트·무음 컷·스토리보드 승인 루프를 shorts-pipeline 단계로 이식"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md",
+      "target": "02-claude-code-and-mcp/2026-11-25-hyperframes-mcp.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "같은 클로드 코드 영상 경로 — HyperFrames는 화면 합성, Earshot은 소리 판단"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "플러그인 34개 목록의 '영상·이미지·소리' 칸에 있던 항목을 단독으로 확장"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md",
+      "target": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "TTS·모션 뒤에 얹을 효과음 레이어 후보 — 우리 파이프라인에 없는 단계"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md",
+      "target": "04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "원문이 브랜드 시트 항목으로 말한 '효과음'을 실제로 채우는 도구"
     },
     {
       "source": "05-infra-and-device/2026-11-26-cloudflare-pages-upload.md",
@@ -1343,6 +1539,13 @@
       "note": "Phase 3 협업 창구 규약"
     },
     {
+      "source": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
+      "target": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "에이전트끼리 상태를 넘기는 두 방식 — 폴더 이동(우리 쪽) vs MCP 읽기·쓰기(Basic Memory)"
+    },
+    {
       "source": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
       "target": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
       "type": "synergy",
@@ -1364,6 +1567,13 @@
       "note": "승인 범위 안에서만 실행하는 bounded autonomy와 같은 결론"
     },
     {
+      "source": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-trader-skill-sec.md",
+      "type": "guards",
+      "weight": 0.7,
+      "note": "이 묶음의 risk/broker 게이트(주문 하나마다 '예')는 승인 범위 안에서만 실행하는 하네스의 실제 사례"
+    },
+    {
       "source": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
       "target": "01-agents-and-orchestration/2026-11-29-agent-office-ui.md",
       "type": "synergy",
@@ -1376,6 +1586,13 @@
       "type": "depends_on",
       "weight": 1.0,
       "note": "Phase 2 두뇌·라우팅 설계의 원문"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "target": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Claude 한도 소진 후 agy·Neon으로 넘어갈 때 '작업 맥락'을 들고 가는 통로"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
@@ -1491,6 +1708,13 @@
     },
     {
       "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Phase 2~3에서 모델을 갈아탈 때 세션 맥락을 넘기는 자리에 이 MCP를 놓을 수 있는지"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
       "target": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
       "type": "depends_on",
       "weight": 0.9,
@@ -1504,11 +1728,46 @@
       "note": "로드맵이 '적용 순서'라면 이 문서는 '문서 탐색 순서'"
     },
     {
+      "source": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "Claude-Mem·Graphify와 Basic Memory가 겹치는 '세션 간 기억' 자리를 어디에 둘지"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "target": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "도구·스킬 패턴에 '기억'을 더하는 층 — MCP 서버 한 개로 붙는 가장 싼 형태"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
+      "target": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 '문서를 잇는 지식 그래프'지만 이쪽은 가중치·관계 타입이 없는 [[링크]] 수준 — 대체가 아니라 역할 분담"
+    },
+    {
       "source": "02-claude-code-and-mcp/2026-11-15-skills-install-paths.md",
       "target": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
       "type": "synergy",
       "weight": 0.6,
       "note": "스킬 에이전트의 설치 경로(.claude/skills vs ~/.claude/skills)"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-15-skills-install-paths.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "플러그인 vs 스킬 폴더 vs MCP 등록 — 설치 위치가 갈리는 지점"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-15-skills-install-paths.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-trader-skill-sec.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "플러그인 설치 vs ~/.claude/skills 직접 복사 — 이름 앞에 묶음 이름이 붙는 차이"
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-20-claude-desktop-computer-use.md",
@@ -1523,6 +1782,13 @@
       "type": "alternative",
       "weight": 0.5,
       "note": "HyperFrames를 클로드 코드에 CLI로 설치하는 길 vs HeyGen MCP 커넥터로 붙이는 길; 라이선스(Apache 2.0) 확인"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-25-hyperframes-mcp.md",
+      "target": "04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "같은 클로드 코드 영상 경로 — HyperFrames는 화면 합성, Earshot은 소리 판단"
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md",
@@ -1574,11 +1840,32 @@
       "note": "모드·모델 배분을 실제 플러그인으로 확장한 사례"
     },
     {
+      "source": "02-claude-code-and-mcp/2026-11-27-claude-code-mods-4.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "같은 '클로드 코드에 붙이는 도구'를 Mod/마켓플레이스 쪽에서 고른 목록"
+    },
+    {
       "source": "02-claude-code-and-mcp/2026-11-29-claude-mythos-cvp.md",
       "target": "02-claude-code-and-mcp/2026-11-29-claude-duet.md",
       "type": "alternative",
       "weight": 0.3,
       "note": "둘 다 Anthropic의 신청·대기 프로그램 — 조건과 심사가 다르다"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-trader-skill-sec.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "같은 '링크 한 줄로 스킬 묶음 설치' 패턴 — 34개 목록 밖의 스킬 사례"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "target": "04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "플러그인 34개 목록의 '영상·이미지·소리' 칸에 있던 항목을 단독으로 확장"
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
@@ -1694,10 +1981,38 @@
     },
     {
       "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "target": "04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "TTS·모션 뒤에 얹을 효과음 레이어 후보 — 우리 파이프라인에 없는 단계"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
       "target": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",
       "type": "synergy",
       "weight": 0.7,
       "note": "이 원칙으로 shorts-pipeline PR을 쪼갠다"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "HyperFrames·Remotion·whisper를 같은 클로드 코드 폴더 셋 위에서 쓰는 실제 작업 순서"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md",
+      "target": "04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "원문이 브랜드 시트 항목으로 말한 '효과음'을 실제로 채우는 도구"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "이 목록의 '영상·이미지·소리' 칸에 있는 Earshot을 단독 문서로 확장한 것"
     },
     {
       "source": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",

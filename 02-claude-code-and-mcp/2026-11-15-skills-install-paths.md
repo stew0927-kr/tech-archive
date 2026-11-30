@@ -52,5 +52,7 @@ relations:
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.6): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](../01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md) — 스킬 에이전트의 설치 경로(.claude/skills vs ~/.claude/skills)
+- 🤝 이 문서와 함께 쓰기 (0.6): [클로드 코드 플러그인 34가지 — 설치 명령·저장소·라이선스 한 번에 (learn.bizni.us 원문 수록)](2026-11-30-claude-code-34-plugins.md) — 플러그인 vs 스킬 폴더 vs MCP 등록 — 설치 위치가 갈리는 지점
+- ↔️ 비교/대안으로 참조함 (0.5): [클로드 트레이더 스킬(Trader Skill) — SEC 공시·실적·의원 거래를 공개 자료로 직접 읽기 (learn.bizni.us 원문 수록)](2026-11-30-claude-trader-skill-sec.md) — 플러그인 설치 vs ~/.claude/skills 직접 복사 — 이름 앞에 묶음 이름이 붙는 차이
 
 <!-- GRAPH_LINKS_END -->

@@ -103,6 +103,10 @@ relations:
 - 🤝 함께 쓰기 (0.5): [Gemini 4 Neon 대시보드 오케스트레이터 설계 (Orca/agy + Groq 라우터)](2026-11-29-gemini-neon-dashboard-orchestrator.md) — GRAPH.json을 대시보드가 읽어 문서 지도를 그리는 용도
 - ↔️ 비교/대안 (0.3): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](2026-11-30-agent-architecture-roadmap.md) — 로드맵이 '적용 순서'라면 이 문서는 '문서 탐색 순서'
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [Basic Memory — 마크다운 폴더 하나를 모든 AI의 공용 기억으로 (Claude 아티팩트 세팅 가이드 정리 + 우리 환경 비교)](2026-11-30-basic-memory-mcp.md) — 같은 '문서를 잇는 지식 그래프'지만 이쪽은 가중치·관계 타입이 없는 [[링크]] 수준 — 대체가 아니라 역할 분담
+
 <!-- GRAPH_LINKS_END -->
 ```
 

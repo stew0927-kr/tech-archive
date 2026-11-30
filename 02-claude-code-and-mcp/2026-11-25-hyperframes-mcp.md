@@ -52,5 +52,6 @@ relations:
 **이 문서를 참조하는 문서 (역참조)**
 
 - ↔️ 비교/대안으로 참조함 (0.5): [learn.bizni.us 「클로드로 AI 영상 편집기 만들기」 — 폴더 셋·프롬프트 셋으로 릴스 편집](../04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) — HyperFrames를 클로드 코드에 CLI로 설치하는 길 vs HeyGen MCP 커넥터로 붙이는 길; 라이선스(Apache 2.0) 확인
+- ↔️ 비교/대안으로 참조함 (0.4): [이어샷(Earshot) — 클로드에게 '귀'를 달아 효과음을 코드로 고르고 만들기 (learn.bizni.us 원문 수록)](../04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md) — 같은 클로드 코드 영상 경로 — HyperFrames는 화면 합성, Earshot은 소리 판단
 
 <!-- GRAPH_LINKS_END -->
