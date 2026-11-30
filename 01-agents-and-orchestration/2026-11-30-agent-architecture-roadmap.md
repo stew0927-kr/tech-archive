@@ -67,7 +67,7 @@
 
 ## 4) Phase 2 — 두뇌 & 라우팅 (`BrainAdapter`)
 
-- [ ] **`agy` 준비**: Google AI Pro(학생 할인 월 7,300원) 결제 후 **`agy`(Antigravity CLI)** 설치·**대화형 1회 로그인**(헤드리스는 이 캐시 자격증명을 쓴다). `gemini` CLI는 2026-06-18부로 Pro/Ultra·무료 로그인 지원이 끝나 **쓰지 않는다**.
+- [ ] **`agy` 준비**: Google AI Pro(학생 할인 월 7,300원) 결제 후 **`agy`(Antigravity CLI)** 설치·**대화형 1회 로그인**(헤드리스는 이 캐시 자격증명을 쓴다). `gemini` CLI는 2026-06-18부로 Pro/Ultra·무료 로그인 지원이 끝나 **쓰지 않는다**. **체험(trial) 구독이면 Neon이 안 보일 수 있으니 유료(paid) 상태인지 먼저 확인**한다.
 - [ ] **모델·강도 고정**: 기본 `--model gemini-4-neon --effort medium`. `high/xhigh`는 한도 소진이 빨라 **오케스트레이션 판단에는 쓰지 않는다**. 모델명은 설정값으로 두고 하드코딩하지 않는다(2026-11-30부로 Argon·3.8 Flash·GPT-OSS-120b·Claude 4.6 은퇴).
 - [ ] **`/mcp` 연결**: `agy mcp add --type http …`(또는 stdio)로 `control-room`의 `/mcp`·`/mcp-agenda`를 등록. `control-room`은 **Bearer 토큰 필수**이므로 `--header "Authorization: Bearer …"`가 필요하고, **그 토큰이 `mcp_config.json`에 평문으로 남는다** → 저장소 밖 경로·좁은 파일 권한·재발급 가능한 토큰.
 - [ ] **`BrainAdapter` 인터페이스**: `ask/stream/close` 3개만 노출하고 `agy`의 명령·플래그·출력 파싱은 `LocalSessionAdapter` 안에 가둔다. **UI·DB·`/mcp`·라우터는 어댑터를 모른다.**

@@ -85,6 +85,7 @@
 | `Orchestrator` | ❌ | ✅ | 플래너 기본 Neon + 실행기 기본 Hydrogen |
 
 - **추론 강도**: `low` · `medium`(기본) · `high` · `Extra`. CLI에서는 `low`/`medium`/`high`/`xhigh`이고 `--model gemini-4-neon-xhigh` 또는 `--effort xhigh`처럼 준다.
+- **체험(trial) 주의 — 결제 전에 확인할 것**: 공식 표의 Neon·Carbon·Argon·Orchestrator에는 † 표시가 붙고, 주석은 "**유료 Google AI Pro 플랜 또는 자격 있는 프리미엄 기기 동봉 체험**에서 사용 가능"이다. `Plans` 문서도 "일반 무료·프로모션 체험 구독자는 유료 Pro와 다른 자격(더 낮은 쿼터, Hydrogen 등 일부 모델만)"이라고 적는다. → **학생 할인이 체험으로 시작되면 Neon이 안 보일 수 있으니**, 구독 상태가 '유료(paid)'인지 먼저 확인한다.
 - **`Orchestrator`는 앞단 라우터와 층이 다르다**: 프롬프트를 한 번 분류해 한 모델로 보내는 라우터가 아니라, 한 대화 안에서 플래너(Neon)가 계획·검토하고 실행기(Hydrogen)가 검색·편집·빌드·테스트를 하는 **두 모델 협업 모드**다. "대시보드 → (파이썬) 라우터 → Neon 세션" 구조를 대체하지 않고, **Neon 세션 안에서 토큰을 아끼는 옵션**으로 본다.
 - **모델 은퇴 주의(2026-11-30부)**: `Gemini 4 Argon` · `Gemini 3.8 Flash` · `GPT-OSS-120b` · `Claude 4.6` 계열이 이날자로 빠진다. **`--model`·모델 ID를 코드에 하드코딩하지 말고 설정값으로 두고, 그날 `agy --help`와 모델 선택창에서 실제 이름을 확인**해 쓴다.
 
