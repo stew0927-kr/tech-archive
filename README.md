@@ -44,6 +44,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | **매일 1~2문제로 수학·전공 감 유지**(간격 반복 푸시 봇: 퀴즈 규약·상태 파일·문항 DB) | [srs-quiz-reminder-pattern](01-agents-and-orchestration/2026-11-30-srs-quiz-reminder-pattern.md) → [claude-7-agent-patterns](01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md) |
 | **SEC 공시·미국 주식 원자료**를 직접 읽기, `읽기 전용+승인 게이트` 스킬 설계 참고 | [claude-trader-skill-sec](02-claude-code-and-mcp/2026-11-30-claude-trader-skill-sec.md) → [dryforge-bounded-autonomy](01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) |
 | **MCP**를 붙일지, 토큰을 줄일지 | [mcp-4kinds](02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md) → [mcp-code-mode](02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md) |
+| **긴 로그·JSON을 LLM에 넣기 전에** 토큰·크레딧 아끼기(Neon $10·Hermes) | [headroom-token-compression](01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) → [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) |
 | **무료·저가 모델** 고르기, 폴백 구성 | [free-llm-compare](03-models-and-apis/2026-11-29-free-llm-compare.md) → [gemini-4-neon-hydrogen](03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md) |
 | **오라클 무료 서버** 띄우기·리스크 확인 | [oracle-signup-card](05-infra-and-device/2026-11-28-oracle-signup-card.md) → [oracle-free-tier-risks](05-infra-and-device/2026-11-29-oracle-free-tier-risks.md) → [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) |
 | 서버·도커·**배포 경로** | [linux-server-docker-trina](05-infra-and-device/2026-11-27-linux-server-docker-trina.md) → [cloudflare-pages-upload](05-infra-and-device/2026-11-26-cloudflare-pages-upload.md) → [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) |
@@ -62,7 +63,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 |---|---|
 | **전체 적용 순서** | [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — Phase 0~4·의존성·다음 3개 |
 | **Hermes** (24시간 에이전트) | [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) · [hermes-claude-code-oauth](01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md) · [free-llm-compare](03-models-and-apis/2026-11-29-free-llm-compare.md) · [gemini-4-neon-hydrogen](03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [dryforge-bounded-autonomy](01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) |
-| **control-room** (대시보드·관제) | [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) · [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) · [orca](01-agents-and-orchestration/2026-11-29-orca.md) · [herdr-and-orca-strategy](01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md) · [aside-discord-remote](01-agents-and-orchestration/2026-11-29-aside-discord-remote.md) · [basic-memory-mcp](01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md) |
+| **control-room** (대시보드·관제) | [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) · [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) · [headroom-token-compression](01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) · [orca](01-agents-and-orchestration/2026-11-29-orca.md) · [herdr-and-orca-strategy](01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md) · [aside-discord-remote](01-agents-and-orchestration/2026-11-29-aside-discord-remote.md) · [basic-memory-mcp](01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md) |
 | **shorts-pipeline** (영상 제작) | [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) · [isom-studio](04-video-and-content-ai/2026-11-29-isom-studio.md) · [opendesign-go](04-video-and-content-ai/2026-11-29-opendesign-go.md) · [higgsfield-pricing](04-video-and-content-ai/2026-11-29-higgsfield-pricing.md) · [claude-shorts-reels-guide](04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) · [earshot-sfx-guide](04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md) · [code-structure-for-review](06-tools-and-ui/2026-11-29-code-structure-for-review.md) |
 | **campo** (캠포 앱) | [vworld-ngii-api](05-infra-and-device/2026-11-16-vworld-ngii-api.md) · [cloudflare-pages-upload](05-infra-and-device/2026-11-26-cloudflare-pages-upload.md) · [skills-install-paths](02-claude-code-and-mcp/2026-11-15-skills-install-paths.md) · [claude-code-34-plugins](02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) |
 | **오라클 서버·VPS** | [oracle-signup-card](05-infra-and-device/2026-11-28-oracle-signup-card.md) · [oracle-free-tier-risks](05-infra-and-device/2026-11-29-oracle-free-tier-risks.md) · [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [linux-server-docker-trina](05-infra-and-device/2026-11-27-linux-server-docker-trina.md) |
@@ -70,7 +71,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 
 ## 문서 관계 지도 (Knowledge Graph)
 
-문서 55개는 서로 **관계(relations)** 로 이어져 있습니다. 관계는 각 문서 제목(H1) 바로 아래 YAML로 적혀 있고(GitHub 화면에는 보이지 않음), 문서 맨 아래 `GRAPH_LINKS` 블록과 저장소 루트 `GRAPH.json`은 스크립트가 자동으로 만듭니다.
+문서 56개는 서로 **관계(relations)** 로 이어져 있습니다. 관계는 각 문서 제목(H1) 바로 아래 YAML로 적혀 있고(GitHub 화면에는 보이지 않음), 문서 맨 아래 `GRAPH_LINKS` 블록과 저장소 루트 `GRAPH.json`은 스크립트가 자동으로 만듭니다.
 
 | `type` | 뜻 | 기본 `weight` |
 |---|---|---|
@@ -97,15 +98,15 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 항목 | 값 |
 |---|---|
 | 기간 | 2026-11-11 ~ 2026-11-30 |
-| 문서 수 | **55** |
+| 문서 수 | **56** |
 | 카테고리 | 6개 |
-| 문서 관계 | **85개** — `synergy` 46 · `alternative` 25 · `depends_on` 11 · `guards` 3 |
+| 문서 관계 | **89개** — `synergy` 48 · `alternative` 25 · `depends_on` 13 · `guards` 3 |
 | 미연결 문서 | 3개 (`github-device-auth`, `agent-instruction-file-limits`, `vworld-ngii-api`) |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
 ## 카테고리
 
-- [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구, 통합 로드맵, 지식 그래프, 7가지 에이전트 패턴, Basic Memory 공용 기억, SRS 퀴즈·리마인드 패턴 (18개)
+- [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구, 통합 로드맵, 지식 그래프, 7가지 에이전트 패턴, Basic Memory 공용 기억, SRS 퀴즈·리마인드 패턴, headroom 입력 토큰 압축 (19개)
 - [`02-claude-code-and-mcp/`](02-claude-code-and-mcp/) **Claude Code & MCP** — 클로드 코드 모드·CLI·스킬·플러그인·Mod, MCP 커넥터, Duet/Mythos, 한도 폴백, 플러그인 34개 목록·트레이더 스킬 (16개)
 - [`03-models-and-apis/`](03-models-and-apis/) **모델 & API** — 무료 LLM 비교, Gemini 4 계열, Hermes 다중 모델/폴백 (2개)
 - [`04-video-and-content-ai/`](04-video-and-content-ai/) **영상·콘텐츠 AI** — Higgsfield·OpenDesign·Isom Studio·papercraft 쇼츠 파이프라인·클로드 코드 릴스 편집 가이드·Earshot 효과음 (6개)
@@ -134,6 +135,7 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 2026-11-30 | [claude-7-agent-patterns](01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md) | 클로드 에이전트 7패턴(도구·스킬·순차·병렬·라우터·HITL·오케스트레이터) Notion 원문 수록 + 내 스택 매핑 | ✅ |
 | 2026-11-30 | [basic-memory-mcp](01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md) | Basic Memory — 마크다운 폴더 하나를 모든 AI(Claude·Codex·Cursor·ChatGPT)의 공용 기억 MCP로 | — |
 | 2026-11-30 | [srs-quiz-reminder-pattern](01-agents-and-orchestration/2026-11-30-srs-quiz-reminder-pattern.md) | 듀오링고식 SRS 문제 푸시 — 542강 과외에서 퀴즈 규약·`LEARNING.md`·`--phase`만 뽑아 하루 1~2문항 봇 설계 | — |
+| 2026-11-30 | [headroom-token-compression](01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) | headroom — LLM 호출 직전 로그·JSON 가역 압축(21~57%), control-room Neon $10은 `compress()` in-process, `wrap hermes`는 anthropic/openai 프로바이더만 | — |
 
 ## Claude Code & MCP (02-claude-code-and-mcp)
 

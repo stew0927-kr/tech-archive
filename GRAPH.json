@@ -2,13 +2,13 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 55,
-    "edges": 85,
+    "documents": 56,
+    "edges": 89,
     "not_connected": 3,
     "by_type": {
       "alternative": 25,
-      "synergy": 46,
-      "depends_on": 11,
+      "synergy": 48,
+      "depends_on": 13,
       "guards": 3
     }
   },
@@ -213,7 +213,7 @@
         "#BrainAdapter"
       ],
       "out_degree": 3,
-      "in_degree": 5
+      "in_degree": 6
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
@@ -288,7 +288,7 @@
         "#MCP"
       ],
       "out_degree": 8,
-      "in_degree": 4
+      "in_degree": 5
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
@@ -334,6 +334,28 @@
       ],
       "out_degree": 7,
       "in_degree": 2
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-30-headroom-token-compression.md",
+      "category": "01-agents-and-orchestration",
+      "title": "headroom — LLM에 보내기 전 긴 로그·JSON을 가역 압축 (Neon $10 API · Hermes 적용)",
+      "date": "2026-11-30",
+      "summary": "`headroomlabs-ai/headroom`(Apache-2.0, PyPI `headroom-ai` 0.45.0, Python ≥3.11)은 LLM 호출 **직전**에 긴 터미널 로그·JSON·파일 읽기·대화 기록을 로컬에서 **가역 압축**(실측 21~57%, 반복 JSON·로그는 90%+)해 보내고 원본은 로컬 캐시(CCR)에 두는 라이브러리·프록시 — 상시 `headroom wrap claude`는 Pro OAuth 환경에서 비추천, **control-room 백엔드의 `compress()` in-process 한 줄**이 Neon $10 크레딧 절약의 본체",
+      "tags": [
+        "#headroom",
+        "#토큰압축",
+        "#context엔지니어링",
+        "#Neon",
+        "#Gemini",
+        "#Hermes",
+        "#control-room",
+        "#CCR",
+        "#MCP",
+        "#비용절감",
+        "#포니테일"
+      ],
+      "out_degree": 4,
+      "in_degree": 0
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
@@ -589,7 +611,7 @@
         "#campo"
       ],
       "out_degree": 5,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
@@ -661,7 +683,7 @@
         "#Hermes"
       ],
       "out_degree": 0,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "04-video-and-content-ai/2026-11-29-higgsfield-pricing.md",
@@ -1216,6 +1238,34 @@
       "note": "도구 에이전트를 만들 때 고르는 MCP 서버 목록"
     },
     {
+      "source": "01-agents-and-orchestration/2026-11-30-headroom-token-compression.md",
+      "target": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "type": "depends_on",
+      "weight": 1.0,
+      "note": "Neon API 단가·$10 크레딧·앞단 라우터 구조가 이 문서의 적용 전제"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-headroom-token-compression.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Phase 2(control-room 라우터)에서 압축 단계를 끼우는 위치"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-headroom-token-compression.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "포니테일은 '덜 쓰기'(출력·코드량), headroom은 '덜 보내기'(입력) — 같은 한도·비용 문제의 양쪽"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-headroom-token-compression.md",
+      "target": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
+      "type": "depends_on",
+      "weight": 1.0,
+      "note": "Neon 입력 $3 / 출력 $15 per 1M 단가와 '무료 API 티어 없음'이 절감 계산의 기준"
+    },
+    {
       "source": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
       "target": "01-agents-and-orchestration/2026-11-28-jsk-hud.md",
       "type": "synergy",
@@ -1646,6 +1696,13 @@
     },
     {
       "source": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "target": "01-agents-and-orchestration/2026-11-30-headroom-token-compression.md",
+      "type": "depends_on",
+      "weight": 1.0,
+      "note": "Neon API 단가·$10 크레딧·앞단 라우터 구조가 이 문서의 적용 전제"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
       "target": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
       "type": "synergy",
       "weight": 0.5,
@@ -1762,6 +1819,13 @@
       "type": "depends_on",
       "weight": 0.9,
       "note": "7패턴을 Phase 0~4 중 어디에 붙이는지 정하는 순서표"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "01-agents-and-orchestration/2026-11-30-headroom-token-compression.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Phase 2(control-room 라우터)에서 압축 단계를 끼우는 위치"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
@@ -1919,6 +1983,13 @@
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "target": "01-agents-and-orchestration/2026-11-30-headroom-token-compression.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "포니테일은 '덜 쓰기'(출력·코드량), headroom은 '덜 보내기'(입력) — 같은 한도·비용 문제의 양쪽"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
       "target": "02-claude-code-and-mcp/2026-11-30-claude-trader-skill-sec.md",
       "type": "synergy",
       "weight": 0.5,
@@ -1972,6 +2043,13 @@
       "type": "depends_on",
       "weight": 1.0,
       "note": "Neon 단가와 '무료 API 티어 없음'이 이 우회 설계의 전제"
+    },
+    {
+      "source": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
+      "target": "01-agents-and-orchestration/2026-11-30-headroom-token-compression.md",
+      "type": "depends_on",
+      "weight": 1.0,
+      "note": "Neon 입력 $3 / 출력 $15 per 1M 단가와 '무료 API 티어 없음'이 절감 계산의 기준"
     },
     {
       "source": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
