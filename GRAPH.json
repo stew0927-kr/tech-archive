@@ -2,13 +2,13 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 48,
-    "edges": 55,
+    "documents": 49,
+    "edges": 62,
     "not_connected": 3,
     "by_type": {
       "alternative": 20,
-      "synergy": 24,
-      "depends_on": 9,
+      "synergy": 30,
+      "depends_on": 10,
       "guards": 2
     }
   },
@@ -190,7 +190,7 @@
         "#스킬"
       ],
       "out_degree": 1,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
@@ -213,7 +213,7 @@
         "#BrainAdapter"
       ],
       "out_degree": 3,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
@@ -234,7 +234,7 @@
         "#tmux"
       ],
       "out_degree": 1,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
@@ -249,7 +249,7 @@
         "#에이전트안정화"
       ],
       "out_degree": 0,
-      "in_degree": 6
+      "in_degree": 7
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-orca.md",
@@ -288,7 +288,32 @@
         "#MCP"
       ],
       "out_degree": 8,
-      "in_degree": 1
+      "in_degree": 2
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "category": "01-agents-and-orchestration",
+      "title": "클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)",
+      "date": "2026-11-30",
+      "summary": "Anthropic 「Building effective agents」의 개념을 **7가지 실행 패턴(도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터)** 으로 쪼개 \"언제 쓰나 → 어디를 눌러 만드나 → 붙여넣는 프롬프트\"까지 정리한 Notion 글 — 준혁님 스택에서는 **라우터 = 3단 Groq 라우팅, 휴먼인더루프 = Hermes 훅 + Dryforge + `결정` 탭, 오케스트레이터 = Neon, 병렬 = herdr + `agent-inbox`** 로 이미 대응되고 **스킬·도구·순차는 파일만 더 정리하면 되는 상태**",
+      "tags": [
+        "#agent",
+        "#에이전트패턴",
+        "#서브에이전트",
+        "#스킬",
+        "#MCP",
+        "#커넥터",
+        "#라우터",
+        "#휴먼인더루프",
+        "#오케스트레이터",
+        "#control-room",
+        "#Hermes",
+        "#Neon",
+        "#herdr",
+        "#원문수록"
+      ],
+      "out_degree": 7,
+      "in_degree": 0
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
@@ -338,7 +363,7 @@
         "#설치경로"
       ],
       "out_degree": 1,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-16-agent-instruction-file-limits.md",
@@ -427,7 +452,7 @@
         "#설치"
       ],
       "out_degree": 0,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-26-design-skills-5.md",
@@ -992,6 +1017,55 @@
       "note": "Phase 0 기반 인스턴스 확보 절차"
     },
     {
+      "source": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "target": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "승인 범위 안에서만 실행하는 bounded autonomy와 같은 결론"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "target": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "라우터·오케스트레이터 패턴의 현재 구현(3단 라우팅·BrainAdapter)"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "target": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "병렬 패턴을 실제로 굴리는 작업대(herdr pane) 선택 근거"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "target": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "휴먼인더루프를 '프롬프트'가 아니라 코드 훅으로 강제하는 원칙"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "depends_on",
+      "weight": 0.9,
+      "note": "7패턴을 Phase 0~4 중 어디에 붙이는지 정하는 순서표"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "target": "02-claude-code-and-mcp/2026-11-15-skills-install-paths.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "스킬 에이전트의 설치 경로(.claude/skills vs ~/.claude/skills)"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "target": "02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "도구 에이전트를 만들 때 고르는 MCP 서버 목록"
+    },
+    {
       "source": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
       "target": "01-agents-and-orchestration/2026-11-28-jsk-hud.md",
       "type": "synergy",
@@ -1246,6 +1320,13 @@
       "note": "Phase 3 경계 자율성 설계"
     },
     {
+      "source": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
+      "target": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "승인 범위 안에서만 실행하는 bounded autonomy와 같은 결론"
+    },
+    {
       "source": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
       "target": "01-agents-and-orchestration/2026-11-29-agent-office-ui.md",
       "type": "synergy",
@@ -1258,6 +1339,13 @@
       "type": "depends_on",
       "weight": 1.0,
       "note": "Phase 2 두뇌·라우팅 설계의 원문"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "target": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "라우터·오케스트레이터 패턴의 현재 구현(3단 라우팅·BrainAdapter)"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
@@ -1279,6 +1367,13 @@
       "type": "depends_on",
       "weight": 1.0,
       "note": "Phase 1 작업대(herdr) 선택의 근거"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
+      "target": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "병렬 패턴을 실제로 굴리는 작업대(herdr pane) 선택 근거"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
@@ -1317,6 +1412,13 @@
     },
     {
       "source": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "target": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "휴먼인더루프를 '프롬프트'가 아니라 코드 훅으로 강제하는 원칙"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
       "target": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
       "type": "alternative",
       "weight": 0.3,
@@ -1352,10 +1454,24 @@
     },
     {
       "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "type": "depends_on",
+      "weight": 0.9,
+      "note": "7패턴을 Phase 0~4 중 어디에 붙이는지 정하는 순서표"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
       "target": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
       "type": "alternative",
       "weight": 0.3,
       "note": "로드맵이 '적용 순서'라면 이 문서는 '문서 탐색 순서'"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-15-skills-install-paths.md",
+      "target": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "스킬 에이전트의 설치 경로(.claude/skills vs ~/.claude/skills)"
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-20-claude-desktop-computer-use.md",
@@ -1370,6 +1486,13 @@
       "type": "alternative",
       "weight": 0.3,
       "note": "커스텀 커넥터(MCP) 후보 중 하나 — 도구별 비교는 MCP 4종 문서"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md",
+      "target": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "도구 에이전트를 만들 때 고르는 MCP 서버 목록"
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md",

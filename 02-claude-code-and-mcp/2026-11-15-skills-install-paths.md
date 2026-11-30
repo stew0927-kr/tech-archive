@@ -49,4 +49,8 @@ relations:
 
 - 🤝 함께 쓰기 (0.7): [클로드 디자인 스킬 5종 추가 — 파일 수 제한과 추천기](2026-11-26-design-skills-5.md) — 설치 경로 규칙 위에 실제 디자인 스킬 5종을 얹은 기록
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.6): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](../01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md) — 스킬 에이전트의 설치 경로(.claude/skills vs ~/.claude/skills)
+
 <!-- GRAPH_LINKS_END -->

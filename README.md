@@ -28,6 +28,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 |---|---|
 | **문서끼리 선행·대체·안전장치 관계**를 보고 읽을 순서 정하기 | [knowledge-graph-relations](01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md) |
 | **에이전트 환경 전체를 어떤 순서로** 붙일지, 지금 다음 단계 정하기 | [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) |
+| 새 에이전트를 **어떤 모양으로** 만들지 고르기(도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터) | [claude-7-agent-patterns](01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md) |
 | **Claude 한도가 바닥났을 때** 작업을 이어 가기(로컬·무료 모델) | [claude-code-local-limit-switch](02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md) → [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) |
 | 에이전트에 **승인 게이트·작업 순서 규약**을 넣기 | [dryforge-bounded-autonomy](01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) → [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) |
 | **프롬프트가 무시되는 동작**을 코드로 막기(훅) | [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) |
@@ -63,7 +64,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 
 ## 문서 관계 지도 (Knowledge Graph)
 
-문서 48개는 서로 **관계(relations)** 로 이어져 있습니다. 관계는 각 문서 제목(H1) 바로 아래 YAML로 적혀 있고(GitHub 화면에는 보이지 않음), 문서 맨 아래 `GRAPH_LINKS` 블록과 저장소 루트 `GRAPH.json`은 스크립트가 자동으로 만듭니다.
+문서 49개는 서로 **관계(relations)** 로 이어져 있습니다. 관계는 각 문서 제목(H1) 바로 아래 YAML로 적혀 있고(GitHub 화면에는 보이지 않음), 문서 맨 아래 `GRAPH_LINKS` 블록과 저장소 루트 `GRAPH.json`은 스크립트가 자동으로 만듭니다.
 
 | `type` | 뜻 | 기본 `weight` |
 |---|---|---|
@@ -90,15 +91,15 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 항목 | 값 |
 |---|---|
 | 기간 | 2026-11-11 ~ 2026-11-30 |
-| 문서 수 | **48** |
+| 문서 수 | **49** |
 | 카테고리 | 6개 |
-| 문서 관계 | **55개** — `synergy` 24 · `alternative` 20 · `depends_on` 9 · `guards` 2 |
+| 문서 관계 | **62개** — `synergy` 30 · `alternative` 20 · `depends_on` 10 · `guards` 2 |
 | 미연결 문서 | 3개 (`github-device-auth`, `agent-instruction-file-limits`, `vworld-ngii-api`) |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
 ## 카테고리
 
-- [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구, 통합 로드맵, 지식 그래프 (15개)
+- [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구, 통합 로드맵, 지식 그래프, 7가지 에이전트 패턴 (16개)
 - [`02-claude-code-and-mcp/`](02-claude-code-and-mcp/) **Claude Code & MCP** — 클로드 코드 모드·CLI·스킬·플러그인·Mod, MCP 커넥터, Duet/Mythos, 한도 폴백 (14개)
 - [`03-models-and-apis/`](03-models-and-apis/) **모델 & API** — 무료 LLM 비교, Gemini 4 계열, Hermes 다중 모델/폴백 (2개)
 - [`04-video-and-content-ai/`](04-video-and-content-ai/) **영상·콘텐츠 AI** — Higgsfield·OpenDesign·Isom Studio·papercraft 쇼츠 파이프라인 (4개)
@@ -124,6 +125,7 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 2026-11-29 | [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) | 피클·대시보드 비동기 공유 창구 — `control-room` 중앙 `agent-inbox/`, 폴더 이동 선점 + 하트비트 1시간/3시간 판단 | — |
 | 2026-11-30 | [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) | 통합 로드맵 — Phase 0~4 적용 순서·의존성, Phase 2는 PC만으로 선행(3단 라우팅 포함) | — |
 | 2026-11-30 | [knowledge-graph-relations](01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md) | 지식 그래프 — `relations` 5타입·가중치, `build_graph.py` 양방향 백링크·`GRAPH.json` | — |
+| 2026-11-30 | [claude-7-agent-patterns](01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md) | 클로드 에이전트 7패턴(도구·스킬·순차·병렬·라우터·HITL·오케스트레이터) Notion 원문 수록 + 내 스택 매핑 | ✅ |
 
 ## Claude Code & MCP (02-claude-code-and-mcp)
 
@@ -230,7 +232,7 @@ repo:stew0927-kr/tech-archive OracleCloud
 repo:stew0927-kr/tech-archive MCP
 ```
 
-주요 태그: `#agent` `#Hermes` `#ClaudeCode` `#MCP` `#스킬` `#하네스` `#bounded-autonomy` `#dryforge` `#훅` `#LLM` `#OracleCloud` `#VPS` `#도커` `#Cloudflare` `#안드로이드` `#영상AI` `#shorts-pipeline` `#control-room` `#herdr` `#Orca` `#tmux` `#약관` `#로드맵` `#phase` `#agy` `#Neon` `#quota` `#로컬모델` `#fallback` `#relations` `#지식그래프` `#GRAPH.json`
+주요 태그: `#agent` `#Hermes` `#ClaudeCode` `#MCP` `#스킬` `#하네스` `#bounded-autonomy` `#dryforge` `#훅` `#LLM` `#OracleCloud` `#VPS` `#도커` `#Cloudflare` `#안드로이드` `#영상AI` `#shorts-pipeline` `#control-room` `#herdr` `#Orca` `#tmux` `#약관` `#로드맵` `#phase` `#agy` `#Neon` `#quota` `#로컬모델` `#fallback` `#relations` `#지식그래프` `#GRAPH.json` `#에이전트패턴` `#서브에이전트` `#오케스트레이터` `#휴먼인더루프`
 
 ## 수록 기준
 

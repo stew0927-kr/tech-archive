@@ -135,6 +135,7 @@ relations:
 
 - 🔗 이 문서를 선행 조건으로 참조함 (1.0): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](2026-11-30-agent-architecture-roadmap.md) — Phase 1 작업대(herdr) 선택의 근거
 - 🤝 이 문서와 함께 쓰기 (0.7): [피클·대시보드 비동기 공유 창구와 다중 에이전트 선점(inbox) 프로토콜](2026-11-29-async-agent-inbox-protocol.md) — 선점(claim) 창구를 herdr 작업대 위에서 돌리는 조합
+- 🤝 이 문서와 함께 쓰기 (0.7): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](2026-11-30-claude-7-agent-patterns.md) — 병렬 패턴을 실제로 굴리는 작업대(herdr pane) 선택 근거
 - 🤝 이 문서와 함께 쓰기 (0.5): [클로드 CLI를 서버에 설치하기 — 비대화형(`claude -p`) 모드](../02-claude-code-and-mcp/2026-11-20-claude-cli-noninteractive.md) — CLI 세션을 pane에 띄워 병렬로 돌리는 전제
 
 <!-- GRAPH_LINKS_END -->
