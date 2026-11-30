@@ -44,6 +44,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | **오라클 무료 서버** 띄우기·리스크 확인 | [oracle-signup-card](05-infra-and-device/2026-11-28-oracle-signup-card.md) → [oracle-free-tier-risks](05-infra-and-device/2026-11-29-oracle-free-tier-risks.md) → [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) |
 | 서버·도커·**배포 경로** | [linux-server-docker-trina](05-infra-and-device/2026-11-27-linux-server-docker-trina.md) → [cloudflare-pages-upload](05-infra-and-device/2026-11-26-cloudflare-pages-upload.md) → [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) |
 | **쇼츠 파이프라인** 구조·편집기·영상 API 단가 | [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) → [isom-studio](04-video-and-content-ai/2026-11-29-isom-studio.md) → [higgsfield-pricing](04-video-and-content-ai/2026-11-29-higgsfield-pricing.md) |
+| **촬영본을 클로드 코드로 릴스 편집**(폴더 셋·브랜드 시트·무음 컷·스토리보드 승인) | [claude-shorts-reels-guide](04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) → [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) |
 | **폰 화면 자동화**(안드로이드, 루팅 없이) | [shizuku-autojs6](05-infra-and-device/2026-11-29-shizuku-autojs6.md) → [app-cloning-freeze](05-infra-and-device/2026-11-29-app-cloning-freeze.md) |
 | **지도·공공 API** 붙이기 | [vworld-ngii-api](05-infra-and-device/2026-11-16-vworld-ngii-api.md) |
 | 홈서버·**맥미니**가 필요한지 | [mac-mini](05-infra-and-device/2026-11-28-mac-mini.md) |
@@ -57,14 +58,14 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | **전체 적용 순서** | [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — Phase 0~4·의존성·다음 3개 |
 | **Hermes** (24시간 에이전트) | [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) · [hermes-claude-code-oauth](01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md) · [free-llm-compare](03-models-and-apis/2026-11-29-free-llm-compare.md) · [gemini-4-neon-hydrogen](03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [dryforge-bounded-autonomy](01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) |
 | **control-room** (대시보드·관제) | [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) · [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) · [orca](01-agents-and-orchestration/2026-11-29-orca.md) · [herdr-and-orca-strategy](01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md) · [aside-discord-remote](01-agents-and-orchestration/2026-11-29-aside-discord-remote.md) |
-| **shorts-pipeline** (영상 제작) | [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) · [isom-studio](04-video-and-content-ai/2026-11-29-isom-studio.md) · [opendesign-go](04-video-and-content-ai/2026-11-29-opendesign-go.md) · [higgsfield-pricing](04-video-and-content-ai/2026-11-29-higgsfield-pricing.md) · [code-structure-for-review](06-tools-and-ui/2026-11-29-code-structure-for-review.md) |
+| **shorts-pipeline** (영상 제작) | [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) · [isom-studio](04-video-and-content-ai/2026-11-29-isom-studio.md) · [opendesign-go](04-video-and-content-ai/2026-11-29-opendesign-go.md) · [higgsfield-pricing](04-video-and-content-ai/2026-11-29-higgsfield-pricing.md) · [claude-shorts-reels-guide](04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) · [code-structure-for-review](06-tools-and-ui/2026-11-29-code-structure-for-review.md) |
 | **campo** (캠포 앱) | [vworld-ngii-api](05-infra-and-device/2026-11-16-vworld-ngii-api.md) · [cloudflare-pages-upload](05-infra-and-device/2026-11-26-cloudflare-pages-upload.md) · [skills-install-paths](02-claude-code-and-mcp/2026-11-15-skills-install-paths.md) |
 | **오라클 서버·VPS** | [oracle-signup-card](05-infra-and-device/2026-11-28-oracle-signup-card.md) · [oracle-free-tier-risks](05-infra-and-device/2026-11-29-oracle-free-tier-risks.md) · [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [linux-server-docker-trina](05-infra-and-device/2026-11-27-linux-server-docker-trina.md) |
 | **폰 자동화** (갤럭시 S21) | [shizuku-autojs6](05-infra-and-device/2026-11-29-shizuku-autojs6.md) · [app-cloning-freeze](05-infra-and-device/2026-11-29-app-cloning-freeze.md) |
 
 ## 문서 관계 지도 (Knowledge Graph)
 
-문서 49개는 서로 **관계(relations)** 로 이어져 있습니다. 관계는 각 문서 제목(H1) 바로 아래 YAML로 적혀 있고(GitHub 화면에는 보이지 않음), 문서 맨 아래 `GRAPH_LINKS` 블록과 저장소 루트 `GRAPH.json`은 스크립트가 자동으로 만듭니다.
+문서 50개는 서로 **관계(relations)** 로 이어져 있습니다. 관계는 각 문서 제목(H1) 바로 아래 YAML로 적혀 있고(GitHub 화면에는 보이지 않음), 문서 맨 아래 `GRAPH_LINKS` 블록과 저장소 루트 `GRAPH.json`은 스크립트가 자동으로 만듭니다.
 
 | `type` | 뜻 | 기본 `weight` |
 |---|---|---|
@@ -91,9 +92,9 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 항목 | 값 |
 |---|---|
 | 기간 | 2026-11-11 ~ 2026-11-30 |
-| 문서 수 | **49** |
+| 문서 수 | **50** |
 | 카테고리 | 6개 |
-| 문서 관계 | **62개** — `synergy` 30 · `alternative` 20 · `depends_on` 10 · `guards` 2 |
+| 문서 관계 | **65개** — `synergy` 32 · `alternative` 21 · `depends_on` 10 · `guards` 2 |
 | 미연결 문서 | 3개 (`github-device-auth`, `agent-instruction-file-limits`, `vworld-ngii-api`) |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
@@ -102,7 +103,7 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 - [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구, 통합 로드맵, 지식 그래프, 7가지 에이전트 패턴 (16개)
 - [`02-claude-code-and-mcp/`](02-claude-code-and-mcp/) **Claude Code & MCP** — 클로드 코드 모드·CLI·스킬·플러그인·Mod, MCP 커넥터, Duet/Mythos, 한도 폴백 (14개)
 - [`03-models-and-apis/`](03-models-and-apis/) **모델 & API** — 무료 LLM 비교, Gemini 4 계열, Hermes 다중 모델/폴백 (2개)
-- [`04-video-and-content-ai/`](04-video-and-content-ai/) **영상·콘텐츠 AI** — Higgsfield·OpenDesign·Isom Studio·papercraft 쇼츠 파이프라인 (4개)
+- [`04-video-and-content-ai/`](04-video-and-content-ai/) **영상·콘텐츠 AI** — Higgsfield·OpenDesign·Isom Studio·papercraft 쇼츠 파이프라인·클로드 코드 릴스 편집 가이드 (5개)
 - [`05-infra-and-device/`](05-infra-and-device/) **인프라 & 디바이스** — 오라클 클라우드·VPS·도커·Cloudflare·맥미니·안드로이드 기기 자동화 (11개)
 - [`06-tools-and-ui/`](06-tools-and-ui/) **툴 & 기타** — 자동화 경계/정책, 코드 구조 원칙 (2개)
 
@@ -161,6 +162,7 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 2026-11-29 | [isom-studio](04-video-and-content-ai/2026-11-29-isom-studio.md) | Isom Studio 구조 이식 — 편(Episode) 단위 편집기 설계 | ✅ 3장 |
 | 2026-11-29 | [opendesign-go](04-video-and-content-ai/2026-11-29-opendesign-go.md) | OpenDesign $7 `Go` — 대본엔 되고 이미지·TTS엔 안 되는 이유 | ✅ |
 | 2026-11-29 | [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) | 종이인형 신화 쇼츠 — papercraft 엔진과 반자동 파이프라인 | — |
+| 2026-11-30 | [claude-shorts-reels-guide](04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) | 클로드 코드 + 폴더 셋·프롬프트 셋으로 릴스 편집 — 브랜드 시트·0.1초 무음 컷·스토리보드 승인 | — |
 
 ## 인프라 & 디바이스 (05-infra-and-device)
 

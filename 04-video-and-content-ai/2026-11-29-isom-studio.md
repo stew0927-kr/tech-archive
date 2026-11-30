@@ -59,6 +59,7 @@ relations:
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.7): [Higgsfield 블랙프라이데이 세일과 API 단가](2026-11-29-higgsfield-pricing.md) — I2V 어댑터를 쓸 때 드는 단가 근거
+- 🤝 이 문서와 함께 쓰기 (0.5): [learn.bizni.us 「클로드로 AI 영상 편집기 만들기」 — 폴더 셋·프롬프트 셋으로 릴스 편집](2026-11-30-claude-shorts-reels-guide.md) — 대화형 편집(글) vs 편 단위 편집기(우리 UI)의 역할 분담
 - ↔️ 비교/대안으로 참조함 (0.3): [HyperFrames — 영상 제작 MCP 두 갈래](../02-claude-code-and-mcp/2026-11-25-hyperframes-mcp.md) — 템플릿 모션그래픽 MCP vs 편 단위 편집기 구조
 
 <!-- GRAPH_LINKS_END -->

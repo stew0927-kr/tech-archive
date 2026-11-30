@@ -49,4 +49,8 @@ relations:
 - ↔️ 비교/대안 (0.3): [Isom Studio 구조 이식 — 편(Episode) 단위 편집기 설계](../04-video-and-content-ai/2026-11-29-isom-studio.md) — 템플릿 모션그래픽 MCP vs 편 단위 편집기 구조
 - ↔️ 비교/대안 (0.3): [종이인형 신화 쇼츠 — papercraft 엔진과 반자동 파이프라인](../04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) — 영상 제작을 MCP로 붙이는 길 vs 자체 파이프라인
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- ↔️ 비교/대안으로 참조함 (0.5): [learn.bizni.us 「클로드로 AI 영상 편집기 만들기」 — 폴더 셋·프롬프트 셋으로 릴스 편집](../04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) — HyperFrames를 클로드 코드에 CLI로 설치하는 길 vs HeyGen MCP 커넥터로 붙이는 길; 라이선스(Apache 2.0) 확인
+
 <!-- GRAPH_LINKS_END -->
