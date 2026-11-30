@@ -1,0 +1,1592 @@
+{
+  "schema": "tech-archive-graph/v1",
+  "generated_by": "scripts/build_graph.py",
+  "counts": {
+    "documents": 48,
+    "edges": 55,
+    "not_connected": 3,
+    "by_type": {
+      "alternative": 20,
+      "synergy": 24,
+      "depends_on": 9,
+      "guards": 2
+    }
+  },
+  "types": {
+    "depends_on": {
+      "emoji": "🔗",
+      "label": "필수 선행",
+      "default_weight": 1.0
+    },
+    "replaces": {
+      "emoji": "⛔",
+      "label": "대체함",
+      "default_weight": 1.0
+    },
+    "guards": {
+      "emoji": "🛡️",
+      "label": "안전장치",
+      "default_weight": 0.8
+    },
+    "synergy": {
+      "emoji": "🤝",
+      "label": "함께 쓰기",
+      "default_weight": 0.7
+    },
+    "alternative": {
+      "emoji": "↔️",
+      "label": "비교/대안",
+      "default_weight": 0.3
+    }
+  },
+  "nodes": [
+    {
+      "id": "01-agents-and-orchestration/2026-11-27-openjarvis.md",
+      "category": "01-agents-and-orchestration",
+      "title": "스탠포드 OpenJarvis — 로컬 모델로 돌리는 개인 AI 비서",
+      "date": "2026-11-27",
+      "summary": "OpenJarvis — Ollama·Qwen3.5 같은 로컬 모델로 메일·캘린더·문서를 PC 안에서 처리하는 Apache-2.0 비서 프레임워크(스타 1.9만)",
+      "tags": [
+        "#agent",
+        "#로컬LLM",
+        "#오픈소스",
+        "#프라이버시"
+      ],
+      "out_degree": 1,
+      "in_degree": 0
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-27-posteady.md",
+      "category": "01-agents-and-orchestration",
+      "title": "Posteady — 클로드 커스텀 커넥터로 붙는 SNS 발행 플러그인",
+      "date": "2026-11-27",
+      "summary": "Posteady — 클로드 커스텀 커넥터(MCP)로 예약 발행·미디어 라이브러리를 붙이는 SNS 게시 도구",
+      "tags": [
+        "#MCP",
+        "#커넥터",
+        "#SNS자동화",
+        "#유료"
+      ],
+      "out_degree": 1,
+      "in_degree": 0
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md",
+      "category": "01-agents-and-orchestration",
+      "title": "Hermes에 Claude Code를 OAuth로 붙이기 — 구독 한도로 무거운 작업 위임",
+      "date": "2026-11-28",
+      "summary": "Hermes에 Claude Code OAuth 토큰을 붙여 무거운 작업만 Pro 구독 한도로 돌리는 구성 — API 키와 OAuth는 다르고, API 키가 남아 있으면 종량 과금이 난다",
+      "tags": [
+        "#Hermes",
+        "#ClaudeCode",
+        "#OAuth",
+        "#플러그인"
+      ],
+      "out_degree": 2,
+      "in_degree": 0
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-28-jsk-hud.md",
+      "category": "01-agents-and-orchestration",
+      "title": "jsk-hud — 옵시디언 볼트를 60fps 3D 네온 대시보드로",
+      "date": "2026-11-28",
+      "summary": "jsk-hud — 옵시디언 볼트를 의존성 없는 단일 HTML 3D 네온 대시보드로 렌더링(MIT, Python 표준 라이브러리만)",
+      "tags": [
+        "#옵시디언",
+        "#대시보드",
+        "#오픈소스",
+        "#시각화"
+      ],
+      "out_degree": 1,
+      "in_degree": 1
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-28-lablab-aigo20.md",
+      "category": "01-agents-and-orchestration",
+      "title": "래블업 AI:GO 2.0 — PC에서 도는 로컬 AI 에이전트 앱",
+      "date": "2026-11-28",
+      "summary": "래블업 AI:GO 2.0 — 무료 로컬 에이전트 앱. Cowork(폴더 단위 작업) + 도커 샌드박스 + Codex OAuth 조합",
+      "tags": [
+        "#agent",
+        "#도커",
+        "#샌드박스",
+        "#Codex",
+        "#국산"
+      ],
+      "out_degree": 0,
+      "in_degree": 1
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-29-agent-office-ui.md",
+      "category": "01-agents-and-orchestration",
+      "title": "가상 오피스 UI — 서브에이전트를 눈으로 보는 스킬",
+      "date": "2026-11-29",
+      "summary": "가상 오피스 UI는 모델끼리 대화하는 게 아니라 훅·세션 로그를 캐릭터 위치로 매핑한 뷰어 — 실제 대화를 돌리면 턴마다 API 호출로 한도가 타 버린다",
+      "tags": [
+        "#agent",
+        "#시각화",
+        "#서브에이전트",
+        "#UI"
+      ],
+      "out_degree": 1,
+      "in_degree": 1
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-29-aside-discord-remote.md",
+      "category": "01-agents-and-orchestration",
+      "title": "Aside(어사이드) + 디스코드 vs Claude 리모트 컨트롤",
+      "date": "2026-11-29",
+      "summary": "Aside는 PC 앱만 있어 디스코드 봇(Pro 이상)으로 폰에서 명령하고 PC가 처리하는 우회 구성 — 다루는 대상은 클로드 세션이지 피클이 아니다",
+      "tags": [
+        "#agent",
+        "#PC제어",
+        "#원격",
+        "#디스코드"
+      ],
+      "out_degree": 2,
+      "in_degree": 0
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
+      "category": "01-agents-and-orchestration",
+      "title": "피클·대시보드 비동기 공유 창구와 다중 에이전트 선점(inbox) 프로토콜",
+      "date": "2026-11-29",
+      "summary": "피클은 외부 API·웹훅이 없어 실시간 직결이 불가능 → 중앙 agent-inbox/에 파일로 지시·결정을 주고받고 폴더 이동(claim)과 하트비트로 중복 실행을 막는다",
+      "tags": [
+        "#피클",
+        "#호두",
+        "#control-room",
+        "#멀티에이전트",
+        "#동시성제어",
+        "#race-condition",
+        "#GitHub",
+        "#inbox",
+        "#PR",
+        "#자동화안전선",
+        "#프롬프트인젝션",
+        "#heartbeat",
+        "#타임아웃",
+        "#decisions"
+      ],
+      "out_degree": 3,
+      "in_degree": 1
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
+      "category": "01-agents-and-orchestration",
+      "title": "Dryforge(드라이포지) — 의도에 묶인 bounded autonomy 하네스, 그리고 훅과의 역할 분리",
+      "date": "2026-11-29",
+      "summary": "Dryforge — \"사용자가 정할 것만 묻고, 승인된 의도(`.dryforge/` 3-doc) 안에서만 구현·검증\"하는 오픈소스 에이전트 하네스 플러그인",
+      "tags": [
+        "#agent",
+        "#하네스",
+        "#bounded-autonomy",
+        "#dryforge",
+        "#ClaudeCode",
+        "#Codex",
+        "#Hermes",
+        "#훅",
+        "#control-room",
+        "#스킬"
+      ],
+      "out_degree": 1,
+      "in_degree": 2
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "category": "01-agents-and-orchestration",
+      "title": "Gemini 4 Neon 대시보드 오케스트레이터 설계 (Orca/agy + Groq 라우터)",
+      "date": "2026-11-29 (2026-11-30 보강)",
+      "summary": "사용자 입력을 한 글자도 바꾸지 않고 agy/Orca 세션에 넘기고 원문을 그대로 반환 — 전달 계층에 LLM(Groq)을 프록시로 끼우면 요약·의역으로 왜곡된다 · 라우팅은 3단(코드 하드룰 → Groq 라벨 → 자동 에스컬레이션)",
+      "tags": [
+        "#Gemini",
+        "#Neon",
+        "#오케스트레이션",
+        "#Groq",
+        "#Orca",
+        "#control-room",
+        "#MCP",
+        "#agy",
+        "#AntigravityCLI",
+        "#GoogleAIPro",
+        "#quota",
+        "#BrainAdapter"
+      ],
+      "out_degree": 3,
+      "in_degree": 3
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
+      "category": "01-agents-and-orchestration",
+      "title": "herdr · Orca 비교와 1차 전략 — 에이전트용 터미널 작업대 vs 사람용 관제 앱",
+      "date": "2026-11-29",
+      "summary": "herdr = tmux의 에이전트 특화판(Rust 단일 바이너리, blocked/done 자동 감지), Orca = Electron 관제 앱 — 기능 중복 70%·상호보완이라 1차는 herdr만 도입",
+      "tags": [
+        "#agent",
+        "#herdr",
+        "#Orca",
+        "#오케스트레이션",
+        "#Hermes",
+        "#ClaudeCode",
+        "#MCP",
+        "#OracleCloud",
+        "#control-room",
+        "#tmux"
+      ],
+      "out_degree": 1,
+      "in_degree": 3
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "category": "01-agents-and-orchestration",
+      "title": "Hermes 훅 하네스 — \"프롬프트 말고 코드로 강제하기\"",
+      "date": "2026-11-29",
+      "summary": "프롬프트·스킬은 확률적 힌트 → 100% 보장이 필요하면 Hermes 플러그인 훅 pre_gateway_dispatch에서 선조회 결과를 주입하거나 경로를 차단한다",
+      "tags": [
+        "#Hermes",
+        "#훅",
+        "#플러그인",
+        "#에이전트안정화"
+      ],
+      "out_degree": 0,
+      "in_degree": 6
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-29-orca.md",
+      "category": "01-agents-and-orchestration",
+      "title": "Orca(오르카) — 여러 CLI 에이전트를 한 화면에서 병렬 실행하는 관제 앱",
+      "date": "2026-11-29",
+      "summary": "Orca — Claude Code·Hermes·Codex 같은 CLI 에이전트를 git worktree별로 병렬 실행하고 한 화면에서 보는 MIT 관제 앱(Electron)",
+      "tags": [
+        "#agent",
+        "#오케스트레이션",
+        "#오픈소스",
+        "#control-room"
+      ],
+      "out_degree": 1,
+      "in_degree": 3
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "category": "01-agents-and-orchestration",
+      "title": "에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성",
+      "date": "2026-11-30",
+      "summary": "오라클 서버(Phase 0) → herdr·Hermes·control-room 24시간 작업대(1) → `BrainAdapter`+Groq 라우터+`agy` Neon(2) → agent-inbox·훅·Dryforge 안전망(3) → shorts-pipeline MCP(4) 순으로 붙이고, **Phase 2는 PC만으로 Phase 1보다 먼저 할 수 있다**",
+      "tags": [
+        "#로드맵",
+        "#phase",
+        "#agent",
+        "#Hermes",
+        "#herdr",
+        "#control-room",
+        "#agy",
+        "#Neon",
+        "#agent-inbox",
+        "#Dryforge",
+        "#shorts-pipeline",
+        "#OracleCloud",
+        "#MCP"
+      ],
+      "out_degree": 8,
+      "in_degree": 1
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
+      "category": "01-agents-and-orchestration",
+      "title": "지식 그래프(relations) — 문서끼리 관계를 적어 에이전트가 최신 문서를 스스로 찾게 하기",
+      "date": "2026-11-30",
+      "summary": "문서 48개를 `relations`(5타입·가중치)로 이어 붙이고 `scripts/build_graph.py`로 양방향 백링크 블록과 `GRAPH.json`을 자동 생성 — 에이전트는 문서 1~2개만 열어도 \"무엇을 먼저 읽고, 무엇이 대체되었고, 무엇이 안전장치인지\"를 안다",
+      "tags": [
+        "#지식그래프",
+        "#relations",
+        "#backlink",
+        "#GRAPH.json",
+        "#문서관리",
+        "#에이전트",
+        "#토큰절약",
+        "#Obsidian",
+        "#control-room"
+      ],
+      "out_degree": 3,
+      "in_degree": 0
+    },
+    {
+      "id": "02-claude-code-and-mcp/2026-11-11-claude-code-modes.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "Claude Code 실행 모드 정리 — 오토모드·플랜모드·`/model opusplan`",
+      "date": "2026-11-11",
+      "summary": "클로드 코드 v2.1.198+에서 /agents 마법사는 폐지되고 .claude/agents/ 자동 감지로 바뀜 — 오토모드는 승인 없이 진행하되 되돌리기 어려운 명령은 여전히 승인 대상",
+      "tags": [
+        "#ClaudeCode",
+        "#CLI",
+        "#모드",
+        "#사용량"
+      ],
+      "out_degree": 2,
+      "in_degree": 0
+    },
+    {
+      "id": "02-claude-code-and-mcp/2026-11-15-skills-install-paths.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "클로드 스킬 설치 경로와 보안 감사 스킬 적용 시점",
+      "date": "2026-11-15",
+      "summary": "보안 감사 스킬은 DB·인증 표면이 생긴 뒤(스토어 테스트 배포 직전)에 돌려야 의미가 있고, 설치는 전역 ~/.claude/skills/ 또는 npx skills add -g",
+      "tags": [
+        "#스킬",
+        "#플러그인",
+        "#보안감사",
+        "#설치경로"
+      ],
+      "out_degree": 1,
+      "in_degree": 0
+    },
+    {
+      "id": "02-claude-code-and-mcp/2026-11-16-agent-instruction-file-limits.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "에이전트 지침 파일은 몇 KB까지 읽히나 — CLAUDE.md vs AGENTS.md",
+      "date": "2026-11-16",
+      "summary": "20KB 하드 컷오프는 과장 — CLAUDE.md는 4MB까지 읽고 200줄 이하 권장, Codex AGENTS.md는 기본 32KB에서 뒤가 잘린다",
+      "tags": [
+        "#ClaudeCode",
+        "#Codex",
+        "#AGENTS.md",
+        "#팩트체크"
+      ],
+      "out_degree": 0,
+      "in_degree": 0
+    },
+    {
+      "id": "02-claude-code-and-mcp/2026-11-17-codex-guide-and-connectors.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "Codex 사용 조원용 가이드와 커넥터·플러그인 현황 정리",
+      "date": "2026-11-17",
+      "summary": "Codex 사용자용으로 클로드 전용 지시를 걷어낸 별도 가이드(A4 5쪽)를 만들고, 저장소는 Settings → Danger Zone → Make private로 전환한다",
+      "tags": [
+        "#Codex",
+        "#커넥터",
+        "#플러그인",
+        "#팀협업"
+      ],
+      "out_degree": 1,
+      "in_degree": 0
+    },
+    {
+      "id": "02-claude-code-and-mcp/2026-11-20-claude-cli-noninteractive.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "클로드 CLI를 서버에 설치하기 — 비대화형(`claude -p`) 모드",
+      "date": "2026-11-20",
+      "summary": "claude CLI는 Node.js 없이 공식 인스톨러로 리눅스에 설치되고, 서버·스크립트 호출은 비대화형 claude -p로 한다",
+      "tags": [
+        "#ClaudeCode",
+        "#CLI",
+        "#자동화",
+        "#서버"
+      ],
+      "out_degree": 1,
+      "in_degree": 0
+    },
+    {
+      "id": "02-claude-code-and-mcp/2026-11-20-claude-desktop-computer-use.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "Claude Desktop Computer use로 PC 앱 자동 조작·예약 실행",
+      "date": "2026-11-20",
+      "summary": "Claude Desktop Computer use — Enable computer use + Keep computer awake를 켜면 PC 앱 조작·예약 실행이 되지만 화면 점유와 중단 위험이 있다",
+      "tags": [
+        "#ClaudeDesktop",
+        "#ComputerUse",
+        "#예약",
+        "#한계"
+      ],
+      "out_degree": 1,
+      "in_degree": 1
+    },
+    {
+      "id": "02-claude-code-and-mcp/2026-11-25-hyperframes-mcp.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "HyperFrames — 영상 제작 MCP 두 갈래",
+      "date": "2026-11-25",
+      "summary": "hypoframe·hapoprame은 실체가 없고 HyperFrames가 유력 — HeyGen판은 클로드 공식 커넥터로 템플릿 기반 모션 그래픽 MP4를 만든다",
+      "tags": [
+        "#MCP",
+        "#영상",
+        "#HeyGen",
+        "#커넥터"
+      ],
+      "out_degree": 2,
+      "in_degree": 0
+    },
+    {
+      "id": "02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "MCP 4종 조사 — 구글·Composio·Baalda·(미확인)hapoprame",
+      "date": "2026-11-25",
+      "summary": "구글 MCP는 claude.ai 기본 커넥터(Gmail·캘린더·드라이브), Composio는 URL 하나로 여러 앱, Baalda는 토큰+api.baalda.com/api/mcp, hapoprame은 HyperFrames로 추정",
+      "tags": [
+        "#MCP",
+        "#커넥터",
+        "#설치"
+      ],
+      "out_degree": 0,
+      "in_degree": 3
+    },
+    {
+      "id": "02-claude-code-and-mcp/2026-11-26-design-skills-5.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "클로드 디자인 스킬 5종 추가 — 파일 수 제한과 추천기",
+      "date": "2026-11-26",
+      "summary": "디자인 스킬 5종은 Ui ux pro max(83파일)·Design taste frontend 등이고, zip 업로드 200파일 제한 때문에 핵심 파일만 넣었다",
+      "tags": [
+        "#스킬",
+        "#디자인",
+        "#UIUX",
+        "#설치"
+      ],
+      "out_degree": 0,
+      "in_degree": 1
+    },
+    {
+      "id": "02-claude-code-and-mcp/2026-11-27-claude-code-mods-4.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "\"Orca가 필요 없어지는\" Claude Code Mod 4종 조사",
+      "date": "2026-11-27",
+      "summary": "이 Mod 4종은 웹 계정 스킬이 아니라 PC의 Claude Code CLI에 설치하는 것이라 사용자가 직접 명령을 실행해야 한다 — flightdeck+uhd-kanban이면 Orca 없이 병렬·상태 보기가 상당 부분 가능",
+      "tags": [
+        "#ClaudeCode",
+        "#모드",
+        "#플러그인",
+        "#모니터링"
+      ],
+      "out_degree": 0,
+      "in_degree": 2
+    },
+    {
+      "id": "02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "\"MCP 시대가 끝나가고 있다\" — Code Mode와 Programmatic Tool Calling",
+      "date": "2026-11-27",
+      "summary": "MCP는 '끝'이 아니라 방식 전환 — Cloudflare Code Mode는 도구 2~3개(약 1,000토큰)만 노출하고 코드 샌드박스에서 실행해 스키마 토큰 99.9% 절감을 주장, Anthropic PTC는 아직 API 전용",
+      "tags": [
+        "#MCP",
+        "#Cloudflare",
+        "#Anthropic",
+        "#토큰절약"
+      ],
+      "out_degree": 1,
+      "in_degree": 0
+    },
+    {
+      "id": "02-claude-code-and-mcp/2026-11-29-claude-duet.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "Claude Duet 대기신청 — 입력 항목과 조건",
+      "date": "2026-11-29",
+      "summary": "Claude Duet은 미국 Pro·Max·Ultra부터 순차 초대 — 신청 이메일 = 클로드 계정 = Play 계정이 일치해야 초대 메일이 열린다",
+      "tags": [
+        "#Claude",
+        "#Duet",
+        "#대기신청",
+        "#리서치프리뷰"
+      ],
+      "out_degree": 1,
+      "in_degree": 0
+    },
+    {
+      "id": "02-claude-code-and-mcp/2026-11-29-claude-mythos-cvp.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "Claude Mythos / CVP — 신청, 심사 단계, 그리고 통과 가능성",
+      "date": "2026-11-26 ~ 2026-11-29",
+      "summary": "CVP는 portal.anthropic.com/programs에서 상태를 조회 — 추수감사절 연휴로 표준 2일보다 지연된 것이지 거절은 아니다",
+      "tags": [
+        "#Claude",
+        "#Mythos",
+        "#CVP",
+        "#버그바운티"
+      ],
+      "out_degree": 0,
+      "in_degree": 1
+    },
+    {
+      "id": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "Claude Code 한도 소진 시 갈아타기 — `claude-code-local`(`keep going`)과 `StopFailure` 훅",
+      "date": "2026-11-30",
+      "summary": "한도에 걸리면 `exit` → `keep going`(수동) 또는 `StopFailure`(matcher `rate_limit`) 훅으로 **같은 대화를** 무료 OpenRouter 모델·로컬 모델에 이어 붙인다 — 로컬 품질은 Mac 통합메모리 8~16GB에서 Qwen 3.5 2B/4B·16K, 64~96GB에서 Gemma 4 31B·Qwen 3.8 27B",
+      "tags": [
+        "#ClaudeCode",
+        "#로컬모델",
+        "#MLX",
+        "#llama.cpp",
+        "#OpenRouter",
+        "#훅",
+        "#한도",
+        "#fallback",
+        "#개인정보",
+        "#Windows"
+      ],
+      "out_degree": 2,
+      "in_degree": 3
+    },
+    {
+      "id": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "category": "03-models-and-apis",
+      "title": "무료 LLM 3종 비교 — Nemotron 3 Ultra · Gemini 3.8 Flash · Groq",
+      "date": "2026-11-29",
+      "summary": "무료 조합 권장: 두뇌 Gemini(컨텍스트·한국어) + 요약·분류 Groq + 고난도 추론 Nemotron. Gemini 무료 티어는 입력이 학습에 쓰일 수 있다",
+      "tags": [
+        "#LLM",
+        "#무료API",
+        "#OpenRouter",
+        "#Groq",
+        "#Gemini",
+        "#Hermes"
+      ],
+      "out_degree": 1,
+      "in_degree": 2
+    },
+    {
+      "id": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
+      "category": "03-models-and-apis",
+      "title": "Gemini 4 Neon / Hydrogen — Hermes 두뇌로 쓸 수 있나",
+      "date": "2026-11-29",
+      "summary": "Gemini 4 Neon은 100만 토큰 컨텍스트·도구 호출이 되지만 무료 API 티어가 없는 유료 전용(입력 $3 / 출력 $15 per 1M)",
+      "tags": [
+        "#Gemini",
+        "#유료",
+        "#무료티어",
+        "#Hermes"
+      ],
+      "out_degree": 0,
+      "in_degree": 2
+    },
+    {
+      "id": "04-video-and-content-ai/2026-11-29-higgsfield-pricing.md",
+      "category": "04-video-and-content-ai",
+      "title": "Higgsfield 블랙프라이데이 세일과 API 단가",
+      "date": "2026-11-29",
+      "summary": "Higgsfield 블랙프라이데이 최대 75% 세일은 2026-11-30 00:00 UTC(한국 11-30 09:00)까지, Starter 월 $19부터",
+      "tags": [
+        "#Higgsfield",
+        "#영상AI",
+        "#요금제",
+        "#API단가"
+      ],
+      "out_degree": 1,
+      "in_degree": 1
+    },
+    {
+      "id": "04-video-and-content-ai/2026-11-29-isom-studio.md",
+      "category": "04-video-and-content-ai",
+      "title": "Isom Studio 구조 이식 — 편(Episode) 단위 편집기 설계",
+      "date": "2026-11-29",
+      "summary": "profiles/*.yaml로 장르별 엔진·템플릿을 분리하고, '끊임없는 움직임'은 I2V·papercraft·clip_kenburns 3종 어댑터로 처리하는 구조",
+      "tags": [
+        "#shorts-pipeline",
+        "#UI",
+        "#TTS",
+        "#설계"
+      ],
+      "out_degree": 1,
+      "in_degree": 2
+    },
+    {
+      "id": "04-video-and-content-ai/2026-11-29-opendesign-go.md",
+      "category": "04-video-and-content-ai",
+      "title": "OpenDesign $7 `Go` — 대본엔 되고 이미지·TTS엔 안 되는 이유",
+      "date": "2026-11-29",
+      "summary": "OpenDesign Go $7는 텍스트·코딩 LLM(DeepSeek·MiniMax·Kimi·GLM) 대량 사용 플랜 — 대본 생성은 되고 이미지·TTS는 안 된다",
+      "tags": [
+        "#OpenDesign",
+        "#LLM",
+        "#요금제",
+        "#TTS"
+      ],
+      "out_degree": 1,
+      "in_degree": 0
+    },
+    {
+      "id": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "category": "04-video-and-content-ai",
+      "title": "종이인형 신화 쇼츠 — papercraft 엔진과 반자동 파이프라인",
+      "date": "2026-11-29",
+      "summary": "papercraft(MIT, 9:16 렌더·효과음 포함) + edge-tts 무료 경로로 1차 완성 후, 움직임이 부족한 컷만 유료 I2V로 보충(1편 $1~3)",
+      "tags": [
+        "#shorts",
+        "#papercraft",
+        "#FFmpeg",
+        "#파이프라인"
+      ],
+      "out_degree": 1,
+      "in_degree": 5
+    },
+    {
+      "id": "05-infra-and-device/2026-11-16-vworld-ngii-api.md",
+      "category": "05-infra-and-device",
+      "title": "국토지리정보원 영상지도 API vs 브이월드 — 키 발급과 연동 구조",
+      "date": "2026-11-16",
+      "summary": "국토지리정보원 영상지도는 공공누리 1유형 항공·위성사진을 map.ngii.go.kr에서 무료 키로 쓰고, 신청서에는 인터넷망·웹사이트 용도·로컬 개발 URL을 적는다",
+      "tags": [
+        "#지도",
+        "#공공API",
+        "#브이월드",
+        "#위성지도"
+      ],
+      "out_degree": 0,
+      "in_degree": 0
+    },
+    {
+      "id": "05-infra-and-device/2026-11-26-cloudflare-pages-upload.md",
+      "category": "05-infra-and-device",
+      "title": "Cloudflare Pages Direct Upload — 관리자 웹 배포 경로",
+      "date": "2026-11-26",
+      "summary": "Cloudflare Pages는 빌드된 admin/dist 정적 호스팅(*.pages.dev), Supabase는 DB·스토리지·인증 — 역할을 나눠야 한다",
+      "tags": [
+        "#Cloudflare",
+        "#배포",
+        "#정적호스팅",
+        "#Pages"
+      ],
+      "out_degree": 1,
+      "in_degree": 0
+    },
+    {
+      "id": "05-infra-and-device/2026-11-26-github-device-auth.md",
+      "category": "05-infra-and-device",
+      "title": "GitHub `Authorize your device` — 8자리 코드는 어디서 보나",
+      "date": "2026-11-26",
+      "summary": "Authorize your device의 8자리 코드는 메일·인증 앱이 아니라 로그인을 요청한 원래 터미널 창에 One-time code로 떠 있고 곧 만료된다",
+      "tags": [
+        "#GitHub",
+        "#인증",
+        "#디바이스코드",
+        "#CLI"
+      ],
+      "out_degree": 0,
+      "in_degree": 0
+    },
+    {
+      "id": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",
+      "category": "05-infra-and-device",
+      "title": "Trina AX · 리눅스 서버 · 도커 — 지금 필요한가?",
+      "date": "2026-11-27",
+      "summary": "Trina AX는 팀 채팅+Claude Code/Codex를 한 서버에 묶은 AGPL 워크스페이스(모델 비용 별도), 도커는 실행 환경을 통째로 포장한 상자",
+      "tags": [
+        "#인프라",
+        "#도커",
+        "#서버",
+        "#Trina"
+      ],
+      "out_degree": 1,
+      "in_degree": 1
+    },
+    {
+      "id": "05-infra-and-device/2026-11-28-mac-mini.md",
+      "category": "05-infra-and-device",
+      "title": "맥미니는 무엇이고, 지금 필요한가",
+      "date": "2026-11-28",
+      "summary": "맥미니의 값은 24시간 무소음 서버와 iOS 빌드 — 봇·크롤링·쇼츠 자동화는 오라클 무료 서버나 집 윈도우 PC로도 대부분 된다",
+      "tags": [
+        "#하드웨어",
+        "#홈서버",
+        "#맥미니",
+        "#자동화"
+      ],
+      "out_degree": 1,
+      "in_degree": 1
+    },
+    {
+      "id": "05-infra-and-device/2026-11-28-oracle-signup-card.md",
+      "category": "05-infra-and-device",
+      "title": "오라클 클라우드 가입 — 체크카드 거절(CyberSource)과 MFA 통과기",
+      "date": "2026-11-28 ~ 2026-11-29",
+      "summary": "오라클 가입 카드 거절은 이름을 카드의 영문 대문자로, 주소를 영문 도로명+동·호수로 쓰고 잔액 3,000원 이상(해외 가승인 2,000원대)을 남겨야 통과",
+      "tags": [
+        "#OracleCloud",
+        "#가입",
+        "#체크카드",
+        "#MFA",
+        "#KB"
+      ],
+      "out_degree": 0,
+      "in_degree": 1
+    },
+    {
+      "id": "05-infra-and-device/2026-11-29-app-cloning-freeze.md",
+      "category": "05-infra-and-device",
+      "title": "앱 복제(Island·Shelter)와 앱 동결 — 업무용 보조 에이전트 두는 법",
+      "date": "2026-11-29",
+      "summary": "Island는 순정 Work Profile만 켜는 방식이라 가볍지만 Play 서비스가 한 벌 더 뜬다 — 갤럭시는 듀얼 메신저 같은 순정 대안이 더 가볍다",
+      "tags": [
+        "#안드로이드",
+        "#앱복제",
+        "#동결",
+        "#보안폴더"
+      ],
+      "out_degree": 1,
+      "in_degree": 0
+    },
+    {
+      "id": "05-infra-and-device/2026-11-29-hostinger-vps.md",
+      "category": "05-infra-and-device",
+      "title": "Hostinger — 오라클 대신 유료 VPS를 살 필요가 있나",
+      "date": "2026-11-29",
+      "summary": "Hostinger는 유료 VPS — 컨테이너 띄우기는 쉬운 부분이고 진짜 어려운 것은 SSH·API 키/OAuth·봇 연동·도메인·HTTPS다",
+      "tags": [
+        "#Hostinger",
+        "#VPS",
+        "#호스팅",
+        "#Hermes"
+      ],
+      "out_degree": 1,
+      "in_degree": 1
+    },
+    {
+      "id": "05-infra-and-device/2026-11-29-oracle-a1-retry-script.md",
+      "category": "05-infra-and-device",
+      "title": "오라클 오사카 A1(2 OCPU·12GB) 잡기 — 자동 재시도 스크립트",
+      "date": "2026-11-29",
+      "summary": "A1 무료 한도는 월 1,500 OCPU시간·9,000GB시간 = 상시 2 OCPU·12GB, OS는 Ubuntu 24.04 LTS — 용량 부족은 사양을 낮추지 말고 빈자리 재시도로 잡는다",
+      "tags": [
+        "#OracleCloud",
+        "#A1Flex",
+        "#용량부족",
+        "#자동화"
+      ],
+      "out_degree": 1,
+      "in_degree": 3
+    },
+    {
+      "id": "05-infra-and-device/2026-11-29-oracle-free-tier-risks.md",
+      "category": "05-infra-and-device",
+      "title": "오라클 무료 티어의 함정 — 무통보 정지와 요금 폭탄은 사실일까",
+      "date": "2026-11-29",
+      "summary": "'무통보 정지'는 절반만 사실 — 대부분 30일 체험 종료 회수이고, 자동 보안 심사 정지는 드물게 실제 발생하므로 중요 데이터는 외부 백업이 필수",
+      "tags": [
+        "#OracleCloud",
+        "#AlwaysFree",
+        "#DDoS",
+        "#백업"
+      ],
+      "out_degree": 1,
+      "in_degree": 0
+    },
+    {
+      "id": "05-infra-and-device/2026-11-29-shizuku-autojs6.md",
+      "category": "05-infra-and-device",
+      "title": "Shizuku + AutoJs6 — 루팅 없이 폰 화면을 코드로 자동 조종하기",
+      "date": "2026-11-29",
+      "summary": "Shizuku+AutoJs6로 루팅 없이 관리자급 권한을 얻어 폰 화면을 자동 조종 — 단 보안·결제·일부 앱은 여전히 차단된다",
+      "tags": [
+        "#안드로이드",
+        "#ADB",
+        "#Shizuku",
+        "#AutoJs6",
+        "#자동화"
+      ],
+      "out_degree": 0,
+      "in_degree": 3
+    },
+    {
+      "id": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
+      "category": "06-tools-and-ui",
+      "title": "토스 \"0원 뽑기\" 자동화는 왜 안 되나 — 구조적 불가 + 정책 리스크",
+      "date": "2026-11-13",
+      "summary": "토스 0원 뽑기는 모바일 앱 전용이라 PC 원격 브라우저로 진입 자체가 불가능하고, 약관 제6·14조의 비정상 접근 금지로 정지 리스크가 더 크다",
+      "tags": [
+        "#자동화윤리",
+        "#약관",
+        "#FDS",
+        "#토스"
+      ],
+      "out_degree": 1,
+      "in_degree": 0
+    },
+    {
+      "id": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",
+      "category": "06-tools-and-ui",
+      "title": "\"나중에 더 똑똑한 모델이 구조를 뜯어볼\" 코드 짜기",
+      "date": "2026-11-29",
+      "summary": "결정론적 강제는 프롬프트가 아니라 코드(훅·검증 단계)로, 실패는 조용히 넘기지 말고 명시적 예외나 '막힘' 상태로 남긴다 — shorts-pipeline PR을 이 기준으로 쪼갠다",
+      "tags": [
+        "#아키텍처",
+        "#테스트",
+        "#리팩터링",
+        "#shorts-pipeline"
+      ],
+      "out_degree": 2,
+      "in_degree": 0
+    }
+  ],
+  "edges": [
+    {
+      "source": "01-agents-and-orchestration/2026-11-27-openjarvis.md",
+      "target": "01-agents-and-orchestration/2026-11-28-lablab-aigo20.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "둘 다 'PC에서 도는 로컬 에이전트 앱' 후보 — 격리·모델 선택 방식이 달라 비교 대상"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-27-posteady.md",
+      "target": "02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "커스텀 커넥터(MCP) 후보 중 하나 — 도구별 비교는 MCP 4종 문서"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md",
+      "target": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Hermes에 붙이는 플러그인 계열 — OAuth 위임과 훅 강제를 같이 설계한다"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "구독 한도로 위임하는 구성의 반대편 — 한도가 바닥날 때의 폴백"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-28-jsk-hud.md",
+      "target": "01-agents-and-orchestration/2026-11-29-agent-office-ui.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "옵시디언 볼트를 그리는 관제 시각화 vs 서브에이전트 상태 뷰어"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-agent-office-ui.md",
+      "target": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "대시보드에 얹을 진행 시각화 뷰 후보"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-aside-discord-remote.md",
+      "target": "01-agents-and-orchestration/2026-11-29-orca.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "폰·디스코드로 원격 조종 vs 한 화면에서 병렬 관제"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-aside-discord-remote.md",
+      "target": "02-claude-code-and-mcp/2026-11-20-claude-desktop-computer-use.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "밖에서 PC를 움직이는 다른 경로 — 디스코드 봇 vs Computer use"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
+      "target": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "승인 기록을 inbox에 남겨 Dryforge 승인 게이트와 연결"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
+      "target": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "선점(claim) 창구를 herdr 작업대 위에서 돌리는 조합"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
+      "target": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "inbox 판정 결과를 훅이 읽어 중복 실행을 코드로 차단"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
+      "target": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Dryforge는 마크다운 스킬이라 확률적 — 실제 강제는 훅이 맡는다"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "target": "01-agents-and-orchestration/2026-11-29-orca.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "세션을 띄우고 호출하는 실행 주체"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "target": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Groq 라우터 모델의 무료 한도·품질 근거"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "target": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
+      "type": "depends_on",
+      "weight": 1.0,
+      "note": "Neon 단가와 '무료 API 티어 없음'이 이 우회 설계의 전제"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
+      "target": "01-agents-and-orchestration/2026-11-29-orca.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "기능 중복 70%·상호보완 — 함께 비교해야 도입 순서가 정해진다"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-orca.md",
+      "target": "02-claude-code-and-mcp/2026-11-27-claude-code-mods-4.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "'Orca가 필요 없어지는' 클로드 코드 자체 조합"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
+      "type": "depends_on",
+      "weight": 0.9,
+      "note": "Phase 3 협업 창구 규약"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "Phase 3 경계 자율성 설계"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "type": "depends_on",
+      "weight": 1.0,
+      "note": "Phase 2 두뇌·라우팅 설계의 원문"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
+      "type": "depends_on",
+      "weight": 1.0,
+      "note": "Phase 1 작업대(herdr) 선택의 근거"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "Phase 3 강제 계층(훅)의 원문"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Phase 3 선택 항목 — 한도 소진 폴백 스위치"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Phase 4에서 MCP로 연결할 실무 파이프라인"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "05-infra-and-device/2026-11-29-oracle-a1-retry-script.md",
+      "type": "depends_on",
+      "weight": 0.9,
+      "note": "Phase 0 기반 인스턴스 확보 절차"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
+      "target": "01-agents-and-orchestration/2026-11-28-jsk-hud.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "옵시디언 볼트 시각화와 같은 데이터(GRAPH.json)를 쓴다"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
+      "target": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "GRAPH.json을 대시보드가 읽어 문서 지도를 그리는 용도"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "로드맵이 '적용 순서'라면 이 문서는 '문서 탐색 순서'"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-11-claude-code-modes.md",
+      "target": "02-claude-code-and-mcp/2026-11-27-claude-code-mods-4.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "모드·모델 배분을 실제 플러그인으로 확장한 사례"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-11-claude-code-modes.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "모델·사용량 운용의 연장 — 한도가 바닥날 때"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-15-skills-install-paths.md",
+      "target": "02-claude-code-and-mcp/2026-11-26-design-skills-5.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "설치 경로 규칙 위에 실제 디자인 스킬 5종을 얹은 기록"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-17-codex-guide-and-connectors.md",
+      "target": "02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "조원용 커넥터 현황 정리의 근거 조사"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-20-claude-cli-noninteractive.md",
+      "target": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "CLI 세션을 pane에 띄워 병렬로 돌리는 전제"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-20-claude-desktop-computer-use.md",
+      "target": "05-infra-and-device/2026-11-29-shizuku-autojs6.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "PC 앱 조작 vs 폰 화면 자동화 — 기기 쪽 대안"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-25-hyperframes-mcp.md",
+      "target": "04-video-and-content-ai/2026-11-29-isom-studio.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "템플릿 모션그래픽 MCP vs 편 단위 편집기 구조"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-25-hyperframes-mcp.md",
+      "target": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "영상 제작을 MCP로 붙이는 길 vs 자체 파이프라인"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md",
+      "target": "02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "도구를 여러 개 붙이는 방식 vs 도구 2~3개만 노출하고 코드로 실행"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-29-claude-duet.md",
+      "target": "02-claude-code-and-mcp/2026-11-29-claude-mythos-cvp.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "둘 다 Anthropic의 신청·대기 프로그램 — 조건과 심사가 다르다"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
+      "target": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "같은 '훅으로 강제' 발상이지만 호스트가 다르다(Claude Code vs Hermes)"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
+      "target": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "폴백에 쓸 무료 모델의 한도·품질 비교가 전제"
+    },
+    {
+      "source": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "target": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "무료 3종 vs 유료 전용 Neon — 같은 비교 축"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-higgsfield-pricing.md",
+      "target": "04-video-and-content-ai/2026-11-29-isom-studio.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "I2V 어댑터를 쓸 때 드는 단가 근거"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-isom-studio.md",
+      "target": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "편(Episode) 단위 편집기 구조를 파이프라인에 이식"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-opendesign-go.md",
+      "target": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "대본 생성 LLM을 외부 플랜으로 살지 vs 무료 경로로 갈지"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "target": "04-video-and-content-ai/2026-11-29-higgsfield-pricing.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "움직임이 부족한 컷만 I2V로 보충할 때의 비용 산정"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-26-cloudflare-pages-upload.md",
+      "target": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "정적 호스팅 vs 서버·도커 — 배포 경로 두 갈래"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",
+      "target": "05-infra-and-device/2026-11-28-mac-mini.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "상시 구동 장비를 새로 살지 vs 있는 서버·도커로 돌릴지"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-28-mac-mini.md",
+      "target": "05-infra-and-device/2026-11-29-hostinger-vps.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "장비 구매 vs VPS 임대"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-29-app-cloning-freeze.md",
+      "target": "05-infra-and-device/2026-11-29-shizuku-autojs6.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "폰에 보조 에이전트를 두는 두 방식 — 복제·동결 vs 화면 자동화"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-29-hostinger-vps.md",
+      "target": "05-infra-and-device/2026-11-29-oracle-a1-retry-script.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "오라클 무료 A1을 잡을지 vs 유료 VPS를 살지"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-29-oracle-a1-retry-script.md",
+      "target": "05-infra-and-device/2026-11-28-oracle-signup-card.md",
+      "type": "depends_on",
+      "weight": 1.0,
+      "note": "가입·카드·MFA를 통과해야 인스턴스를 만들 수 있다"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-29-oracle-free-tier-risks.md",
+      "target": "05-infra-and-device/2026-11-29-oracle-a1-retry-script.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "무통보 정지·유휴 회수 함정 — A1을 상시 서비스로 쓰기 전 안전장치"
+    },
+    {
+      "source": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
+      "target": "05-infra-and-device/2026-11-29-shizuku-autojs6.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "폰 화면 자동화가 약관상 어디까지 위험한지 먼저 확인하는 안전장치"
+    },
+    {
+      "source": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",
+      "target": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "결정론적 강제는 코드로 — 같은 원칙의 실행 사례"
+    },
+    {
+      "source": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",
+      "target": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "이 원칙으로 shorts-pipeline PR을 쪼갠다"
+    }
+  ],
+  "backlinks": [
+    {
+      "source": "01-agents-and-orchestration/2026-11-28-jsk-hud.md",
+      "target": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "옵시디언 볼트 시각화와 같은 데이터(GRAPH.json)를 쓴다"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-28-lablab-aigo20.md",
+      "target": "01-agents-and-orchestration/2026-11-27-openjarvis.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "둘 다 'PC에서 도는 로컬 에이전트 앱' 후보 — 격리·모델 선택 방식이 달라 비교 대상"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-agent-office-ui.md",
+      "target": "01-agents-and-orchestration/2026-11-28-jsk-hud.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "옵시디언 볼트를 그리는 관제 시각화 vs 서브에이전트 상태 뷰어"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "depends_on",
+      "weight": 0.9,
+      "note": "Phase 3 협업 창구 규약"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
+      "target": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "승인 기록을 inbox에 남겨 Dryforge 승인 게이트와 연결"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "Phase 3 경계 자율성 설계"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "target": "01-agents-and-orchestration/2026-11-29-agent-office-ui.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "대시보드에 얹을 진행 시각화 뷰 후보"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "depends_on",
+      "weight": 1.0,
+      "note": "Phase 2 두뇌·라우팅 설계의 원문"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "target": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "GRAPH.json을 대시보드가 읽어 문서 지도를 그리는 용도"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
+      "target": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "선점(claim) 창구를 herdr 작업대 위에서 돌리는 조합"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "depends_on",
+      "weight": 1.0,
+      "note": "Phase 1 작업대(herdr) 선택의 근거"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
+      "target": "02-claude-code-and-mcp/2026-11-20-claude-cli-noninteractive.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "CLI 세션을 pane에 띄워 병렬로 돌리는 전제"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "target": "01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Hermes에 붙이는 플러그인 계열 — OAuth 위임과 훅 강제를 같이 설계한다"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "target": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "inbox 판정 결과를 훅이 읽어 중복 실행을 코드로 차단"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "target": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Dryforge는 마크다운 스킬이라 확률적 — 실제 강제는 훅이 맡는다"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "Phase 3 강제 계층(훅)의 원문"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "같은 '훅으로 강제' 발상이지만 호스트가 다르다(Claude Code vs Hermes)"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "target": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "결정론적 강제는 코드로 — 같은 원칙의 실행 사례"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-orca.md",
+      "target": "01-agents-and-orchestration/2026-11-29-aside-discord-remote.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "폰·디스코드로 원격 조종 vs 한 화면에서 병렬 관제"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-orca.md",
+      "target": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "세션을 띄우고 호출하는 실행 주체"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-orca.md",
+      "target": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "기능 중복 70%·상호보완 — 함께 비교해야 도입 순서가 정해진다"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "로드맵이 '적용 순서'라면 이 문서는 '문서 탐색 순서'"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-20-claude-desktop-computer-use.md",
+      "target": "01-agents-and-orchestration/2026-11-29-aside-discord-remote.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "밖에서 PC를 움직이는 다른 경로 — 디스코드 봇 vs Computer use"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md",
+      "target": "01-agents-and-orchestration/2026-11-27-posteady.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "커스텀 커넥터(MCP) 후보 중 하나 — 도구별 비교는 MCP 4종 문서"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md",
+      "target": "02-claude-code-and-mcp/2026-11-17-codex-guide-and-connectors.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "조원용 커넥터 현황 정리의 근거 조사"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md",
+      "target": "02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "도구를 여러 개 붙이는 방식 vs 도구 2~3개만 노출하고 코드로 실행"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-26-design-skills-5.md",
+      "target": "02-claude-code-and-mcp/2026-11-15-skills-install-paths.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "설치 경로 규칙 위에 실제 디자인 스킬 5종을 얹은 기록"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-27-claude-code-mods-4.md",
+      "target": "01-agents-and-orchestration/2026-11-29-orca.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "'Orca가 필요 없어지는' 클로드 코드 자체 조합"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-27-claude-code-mods-4.md",
+      "target": "02-claude-code-and-mcp/2026-11-11-claude-code-modes.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "모드·모델 배분을 실제 플러그인으로 확장한 사례"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-29-claude-mythos-cvp.md",
+      "target": "02-claude-code-and-mcp/2026-11-29-claude-duet.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "둘 다 Anthropic의 신청·대기 프로그램 — 조건과 심사가 다르다"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
+      "target": "01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "구독 한도로 위임하는 구성의 반대편 — 한도가 바닥날 때의 폴백"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Phase 3 선택 항목 — 한도 소진 폴백 스위치"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
+      "target": "02-claude-code-and-mcp/2026-11-11-claude-code-modes.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "모델·사용량 운용의 연장 — 한도가 바닥날 때"
+    },
+    {
+      "source": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "target": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Groq 라우터 모델의 무료 한도·품질 근거"
+    },
+    {
+      "source": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "폴백에 쓸 무료 모델의 한도·품질 비교가 전제"
+    },
+    {
+      "source": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
+      "target": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "type": "depends_on",
+      "weight": 1.0,
+      "note": "Neon 단가와 '무료 API 티어 없음'이 이 우회 설계의 전제"
+    },
+    {
+      "source": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
+      "target": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "무료 3종 vs 유료 전용 Neon — 같은 비교 축"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-higgsfield-pricing.md",
+      "target": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "움직임이 부족한 컷만 I2V로 보충할 때의 비용 산정"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-isom-studio.md",
+      "target": "02-claude-code-and-mcp/2026-11-25-hyperframes-mcp.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "템플릿 모션그래픽 MCP vs 편 단위 편집기 구조"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-isom-studio.md",
+      "target": "04-video-and-content-ai/2026-11-29-higgsfield-pricing.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "I2V 어댑터를 쓸 때 드는 단가 근거"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Phase 4에서 MCP로 연결할 실무 파이프라인"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "target": "02-claude-code-and-mcp/2026-11-25-hyperframes-mcp.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "영상 제작을 MCP로 붙이는 길 vs 자체 파이프라인"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "target": "04-video-and-content-ai/2026-11-29-isom-studio.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "편(Episode) 단위 편집기 구조를 파이프라인에 이식"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "target": "04-video-and-content-ai/2026-11-29-opendesign-go.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "대본 생성 LLM을 외부 플랜으로 살지 vs 무료 경로로 갈지"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "target": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "이 원칙으로 shorts-pipeline PR을 쪼갠다"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",
+      "target": "05-infra-and-device/2026-11-26-cloudflare-pages-upload.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "정적 호스팅 vs 서버·도커 — 배포 경로 두 갈래"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-28-mac-mini.md",
+      "target": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "상시 구동 장비를 새로 살지 vs 있는 서버·도커로 돌릴지"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-28-oracle-signup-card.md",
+      "target": "05-infra-and-device/2026-11-29-oracle-a1-retry-script.md",
+      "type": "depends_on",
+      "weight": 1.0,
+      "note": "가입·카드·MFA를 통과해야 인스턴스를 만들 수 있다"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-29-hostinger-vps.md",
+      "target": "05-infra-and-device/2026-11-28-mac-mini.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "장비 구매 vs VPS 임대"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-29-oracle-a1-retry-script.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "depends_on",
+      "weight": 0.9,
+      "note": "Phase 0 기반 인스턴스 확보 절차"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-29-oracle-a1-retry-script.md",
+      "target": "05-infra-and-device/2026-11-29-hostinger-vps.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "오라클 무료 A1을 잡을지 vs 유료 VPS를 살지"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-29-oracle-a1-retry-script.md",
+      "target": "05-infra-and-device/2026-11-29-oracle-free-tier-risks.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "무통보 정지·유휴 회수 함정 — A1을 상시 서비스로 쓰기 전 안전장치"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-29-shizuku-autojs6.md",
+      "target": "02-claude-code-and-mcp/2026-11-20-claude-desktop-computer-use.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "PC 앱 조작 vs 폰 화면 자동화 — 기기 쪽 대안"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-29-shizuku-autojs6.md",
+      "target": "05-infra-and-device/2026-11-29-app-cloning-freeze.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "폰에 보조 에이전트를 두는 두 방식 — 복제·동결 vs 화면 자동화"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-29-shizuku-autojs6.md",
+      "target": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "폰 화면 자동화가 약관상 어디까지 위험한지 먼저 확인하는 안전장치"
+    }
+  ]
+}

@@ -30,3 +30,14 @@
 
 - https://github.com/vercel-labs/skills
 - https://claude.ai/customize/skills
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [클로드 스킬 설치 경로와 보안 감사 스킬 적용 시점](2026-11-15-skills-install-paths.md) — 설치 경로 규칙 위에 실제 디자인 스킬 5종을 얹은 기록
+
+<!-- GRAPH_LINKS_END -->

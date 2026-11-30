@@ -1,5 +1,13 @@
 # 종이인형 신화 쇼츠 — papercraft 엔진과 반자동 파이프라인
 
+<!-- relations
+relations:
+  - type: synergy
+    target: 2026-11-29-higgsfield-pricing.md
+    weight: 0.7
+    note: 움직임이 부족한 컷만 I2V로 보충할 때의 비용 산정
+-->
+
 **날짜** 2026-11-29 · **태그** `#shorts` `#papercraft` `#FFmpeg` `#파이프라인`
 
 **한 줄** papercraft(MIT, 9:16 렌더·효과음 포함) + edge-tts 무료 경로로 1차 완성 후, 움직임이 부족한 컷만 유료 I2V로 보충(1편 $1~3) · **읽을 때** shorts-pipeline 제작 흐름과 비용 설계를 볼 때
@@ -29,3 +37,22 @@
 
 - https://github.com/xikhar/papercraft
 - https://github.com/stew0927-kr/shorts-pipeline (비공개)
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🤝 함께 쓰기 (0.7): [Higgsfield 블랙프라이데이 세일과 API 단가](2026-11-29-higgsfield-pricing.md) — 움직임이 부족한 컷만 I2V로 보충할 때의 비용 산정
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](../01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — Phase 4에서 MCP로 연결할 실무 파이프라인
+- 🤝 이 문서와 함께 쓰기 (0.7): [Isom Studio 구조 이식 — 편(Episode) 단위 편집기 설계](2026-11-29-isom-studio.md) — 편(Episode) 단위 편집기 구조를 파이프라인에 이식
+- 🤝 이 문서와 함께 쓰기 (0.7): ["나중에 더 똑똑한 모델이 구조를 뜯어볼" 코드 짜기](../06-tools-and-ui/2026-11-29-code-structure-for-review.md) — 이 원칙으로 shorts-pipeline PR을 쪼갠다
+- ↔️ 비교/대안으로 참조함 (0.3): [HyperFrames — 영상 제작 MCP 두 갈래](../02-claude-code-and-mcp/2026-11-25-hyperframes-mcp.md) — 영상 제작을 MCP로 붙이는 길 vs 자체 파이프라인
+- ↔️ 비교/대안으로 참조함 (0.3): [OpenDesign $7 `Go` — 대본엔 되고 이미지·TTS엔 안 되는 이유](2026-11-29-opendesign-go.md) — 대본 생성 LLM을 외부 플랜으로 살지 vs 무료 경로로 갈지
+
+<!-- GRAPH_LINKS_END -->

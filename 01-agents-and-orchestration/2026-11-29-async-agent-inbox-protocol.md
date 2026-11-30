@@ -1,5 +1,21 @@
 # 피클·대시보드 비동기 공유 창구와 다중 에이전트 선점(inbox) 프로토콜
 
+<!-- relations
+relations:
+  - type: synergy
+    target: 2026-11-29-herdr-and-orca-strategy.md
+    weight: 0.7
+    note: 선점(claim) 창구를 herdr 작업대 위에서 돌리는 조합
+  - type: synergy
+    target: 2026-11-29-dryforge-bounded-autonomy.md
+    weight: 0.7
+    note: 승인 기록을 inbox에 남겨 Dryforge 승인 게이트와 연결
+  - type: synergy
+    target: 2026-11-29-hermes-hook-harness.md
+    weight: 0.7
+    note: inbox 판정 결과를 훅이 읽어 중복 실행을 코드로 차단
+-->
+
 **날짜** 2026-11-29 · **태그** `#피클` `#호두` `#control-room` `#멀티에이전트` `#동시성제어` `#race-condition` `#GitHub` `#inbox` `#PR` `#자동화안전선` `#프롬프트인젝션` `#heartbeat` `#타임아웃` `#decisions`
 
 **한 줄** 피클은 외부 API·웹훅이 없어 실시간 직결이 불가능 → 중앙 agent-inbox/에 파일로 지시·결정을 주고받고 폴더 이동(claim)과 하트비트로 중복 실행을 막는다 · **읽을 때** 피클·클로드·Hermes가 같은 지시·승인을 주고받는 창구를 설계할 때
@@ -185,3 +201,20 @@ control-room/
 - 구독 세션 위임: [`Hermes에 Claude Code를 OAuth로 붙이기`](2026-11-28-hermes-claude-code-oauth.md)
 - GitHub 공식 문서: https://docs.github.com/en/get-started/using-git/dealing-with-non-fast-forward-errors
 - GitHub Actions(정기 점검 트리거 후보): https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#schedule
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🤝 함께 쓰기 (0.7): [Dryforge(드라이포지) — 의도에 묶인 bounded autonomy 하네스, 그리고 훅과의 역할 분리](2026-11-29-dryforge-bounded-autonomy.md) — 승인 기록을 inbox에 남겨 Dryforge 승인 게이트와 연결
+- 🤝 함께 쓰기 (0.7): [herdr · Orca 비교와 1차 전략 — 에이전트용 터미널 작업대 vs 사람용 관제 앱](2026-11-29-herdr-and-orca-strategy.md) — 선점(claim) 창구를 herdr 작업대 위에서 돌리는 조합
+- 🤝 함께 쓰기 (0.7): [Hermes 훅 하네스 — "프롬프트 말고 코드로 강제하기"](2026-11-29-hermes-hook-harness.md) — inbox 판정 결과를 훅이 읽어 중복 실행을 코드로 차단
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🔗 이 문서를 선행 조건으로 참조함 (0.9): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](2026-11-30-agent-architecture-roadmap.md) — Phase 3 협업 창구 규약
+
+<!-- GRAPH_LINKS_END -->

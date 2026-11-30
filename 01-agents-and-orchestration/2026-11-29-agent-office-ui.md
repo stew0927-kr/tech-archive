@@ -1,5 +1,13 @@
 # 가상 오피스 UI — 서브에이전트를 눈으로 보는 스킬
 
+<!-- relations
+relations:
+  - type: synergy
+    target: 2026-11-29-gemini-neon-dashboard-orchestrator.md
+    weight: 0.7
+    note: 대시보드에 얹을 진행 시각화 뷰 후보
+-->
+
 **날짜** 2026-11-29 · **태그** `#agent` `#시각화` `#서브에이전트` `#UI`
 
 **한 줄** 가상 오피스 UI는 모델끼리 대화하는 게 아니라 훅·세션 로그를 캐릭터 위치로 매핑한 뷰어 — 실제 대화를 돌리면 턴마다 API 호출로 한도가 타 버린다 · **읽을 때** 서브에이전트 진행을 화면으로 보여주는 UI를 만들 때
@@ -26,3 +34,18 @@
 ## 참고 링크
 
 - https://github.com/search?q=claude+office+agents (계열 프로젝트 다수, 개별 저장소는 유동적)
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🤝 함께 쓰기 (0.7): [Gemini 4 Neon 대시보드 오케스트레이터 설계 (Orca/agy + Groq 라우터)](2026-11-29-gemini-neon-dashboard-orchestrator.md) — 대시보드에 얹을 진행 시각화 뷰 후보
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- ↔️ 비교/대안으로 참조함 (0.3): [jsk-hud — 옵시디언 볼트를 60fps 3D 네온 대시보드로](2026-11-28-jsk-hud.md) — 옵시디언 볼트를 그리는 관제 시각화 vs 서브에이전트 상태 뷰어
+
+<!-- GRAPH_LINKS_END -->

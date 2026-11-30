@@ -1,5 +1,17 @@
 # "나중에 더 똑똑한 모델이 구조를 뜯어볼" 코드 짜기
 
+<!-- relations
+relations:
+  - type: synergy
+    target: ../04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md
+    weight: 0.7
+    note: 이 원칙으로 shorts-pipeline PR을 쪼갠다
+  - type: synergy
+    target: ../01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md
+    weight: 0.7
+    note: 결정론적 강제는 코드로 — 같은 원칙의 실행 사례
+-->
+
 **날짜** 2026-11-29 · **태그** `#아키텍처` `#테스트` `#리팩터링` `#shorts-pipeline`
 
 **한 줄** 결정론적 강제는 프롬프트가 아니라 코드(훅·검증 단계)로, 실패는 조용히 넘기지 말고 명시적 예외나 '막힘' 상태로 남긴다 — shorts-pipeline PR을 이 기준으로 쪼갠다 · **읽을 때** 리팩토링·테스트 구조 원칙을 정할 때
@@ -31,3 +43,15 @@
 
 - https://github.com/stew0927-kr/shorts-pipeline (비공개)
 - Pydantic 문서: https://docs.pydantic.dev
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🤝 함께 쓰기 (0.7): [Hermes 훅 하네스 — "프롬프트 말고 코드로 강제하기"](../01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) — 결정론적 강제는 코드로 — 같은 원칙의 실행 사례
+- 🤝 함께 쓰기 (0.7): [종이인형 신화 쇼츠 — papercraft 엔진과 반자동 파이프라인](../04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) — 이 원칙으로 shorts-pipeline PR을 쪼갠다
+
+<!-- GRAPH_LINKS_END -->

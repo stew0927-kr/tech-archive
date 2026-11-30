@@ -39,3 +39,14 @@
 
 - https://signup.cloud.oracle.com/
 - https://www.oracle.com/cloud/free/faq/
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🔗 이 문서를 선행 조건으로 참조함 (1.0): [오라클 오사카 A1(2 OCPU·12GB) 잡기 — 자동 재시도 스크립트](2026-11-29-oracle-a1-retry-script.md) — 가입·카드·MFA를 통과해야 인스턴스를 만들 수 있다
+
+<!-- GRAPH_LINKS_END -->

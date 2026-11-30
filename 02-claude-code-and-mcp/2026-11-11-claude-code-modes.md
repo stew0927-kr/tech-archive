@@ -1,5 +1,17 @@
 # Claude Code 실행 모드 정리 — 오토모드·플랜모드·`/model opusplan`
 
+<!-- relations
+relations:
+  - type: synergy
+    target: 2026-11-27-claude-code-mods-4.md
+    weight: 0.7
+    note: 모드·모델 배분을 실제 플러그인으로 확장한 사례
+  - type: synergy
+    target: 2026-11-30-claude-code-local-limit-switch.md
+    weight: 0.7
+    note: 모델·사용량 운용의 연장 — 한도가 바닥날 때
+-->
+
 **날짜** 2026-11-11 · **태그** `#ClaudeCode` `#CLI` `#모드` `#사용량`
 
 **한 줄** 클로드 코드 v2.1.198+에서 /agents 마법사는 폐지되고 .claude/agents/ 자동 감지로 바뀜 — 오토모드는 승인 없이 진행하되 되돌리기 어려운 명령은 여전히 승인 대상 · **읽을 때** 클로드 코드 작업 모드와 모델 배분을 정할 때
@@ -29,3 +41,15 @@ CLI 첫 실행 화면을 보며 "오토모드는 뭐야?", 이어 "(removed)라�
 
 - Claude Code 문서: https://docs.anthropic.com/en/docs/claude-code
 - 슬래시 커맨드·모델 설정: `/help`, `/model`
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🤝 함께 쓰기 (0.7): ["Orca가 필요 없어지는" Claude Code Mod 4종 조사](2026-11-27-claude-code-mods-4.md) — 모드·모델 배분을 실제 플러그인으로 확장한 사례
+- 🤝 함께 쓰기 (0.7): [Claude Code 한도 소진 시 갈아타기 — `claude-code-local`(`keep going`)과 `StopFailure` 훅](2026-11-30-claude-code-local-limit-switch.md) — 모델·사용량 운용의 연장 — 한도가 바닥날 때
+
+<!-- GRAPH_LINKS_END -->

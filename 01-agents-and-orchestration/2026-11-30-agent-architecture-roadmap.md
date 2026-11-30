@@ -1,5 +1,41 @@
 # 에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성
 
+<!-- relations
+relations:
+  - type: depends_on
+    target: 2026-11-29-gemini-neon-dashboard-orchestrator.md
+    weight: 1.0
+    note: Phase 2 두뇌·라우팅 설계의 원문
+  - type: depends_on
+    target: 2026-11-29-herdr-and-orca-strategy.md
+    weight: 1.0
+    note: Phase 1 작업대(herdr) 선택의 근거
+  - type: depends_on
+    target: 2026-11-29-async-agent-inbox-protocol.md
+    weight: 0.9
+    note: Phase 3 협업 창구 규약
+  - type: depends_on
+    target: ../05-infra-and-device/2026-11-29-oracle-a1-retry-script.md
+    weight: 0.9
+    note: Phase 0 기반 인스턴스 확보 절차
+  - type: depends_on
+    target: 2026-11-29-dryforge-bounded-autonomy.md
+    weight: 0.8
+    note: Phase 3 경계 자율성 설계
+  - type: depends_on
+    target: 2026-11-29-hermes-hook-harness.md
+    weight: 0.8
+    note: Phase 3 강제 계층(훅)의 원문
+  - type: synergy
+    target: ../02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md
+    weight: 0.7
+    note: Phase 3 선택 항목 — 한도 소진 폴백 스위치
+  - type: synergy
+    target: ../04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md
+    weight: 0.7
+    note: Phase 4에서 MCP로 연결할 실무 파이프라인
+-->
+
 **날짜** 2026-11-30 · **태그** `#로드맵` `#phase` `#agent` `#Hermes` `#herdr` `#control-room` `#agy` `#Neon` `#agent-inbox` `#Dryforge` `#shorts-pipeline` `#OracleCloud` `#MCP`
 
 **한 줄** 오라클 서버(Phase 0) → herdr·Hermes·control-room 24시간 작업대(1) → `BrainAdapter`+Groq 라우터+`agy` Neon(2) → agent-inbox·훅·Dryforge 안전망(3) → shorts-pipeline MCP(4) 순으로 붙이고, **Phase 2는 PC만으로 Phase 1보다 먼저 할 수 있다** · **읽을 때** 클로드·에이전트가 "지금 무엇을 어떤 순서로 붙일지" 정할 때, 계획서에 단계를 넣을 때
@@ -49,7 +85,7 @@
   - 완료 증거: 스크립트가 `break` 후 공인 IP·SSH 키를 출력하고, `ssh ubuntu@<IP>`가 붙는다.
   - **주의**: PC가 잠들거나 PowerShell 창을 닫으면 재시도가 끝난다. 서버가 급하면 오라클 **Cloud Shell**에서 돌리는 편이 PC 상태와 무관하다(원문 '장기 실행' 항목).
 - [x] **Windows PC 환경**: `DESKTOP-VSUS8FH` — Hermes(텔레그램) + `control-room`(`127.0.0.1:8000`) + Hermes API 서버(`127.0.0.1:8642`, `resume.py`).
-- [x] **이 아카이브 연동**: `stew0927-kr/tech-archive`(비공개) 47문서·6카테고리. 클로드가 읽는 진입점은 `CLAUDE.md` → `README.md` §상황별 인덱스.
+- [x] **이 아카이브 연동**: `stew0927-kr/tech-archive` 48문서·6카테고리·문서 관계 55개. 클로드가 읽는 진입점은 `CLAUDE.md` → `README.md` §상황별 인덱스, 문서끼리의 선행·대체·안전장치 관계는 각 문서 `relations`/`GRAPH_LINKS`와 루트 `GRAPH.json`. → [`knowledge-graph-relations`](2026-11-30-knowledge-graph-relations.md)
 - [ ] **서버 초기 보안·유휴 방지 세팅**(서버 확보 후): 방화벽·fail2ban·자동 업데이트, 유휴 회수 회피(메모리 20% 이상 상시 점유 또는 매일 1시간 반 CPU 25%), Cloudflare Tunnel/Tailscale로 공인 IP 숨김. → [`oracle-free-tier-risks`](../05-infra-and-device/2026-11-29-oracle-free-tier-risks.md)
 
 **의존성**: Phase 1의 '오라클 쪽' 항목 전부가 이 Phase의 A1 확보에 걸린다. **A1이 안 잡히면 Phase 1은 PC 항목만** 진행한다.
@@ -160,3 +196,25 @@
 - 인프라: [`오라클 A1 자동 재시도`](../05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) · [`오라클 무료 티어의 함정`](../05-infra-and-device/2026-11-29-oracle-free-tier-risks.md)
 - 실무 파이프라인: [`papercraft 쇼츠 파이프라인`](../04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) · 저장소 `stew0927-kr/shorts-pipeline`의 `docs/control-room-integration.md`
 - 저장소: https://github.com/stew0927-kr/control-room (`a54b42f`) · https://github.com/stew0927-kr/shorts-pipeline (`cb779c0`) · https://github.com/stew0927-kr/tech-archive
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🔗 필수 선행 (1.0): [Gemini 4 Neon 대시보드 오케스트레이터 설계 (Orca/agy + Groq 라우터)](2026-11-29-gemini-neon-dashboard-orchestrator.md) — Phase 2 두뇌·라우팅 설계의 원문
+- 🔗 필수 선행 (1.0): [herdr · Orca 비교와 1차 전략 — 에이전트용 터미널 작업대 vs 사람용 관제 앱](2026-11-29-herdr-and-orca-strategy.md) — Phase 1 작업대(herdr) 선택의 근거
+- 🔗 필수 선행 (0.9): [피클·대시보드 비동기 공유 창구와 다중 에이전트 선점(inbox) 프로토콜](2026-11-29-async-agent-inbox-protocol.md) — Phase 3 협업 창구 규약
+- 🔗 필수 선행 (0.9): [오라클 오사카 A1(2 OCPU·12GB) 잡기 — 자동 재시도 스크립트](../05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) — Phase 0 기반 인스턴스 확보 절차
+- 🔗 필수 선행 (0.8): [Dryforge(드라이포지) — 의도에 묶인 bounded autonomy 하네스, 그리고 훅과의 역할 분리](2026-11-29-dryforge-bounded-autonomy.md) — Phase 3 경계 자율성 설계
+- 🔗 필수 선행 (0.8): [Hermes 훅 하네스 — "프롬프트 말고 코드로 강제하기"](2026-11-29-hermes-hook-harness.md) — Phase 3 강제 계층(훅)의 원문
+- 🤝 함께 쓰기 (0.7): [Claude Code 한도 소진 시 갈아타기 — `claude-code-local`(`keep going`)과 `StopFailure` 훅](../02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md) — Phase 3 선택 항목 — 한도 소진 폴백 스위치
+- 🤝 함께 쓰기 (0.7): [종이인형 신화 쇼츠 — papercraft 엔진과 반자동 파이프라인](../04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) — Phase 4에서 MCP로 연결할 실무 파이프라인
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- ↔️ 비교/대안으로 참조함 (0.3): [지식 그래프(relations) — 문서끼리 관계를 적어 에이전트가 최신 문서를 스스로 찾게 하기](2026-11-30-knowledge-graph-relations.md) — 로드맵이 '적용 순서'라면 이 문서는 '문서 탐색 순서'
+
+<!-- GRAPH_LINKS_END -->

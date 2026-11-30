@@ -32,3 +32,15 @@
 - https://github.com/scasella/claude-flightdeck
 - https://github.com/petekp/inbox
 - https://github.com/hwanyong/skill-kanban
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [Claude Code 실행 모드 정리 — 오토모드·플랜모드·`/model opusplan`](2026-11-11-claude-code-modes.md) — 모드·모델 배분을 실제 플러그인으로 확장한 사례
+- ↔️ 비교/대안으로 참조함 (0.3): [Orca(오르카) — 여러 CLI 에이전트를 한 화면에서 병렬 실행하는 관제 앱](../01-agents-and-orchestration/2026-11-29-orca.md) — 'Orca가 필요 없어지는' 클로드 코드 자체 조합
+
+<!-- GRAPH_LINKS_END -->

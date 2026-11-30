@@ -1,5 +1,13 @@
 # 무료 LLM 3종 비교 — Nemotron 3 Ultra · Gemini 3.8 Flash · Groq
 
+<!-- relations
+relations:
+  - type: alternative
+    target: 2026-11-29-gemini-4-neon-hydrogen.md
+    weight: 0.3
+    note: 무료 3종 vs 유료 전용 Neon — 같은 비교 축
+-->
+
 **날짜** 2026-11-29 · **태그** `#LLM` `#무료API` `#OpenRouter` `#Groq` `#Gemini` `#Hermes`
 
 **한 줄** 무료 조합 권장: 두뇌 Gemini(컨텍스트·한국어) + 요약·분류 Groq + 고난도 추론 Nemotron. Gemini 무료 티어는 입력이 학습에 쓰일 수 있다 · **읽을 때** Hermes·자동화에 쓸 무료 모델을 고를 때
@@ -36,3 +44,19 @@
 - https://openrouter.ai/google (Nemotron 무료 모델 페이지)
 - https://aistudio.google.com
 - https://console.groq.com
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- ↔️ 비교/대안 (0.3): [Gemini 4 Neon / Hydrogen — Hermes 두뇌로 쓸 수 있나](2026-11-29-gemini-4-neon-hydrogen.md) — 무료 3종 vs 유료 전용 Neon — 같은 비교 축
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🔗 이 문서를 선행 조건으로 참조함 (0.8): [Claude Code 한도 소진 시 갈아타기 — `claude-code-local`(`keep going`)과 `StopFailure` 훅](../02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md) — 폴백에 쓸 무료 모델의 한도·품질 비교가 전제
+- 🤝 이 문서와 함께 쓰기 (0.7): [Gemini 4 Neon 대시보드 오케스트레이터 설계 (Orca/agy + Groq 라우터)](../01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) — Groq 라우터 모델의 무료 한도·품질 근거
+
+<!-- GRAPH_LINKS_END -->

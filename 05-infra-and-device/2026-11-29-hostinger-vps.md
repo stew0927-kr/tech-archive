@@ -1,5 +1,13 @@
 # Hostinger — 오라클 대신 유료 VPS를 살 필요가 있나
 
+<!-- relations
+relations:
+  - type: alternative
+    target: 2026-11-29-oracle-a1-retry-script.md
+    weight: 0.3
+    note: 오라클 무료 A1을 잡을지 vs 유료 VPS를 살지
+-->
+
 **날짜** 2026-11-29 · **태그** `#Hostinger` `#VPS` `#호스팅` `#Hermes`
 
 **한 줄** Hostinger는 유료 VPS — 컨테이너 띄우기는 쉬운 부분이고 진짜 어려운 것은 SSH·API 키/OAuth·봇 연동·도메인·HTTPS다 · **읽을 때** 오라클 무료 티어 대신 유료 VPS를 고려할 때
@@ -32,3 +40,18 @@
 ## 참고 링크
 
 - https://www.hostinger.com/vps-hosting
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- ↔️ 비교/대안 (0.3): [오라클 오사카 A1(2 OCPU·12GB) 잡기 — 자동 재시도 스크립트](2026-11-29-oracle-a1-retry-script.md) — 오라클 무료 A1을 잡을지 vs 유료 VPS를 살지
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- ↔️ 비교/대안으로 참조함 (0.3): [맥미니는 무엇이고, 지금 필요한가](2026-11-28-mac-mini.md) — 장비 구매 vs VPS 임대
+
+<!-- GRAPH_LINKS_END -->

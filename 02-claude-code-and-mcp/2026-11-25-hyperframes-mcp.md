@@ -1,5 +1,17 @@
 # HyperFrames — 영상 제작 MCP 두 갈래
 
+<!-- relations
+relations:
+  - type: alternative
+    target: ../04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md
+    weight: 0.3
+    note: 영상 제작을 MCP로 붙이는 길 vs 자체 파이프라인
+  - type: alternative
+    target: ../04-video-and-content-ai/2026-11-29-isom-studio.md
+    weight: 0.3
+    note: 템플릿 모션그래픽 MCP vs 편 단위 편집기 구조
+-->
+
 **날짜** 2026-11-25 · **태그** `#MCP` `#영상` `#HeyGen` `#커넥터`
 
 **한 줄** hypoframe·hapoprame은 실체가 없고 HyperFrames가 유력 — HeyGen판은 클로드 공식 커넥터로 템플릿 기반 모션 그래픽 MP4를 만든다 · **읽을 때** 영상 제작을 MCP로 붙이는 경로를 볼 때
@@ -26,3 +38,15 @@
 
 - https://mcp.heygen.com/mcp/hyperframes/
 - https://hyperframes.net/api/mcp
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- ↔️ 비교/대안 (0.3): [Isom Studio 구조 이식 — 편(Episode) 단위 편집기 설계](../04-video-and-content-ai/2026-11-29-isom-studio.md) — 템플릿 모션그래픽 MCP vs 편 단위 편집기 구조
+- ↔️ 비교/대안 (0.3): [종이인형 신화 쇼츠 — papercraft 엔진과 반자동 파이프라인](../04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) — 영상 제작을 MCP로 붙이는 길 vs 자체 파이프라인
+
+<!-- GRAPH_LINKS_END -->

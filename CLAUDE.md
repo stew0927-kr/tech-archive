@@ -1,10 +1,18 @@
 # tech-archive — 에이전트용 읽기 안내
 
-이 저장소는 사용자의 **개인 기술 아카이브**다. 2026-11-11 ~ 2026-11-30 사이에 조사한 AI·에이전트·자동화·인프라 주제를 문서 47개로 정리했고, 각 문서는 "그때 확인한 사실 + 사용자 환경(Hermes·control-room·shorts-pipeline·campo·오라클 서버)에 붙이는 설계"다.
+이 저장소는 사용자의 **개인 기술 아카이브**다. 2026-11-11 ~ 2026-11-30 사이에 조사한 AI·에이전트·자동화·인프라 주제를 문서 48개로 정리했고, 각 문서는 "그때 확인한 사실 + 사용자 환경(Hermes·control-room·shorts-pipeline·campo·오라클 서버)에 붙이는 설계"다.
 
 **답을 찾을 때 이 파일을 다 읽지 말고 `README.md`의 [상황별 인덱스] 표에서 1~2개 문서를 고른 뒤, 그 문서의 `**한 줄**`(결론)과 `**읽을 때**`(적용 시점)를 확인하고 `## 에이전트 적용 방안`부터 읽는다.**
 
 **"무엇부터 붙이지"를 정할 때는 예외로 [`01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md`](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md)를 먼저 본다** — Phase 0~4 체크리스트·의존성·완료 증거·하지 말 것이 한 장에 있다.
+
+## 문서 관계(relations) 해석 규칙 — 5줄
+
+1. 문서를 열면 본문보다 먼저 **상단 `relations`** 또는 **맨 아래 `GRAPH_LINKS`**(자동 생성)를 본다.
+2. **`weight >= 0.7`** 관계와 **`guards`**(0.8)는 같은 작업에서 함께 읽는다 — 최소 1개, 보통 2개까지.
+3. **`⛔ 대체됨` / `replaces`** 경고가 있으면 그 문서의 방법은 쓰지 않고, 가리키는 **최신 문서로 옮긴다**.
+4. **`depends_on`**은 선행 조건이다 — 그 문서의 `**날짜**`와 결론(버전·요금·전제)을 확인한 뒤 시작한다.
+5. 문서를 추가·수정했으면 **`python3 scripts/build_graph.py` → `python3 scripts/build_graph.py --check`**를 통과시킨 뒤 커밋한다. (관계 규칙·`GRAPH.json` 설명: [`knowledge-graph-relations`](01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md))
 
 ## 반드시 지킬 것
 
@@ -24,11 +32,13 @@
 | 문서 목록·한 줄 요약 | `README.md` §카테고리별 표 |
 | 태그 검색 | `grep -rl "#Hermes" 0*/` |
 | 개념 검색 | `grep -rn "bounded autonomy" 0*/` |
+| **문서 관계·백링크**(선행·대체·안전장치) | 문서 상단 `relations` · 하단 `GRAPH_LINKS` · 루트 `GRAPH.json` (규칙: `01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md`) |
 | 문서 작성 규칙 | `README.md` §문서 형식·§갱신 방법 |
 
 ## 문서를 추가하거나 고칠 때
 
 - 형식: `0N-{category}/YYYY-MM-DD-{slug}.md`, 본문 4섹션(`## 원본 질문 & 캡처` / `## 기술 핵심 요약` / `## 에이전트 적용 방안` / `## 참고 링크`), 상단 2줄 메타데이터(`**날짜** … · **태그** …` / `**한 줄** … · **읽을 때** …`).
+- 관계: 제목(H1) 아래 `<!-- relations … -->`에 `type`/`target`/`weight`/`note`를 적는다(타입 5개). 문서 끝 `GRAPH_LINKS` 블록과 `GRAPH.json`은 손으로 고치지 않고 `python3 scripts/build_graph.py`로 만든다.
 - 캡처는 `assets/{YYYY-MM-DD}/`에 두고 문서에서는 `../assets/{YYYY-MM-DD}/파일명`으로 참조한다. 기존 이미지 경로를 옮기거나 이름을 바꾸지 않는다.
 - `README.md`의 문서 수·카테고리 표·상황별 인덱스를 함께 갱신한다.
 - 사실과 추측을 섞지 않는다. 확인하지 못한 값은 "미확인"으로 적는다.

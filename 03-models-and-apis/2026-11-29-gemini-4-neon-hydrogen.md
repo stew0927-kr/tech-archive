@@ -28,3 +28,15 @@
 - 같은 날 이어진 설계 논의: [`Gemini 4 Neon 대시보드 오케스트레이터 설계 (Orca/agy + Groq 라우터)`](../01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) — 종량제 대신 구독 세션(`agy`/Orca) 활용
 - https://aistudio.google.com
 - https://openrouter.ai/google
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🔗 이 문서를 선행 조건으로 참조함 (1.0): [Gemini 4 Neon 대시보드 오케스트레이터 설계 (Orca/agy + Groq 라우터)](../01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) — Neon 단가와 '무료 API 티어 없음'이 이 우회 설계의 전제
+- ↔️ 비교/대안으로 참조함 (0.3): [무료 LLM 3종 비교 — Nemotron 3 Ultra · Gemini 3.8 Flash · Groq](2026-11-29-free-llm-compare.md) — 무료 3종 vs 유료 전용 Neon — 같은 비교 축
+
+<!-- GRAPH_LINKS_END -->

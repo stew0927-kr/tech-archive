@@ -1,5 +1,13 @@
 # Higgsfield 블랙프라이데이 세일과 API 단가
 
+<!-- relations
+relations:
+  - type: synergy
+    target: 2026-11-29-isom-studio.md
+    weight: 0.7
+    note: I2V 어댑터를 쓸 때 드는 단가 근거
+-->
+
 **날짜** 2026-11-29 · **태그** `#Higgsfield` `#영상AI` `#요금제` `#API단가`
 
 **한 줄** Higgsfield 블랙프라이데이 최대 75% 세일은 2026-11-30 00:00 UTC(한국 11-30 09:00)까지, Starter 월 $19부터 · **읽을 때** 영상 생성 API 단가·세일을 비교할 때
@@ -33,3 +41,18 @@
 
 - https://higgsfield.ai/pricing
 - https://open.higgsfield.ai/pricing
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🤝 함께 쓰기 (0.7): [Isom Studio 구조 이식 — 편(Episode) 단위 편집기 설계](2026-11-29-isom-studio.md) — I2V 어댑터를 쓸 때 드는 단가 근거
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [종이인형 신화 쇼츠 — papercraft 엔진과 반자동 파이프라인](2026-11-29-papercraft-shorts-pipeline.md) — 움직임이 부족한 컷만 I2V로 보충할 때의 비용 산정
+
+<!-- GRAPH_LINKS_END -->

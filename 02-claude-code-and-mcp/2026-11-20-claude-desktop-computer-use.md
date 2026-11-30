@@ -1,5 +1,13 @@
 # Claude Desktop Computer use로 PC 앱 자동 조작·예약 실행
 
+<!-- relations
+relations:
+  - type: alternative
+    target: ../05-infra-and-device/2026-11-29-shizuku-autojs6.md
+    weight: 0.3
+    note: PC 앱 조작 vs 폰 화면 자동화 — 기기 쪽 대안
+-->
+
 **날짜** 2026-11-20 · **태그** `#ClaudeDesktop` `#ComputerUse` `#예약` `#한계`
 
 **한 줄** Claude Desktop Computer use — Enable computer use + Keep computer awake를 켜면 PC 앱 조작·예약 실행이 되지만 화면 점유와 중단 위험이 있다 · **읽을 때** PC 앱 조작 자동화·예약 실행의 범위를 볼 때
@@ -27,3 +35,18 @@
 ## 참고 링크
 
 - https://support.anthropic.com (Claude Desktop computer use·Scheduled tasks)
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- ↔️ 비교/대안 (0.3): [Shizuku + AutoJs6 — 루팅 없이 폰 화면을 코드로 자동 조종하기](../05-infra-and-device/2026-11-29-shizuku-autojs6.md) — PC 앱 조작 vs 폰 화면 자동화 — 기기 쪽 대안
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- ↔️ 비교/대안으로 참조함 (0.3): [Aside(어사이드) + 디스코드 vs Claude 리모트 컨트롤](../01-agents-and-orchestration/2026-11-29-aside-discord-remote.md) — 밖에서 PC를 움직이는 다른 경로 — 디스코드 봇 vs Computer use
+
+<!-- GRAPH_LINKS_END -->

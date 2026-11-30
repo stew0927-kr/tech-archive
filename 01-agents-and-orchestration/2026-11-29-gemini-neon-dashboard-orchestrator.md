@@ -1,5 +1,21 @@
 # Gemini 4 Neon 대시보드 오케스트레이터 설계 (Orca/agy + Groq 라우터)
 
+<!-- relations
+relations:
+  - type: depends_on
+    target: ../03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md
+    weight: 1.0
+    note: Neon 단가와 '무료 API 티어 없음'이 이 우회 설계의 전제
+  - type: synergy
+    target: 2026-11-29-orca.md
+    weight: 0.7
+    note: 세션을 띄우고 호출하는 실행 주체
+  - type: synergy
+    target: ../03-models-and-apis/2026-11-29-free-llm-compare.md
+    weight: 0.7
+    note: Groq 라우터 모델의 무료 한도·품질 근거
+-->
+
 **날짜** 2026-11-29 (2026-11-30 보강) · **태그** `#Gemini` `#Neon` `#오케스트레이션` `#Groq` `#Orca` `#control-room` `#MCP` `#agy` `#AntigravityCLI` `#GoogleAIPro` `#quota` `#BrainAdapter`
 
 **한 줄** 사용자 입력을 한 글자도 바꾸지 않고 agy/Orca 세션에 넘기고 원문을 그대로 반환 — 전달 계층에 LLM(Groq)을 프록시로 끼우면 요약·의역으로 왜곡된다 · 라우팅은 3단(코드 하드룰 → Groq 라벨 → 자동 에스컬레이션) · **읽을 때** 여러 에이전트 세션을 대시보드에서 지휘하는 구조를 짤 때, Google AI Pro 구독 세션으로 Neon을 붙일 때
@@ -201,3 +217,22 @@ class BrainAdapter(Protocol):
 - https://console.groq.com
 - https://github.com/StablyAI/orca
 - 대안 작업대·1차 전략: [`herdr · Orca 비교와 1차 전략`](2026-11-29-herdr-and-orca-strategy.md) — 서버·구독제 CLI 오케스트레이션 구조와 "1차는 `herdr`만" 결정
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🔗 필수 선행 (1.0): [Gemini 4 Neon / Hydrogen — Hermes 두뇌로 쓸 수 있나](../03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md) — Neon 단가와 '무료 API 티어 없음'이 이 우회 설계의 전제
+- 🤝 함께 쓰기 (0.7): [Orca(오르카) — 여러 CLI 에이전트를 한 화면에서 병렬 실행하는 관제 앱](2026-11-29-orca.md) — 세션을 띄우고 호출하는 실행 주체
+- 🤝 함께 쓰기 (0.7): [무료 LLM 3종 비교 — Nemotron 3 Ultra · Gemini 3.8 Flash · Groq](../03-models-and-apis/2026-11-29-free-llm-compare.md) — Groq 라우터 모델의 무료 한도·품질 근거
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🔗 이 문서를 선행 조건으로 참조함 (1.0): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](2026-11-30-agent-architecture-roadmap.md) — Phase 2 두뇌·라우팅 설계의 원문
+- 🤝 이 문서와 함께 쓰기 (0.7): [가상 오피스 UI — 서브에이전트를 눈으로 보는 스킬](2026-11-29-agent-office-ui.md) — 대시보드에 얹을 진행 시각화 뷰 후보
+- 🤝 이 문서와 함께 쓰기 (0.5): [지식 그래프(relations) — 문서끼리 관계를 적어 에이전트가 최신 문서를 스스로 찾게 하기](2026-11-30-knowledge-graph-relations.md) — GRAPH.json을 대시보드가 읽어 문서 지도를 그리는 용도
+
+<!-- GRAPH_LINKS_END -->

@@ -1,5 +1,13 @@
 # "MCP 시대가 끝나가고 있다" — Code Mode와 Programmatic Tool Calling
 
+<!-- relations
+relations:
+  - type: alternative
+    target: 2026-11-25-mcp-4kinds.md
+    weight: 0.3
+    note: 도구를 여러 개 붙이는 방식 vs 도구 2~3개만 노출하고 코드로 실행
+-->
+
 **날짜** 2026-11-27 · **태그** `#MCP` `#Cloudflare` `#Anthropic` `#토큰절약`
 
 **한 줄** MCP는 '끝'이 아니라 방식 전환 — Cloudflare Code Mode는 도구 2~3개(약 1,000토큰)만 노출하고 코드 샌드박스에서 실행해 스키마 토큰 99.9% 절감을 주장, Anthropic PTC는 아직 API 전용 · **읽을 때** MCP 대신 코드 실행으로 토큰을 줄이는 방식을 검토할 때
@@ -27,3 +35,14 @@
 
 - https://blog.cloudflare.com/code-mode-mcp/
 - https://docs.anthropic.com (Programmatic Tool Calling)
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- ↔️ 비교/대안 (0.3): [MCP 4종 조사 — 구글·Composio·Baalda·(미확인)hapoprame](2026-11-25-mcp-4kinds.md) — 도구를 여러 개 붙이는 방식 vs 도구 2~3개만 노출하고 코드로 실행
+
+<!-- GRAPH_LINKS_END -->

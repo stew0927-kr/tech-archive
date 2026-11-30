@@ -1,5 +1,13 @@
 # OpenDesign $7 `Go` — 대본엔 되고 이미지·TTS엔 안 되는 이유
 
+<!-- relations
+relations:
+  - type: alternative
+    target: 2026-11-29-papercraft-shorts-pipeline.md
+    weight: 0.3
+    note: 대본 생성 LLM을 외부 플랜으로 살지 vs 무료 경로로 갈지
+-->
+
 **날짜** 2026-11-29 · **태그** `#OpenDesign` `#LLM` `#요금제` `#TTS`
 
 **한 줄** OpenDesign Go $7는 텍스트·코딩 LLM(DeepSeek·MiniMax·Kimi·GLM) 대량 사용 플랜 — 대본 생성은 되고 이미지·TTS는 안 된다 · **읽을 때** OpenDesign 요금제로 어디까지 되는지 볼 때
@@ -33,3 +41,14 @@
 - https://open-design.ai/pricing/
 - https://open-design.ai/help/billing/
 - https://open-design.ai/help/cloud-api/
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- ↔️ 비교/대안 (0.3): [종이인형 신화 쇼츠 — papercraft 엔진과 반자동 파이프라인](2026-11-29-papercraft-shorts-pipeline.md) — 대본 생성 LLM을 외부 플랜으로 살지 vs 무료 경로로 갈지
+
+<!-- GRAPH_LINKS_END -->

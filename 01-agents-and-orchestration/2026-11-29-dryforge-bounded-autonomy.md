@@ -1,5 +1,13 @@
 # Dryforge(드라이포지) — 의도에 묶인 bounded autonomy 하네스, 그리고 훅과의 역할 분리
 
+<!-- relations
+relations:
+  - type: synergy
+    target: 2026-11-29-hermes-hook-harness.md
+    weight: 0.7
+    note: Dryforge는 마크다운 스킬이라 확률적 — 실제 강제는 훅이 맡는다
+-->
+
 **날짜** 2026-11-29 · **태그** `#agent` `#하네스` `#bounded-autonomy` `#dryforge` `#ClaudeCode` `#Codex` `#Hermes` `#훅` `#control-room` `#스킬`
 
 **한 줄** Dryforge — "사용자가 정할 것만 묻고, 승인된 의도(`.dryforge/` 3-doc) 안에서만 구현·검증"하는 오픈소스 에이전트 하네스 플러그인 · **읽을 때** 에이전트에 승인 게이트·작업 순서 규약을 넣거나, 훅(코드 강제)과 프롬프트 규약의 역할을 나눌 때
@@ -135,3 +143,19 @@ your-project/
 - 스킬 원문: `claude/skills/ready/SKILL.md` · `claude/skills/go/SKILL.md` · `claude/skills/migration/SKILL.md`
 - 이전 저장소 경로: https://github.com/prekuter/dryforge (`dryforge-ai` 조직으로 이동)
 - 관련 문서: [`hermes-hook-harness`](2026-11-29-hermes-hook-harness.md)(훅으로 코드 강제), [`async-agent-inbox-protocol`](2026-11-29-async-agent-inbox-protocol.md)(`decisions` 창구)
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🤝 함께 쓰기 (0.7): [Hermes 훅 하네스 — "프롬프트 말고 코드로 강제하기"](2026-11-29-hermes-hook-harness.md) — Dryforge는 마크다운 스킬이라 확률적 — 실제 강제는 훅이 맡는다
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🔗 이 문서를 선행 조건으로 참조함 (0.8): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](2026-11-30-agent-architecture-roadmap.md) — Phase 3 경계 자율성 설계
+- 🤝 이 문서와 함께 쓰기 (0.7): [피클·대시보드 비동기 공유 창구와 다중 에이전트 선점(inbox) 프로토콜](2026-11-29-async-agent-inbox-protocol.md) — 승인 기록을 inbox에 남겨 Dryforge 승인 게이트와 연결
+
+<!-- GRAPH_LINKS_END -->

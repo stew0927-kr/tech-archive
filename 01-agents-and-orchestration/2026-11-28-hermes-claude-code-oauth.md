@@ -1,5 +1,17 @@
 # Hermes에 Claude Code를 OAuth로 붙이기 — 구독 한도로 무거운 작업 위임
 
+<!-- relations
+relations:
+  - type: synergy
+    target: 2026-11-29-hermes-hook-harness.md
+    weight: 0.7
+    note: Hermes에 붙이는 플러그인 계열 — OAuth 위임과 훅 강제를 같이 설계한다
+  - type: synergy
+    target: ../02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md
+    weight: 0.7
+    note: 구독 한도로 위임하는 구성의 반대편 — 한도가 바닥날 때의 폴백
+-->
+
 **날짜** 2026-11-28 · **태그** `#Hermes` `#ClaudeCode` `#OAuth` `#플러그인`
 
 **한 줄** Hermes에 Claude Code OAuth 토큰을 붙여 무거운 작업만 Pro 구독 한도로 돌리는 구성 — API 키와 OAuth는 다르고, API 키가 남아 있으면 종량 과금이 난다 · **읽을 때** Hermes에서 클로드 구독 한도로 작업을 위임하는 구성을 짤 때
@@ -30,3 +42,15 @@
 
 - https://docs.anthropic.com (Claude Code 인증·`setup-token`)
 - https://bkman.tistory.com/45 (Hermes 훅·텔레그램 연동 글)
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🤝 함께 쓰기 (0.7): [Hermes 훅 하네스 — "프롬프트 말고 코드로 강제하기"](2026-11-29-hermes-hook-harness.md) — Hermes에 붙이는 플러그인 계열 — OAuth 위임과 훅 강제를 같이 설계한다
+- 🤝 함께 쓰기 (0.7): [Claude Code 한도 소진 시 갈아타기 — `claude-code-local`(`keep going`)과 `StopFailure` 훅](../02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md) — 구독 한도로 위임하는 구성의 반대편 — 한도가 바닥날 때의 폴백
+
+<!-- GRAPH_LINKS_END -->

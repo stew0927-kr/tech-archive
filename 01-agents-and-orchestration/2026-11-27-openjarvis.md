@@ -1,5 +1,13 @@
 # 스탠포드 OpenJarvis — 로컬 모델로 돌리는 개인 AI 비서
 
+<!-- relations
+relations:
+  - type: alternative
+    target: 2026-11-28-lablab-aigo20.md
+    weight: 0.3
+    note: 둘 다 'PC에서 도는 로컬 에이전트 앱' 후보 — 격리·모델 선택 방식이 달라 비교 대상
+-->
+
 **날짜** 2026-11-27 · **태그** `#agent` `#로컬LLM` `#오픈소스` `#프라이버시`
 
 **한 줄** OpenJarvis — Ollama·Qwen3.5 같은 로컬 모델로 메일·캘린더·문서를 PC 안에서 처리하는 Apache-2.0 비서 프레임워크(스타 1.9만) · **읽을 때** 개인정보를 클라우드로 보내지 않는 로컬 비서를 검토할 때
@@ -30,3 +38,14 @@
 
 - https://openjarvis.stanford.edu/
 - https://github.com/open-jarvis/OpenJarvis
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- ↔️ 비교/대안 (0.3): [래블업 AI:GO 2.0 — PC에서 도는 로컬 AI 에이전트 앱](2026-11-28-lablab-aigo20.md) — 둘 다 'PC에서 도는 로컬 에이전트 앱' 후보 — 격리·모델 선택 방식이 달라 비교 대상
+
+<!-- GRAPH_LINKS_END -->

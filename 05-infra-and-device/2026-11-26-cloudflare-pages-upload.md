@@ -1,5 +1,13 @@
 # Cloudflare Pages Direct Upload — 관리자 웹 배포 경로
 
+<!-- relations
+relations:
+  - type: alternative
+    target: 2026-11-27-linux-server-docker-trina.md
+    weight: 0.3
+    note: 정적 호스팅 vs 서버·도커 — 배포 경로 두 갈래
+-->
+
 **날짜** 2026-11-26 · **태그** `#Cloudflare` `#배포` `#정적호스팅` `#Pages`
 
 **한 줄** Cloudflare Pages는 빌드된 admin/dist 정적 호스팅(*.pages.dev), Supabase는 DB·스토리지·인증 — 역할을 나눠야 한다 · **읽을 때** 관리자 웹을 Cloudflare Pages로 배포할 때
@@ -35,3 +43,14 @@
 
 - https://developers.cloudflare.com/pages/
 - https://dash.cloudflare.com/?to=/:account/workers-and-pages/create/pages
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- ↔️ 비교/대안 (0.3): [Trina AX · 리눅스 서버 · 도커 — 지금 필요한가?](2026-11-27-linux-server-docker-trina.md) — 정적 호스팅 vs 서버·도커 — 배포 경로 두 갈래
+
+<!-- GRAPH_LINKS_END -->

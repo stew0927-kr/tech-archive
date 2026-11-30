@@ -10,7 +10,8 @@
 
 1. **상황으로 고르기** — 아래 [상황별 인덱스](#상황별-인덱스-when-to-read-matrix)에서 지금 하려는 일에 해당하는 줄을 찾아 문서 1~2개만 고릅니다. 전체를 읽지 않습니다.
 2. **맞는 문서인지 10초 확인** — 문서 상단의 `**한 줄**`(결론)과 `**읽을 때**`(적용 시점)를 보고 판단합니다.
-3. **필요한 부분만 읽기** — 실제 착수에는 `## 에이전트 적용 방안`이 가장 유용하고, 사실·수치가 필요할 때 `## 기술 핵심 요약`을 봅니다.
+3. **관계 따라가기** — 문서 맨 아래 [문서 관계](#문서-관계-지도-knowledge-graph) 블록에서 `🔗 필수 선행`·`🛡️ 안전장치`·`🤝 함께 쓰기`(weight 0.7 이상)를 확인해 필요한 1~2개만 더 엽니다. `⛔ 대체됨`이 있으면 이 문서는 읽지 말고 최신 문서로 갑니다.
+4. **필요한 부분만 읽기** — 실제 착수에는 `## 에이전트 적용 방안`이 가장 유용하고, 사실·수치가 필요할 때 `## 기술 핵심 요약`을 봅니다.
 
 검색 예시:
 
@@ -25,6 +26,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 
 | 지금 하려는 일 | 먼저 읽을 문서 |
 |---|---|
+| **문서끼리 선행·대체·안전장치 관계**를 보고 읽을 순서 정하기 | [knowledge-graph-relations](01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md) |
 | **에이전트 환경 전체를 어떤 순서로** 붙일지, 지금 다음 단계 정하기 | [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) |
 | **Claude 한도가 바닥났을 때** 작업을 이어 가기(로컬·무료 모델) | [claude-code-local-limit-switch](02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md) → [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) |
 | 에이전트에 **승인 게이트·작업 순서 규약**을 넣기 | [dryforge-bounded-autonomy](01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) → [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) |
@@ -59,18 +61,44 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | **오라클 서버·VPS** | [oracle-signup-card](05-infra-and-device/2026-11-28-oracle-signup-card.md) · [oracle-free-tier-risks](05-infra-and-device/2026-11-29-oracle-free-tier-risks.md) · [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [linux-server-docker-trina](05-infra-and-device/2026-11-27-linux-server-docker-trina.md) |
 | **폰 자동화** (갤럭시 S21) | [shizuku-autojs6](05-infra-and-device/2026-11-29-shizuku-autojs6.md) · [app-cloning-freeze](05-infra-and-device/2026-11-29-app-cloning-freeze.md) |
 
+## 문서 관계 지도 (Knowledge Graph)
+
+문서 48개는 서로 **관계(relations)** 로 이어져 있습니다. 관계는 각 문서 제목(H1) 바로 아래 YAML로 적혀 있고(GitHub 화면에는 보이지 않음), 문서 맨 아래 `GRAPH_LINKS` 블록과 저장소 루트 `GRAPH.json`은 스크립트가 자동으로 만듭니다.
+
+| `type` | 뜻 | 기본 `weight` |
+|---|---|---|
+| `depends_on` | 선행 필수 조건 — 이 문서의 결론이 저 문서의 전제 | **1.0** |
+| `replaces` | 구버전·이전 방식을 대체함 (옛 문서 오용 방지) | **1.0** |
+| `guards` | 오작동·보안·약관 사고를 막는 안전장치 | **0.8** |
+| `synergy` | 함께 결합할 때 시너지 | **0.7** |
+| `alternative` | 비교·참고 대안 | **0.3** |
+
+- **읽는 법** — 문서를 열면 하단 `GRAPH_LINKS`에서 `weight >= 0.7`·`guards` 문서를 함께 읽고, `⛔ 대체됨`이 있으면 그 문서의 방법 대신 가리키는 최신 문서로 옮깁니다. 역참조(`← 이 문서를 참조함`)는 손으로 적지 않습니다.
+- **고치는 법** — 제목 아래 `relations`에 한 줄 추가하고 아래 명령을 돌립니다(`GRAPH_LINKS`·`GRAPH.json`은 손으로 고치지 않음).
+
+```bash
+python3 scripts/build_graph.py            # 백링크 블록 + GRAPH.json 갱신
+python3 scripts/build_graph.py --check    # 깨진 대상·자기참조·가중치·오래된 블록·상대 링크 검증 (문제 시 exit 1)
+python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
+```
+
+- **`GRAPH.json`** — `nodes`(문서 id·카테고리·제목·날짜·한 줄·태그·연결 수) + `edges`/`backlinks`(`source`·`target`·`type`·`weight`·`note`). `control-room` 대시보드나 옵시디언이 읽는 용도입니다(옵시디언 그래프 뷰를 쓰려면 `relations`를 표준 `---` frontmatter로 옮겨도 파서는 그대로 동작).
+- 상세 설계·한계: [knowledge-graph-relations](01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md)
+
 ## 요약
 
 | 항목 | 값 |
 |---|---|
 | 기간 | 2026-11-11 ~ 2026-11-30 |
-| 문서 수 | **47** |
+| 문서 수 | **48** |
 | 카테고리 | 6개 |
+| 문서 관계 | **55개** — `synergy` 24 · `alternative` 20 · `depends_on` 9 · `guards` 2 |
+| 미연결 문서 | 3개 (`github-device-auth`, `agent-instruction-file-limits`, `vworld-ngii-api`) |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
 ## 카테고리
 
-- [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구, 통합 로드맵 (14개)
+- [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구, 통합 로드맵, 지식 그래프 (15개)
 - [`02-claude-code-and-mcp/`](02-claude-code-and-mcp/) **Claude Code & MCP** — 클로드 코드 모드·CLI·스킬·플러그인·Mod, MCP 커넥터, Duet/Mythos, 한도 폴백 (14개)
 - [`03-models-and-apis/`](03-models-and-apis/) **모델 & API** — 무료 LLM 비교, Gemini 4 계열, Hermes 다중 모델/폴백 (2개)
 - [`04-video-and-content-ai/`](04-video-and-content-ai/) **영상·콘텐츠 AI** — Higgsfield·OpenDesign·Isom Studio·papercraft 쇼츠 파이프라인 (4개)
@@ -95,6 +123,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | 2026-11-29 | [herdr-and-orca-strategy](01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md) | herdr vs Orca — 중복 70%·상호보완, 오라클+구독 CLI 구조, 1차는 herdr만 | — |
 | 2026-11-29 | [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) | 피클·대시보드 비동기 공유 창구 — `control-room` 중앙 `agent-inbox/`, 폴더 이동 선점 + 하트비트 1시간/3시간 판단 | — |
 | 2026-11-30 | [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) | 통합 로드맵 — Phase 0~4 적용 순서·의존성, Phase 2는 PC만으로 선행(3단 라우팅 포함) | — |
+| 2026-11-30 | [knowledge-graph-relations](01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md) | 지식 그래프 — `relations` 5타입·가중치, `build_graph.py` 양방향 백링크·`GRAPH.json` | — |
 
 ## Claude Code & MCP (02-claude-code-and-mcp)
 
@@ -173,6 +202,24 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 - `**한 줄**`은 제목을 반복하지 않고 **결론·수치**를 담습니다. `**읽을 때**`는 "언제 이 문서를 꺼내야 하는가"입니다.
 - 예외: 설계 로그 성격인 4개 문서(`async-agent-inbox-protocol`, `gemini-neon-dashboard-orchestrator`, `herdr-and-orca-strategy`, `agent-architecture-roadmap`)는 `## 원본 질문 & 맥락` 아래에 번호별 설계 섹션(`## 1)`, `## 2)` …)으로 구성되어 `## 에이전트 적용 방안`이 없습니다. 내용은 같은 원칙을 따릅니다.
 
+제목(H1) 바로 아래에는 **문서 관계**를 적습니다. HTML 주석 안이라 화면에는 보이지 않고 `**한 줄**` 가독성을 해치지 않습니다.
+
+```markdown
+# 제목
+
+<!-- relations
+relations:
+  - type: depends_on
+    target: ../05-infra-and-device/2026-11-29-oracle-a1-retry-script.md
+    weight: 1.0
+    note: Phase 0 기반
+-->
+```
+
+- `target`은 문서 파일 기준 상대 경로, `weight`는 생략 시 타입 기본값, `note`는 관계의 이유 한 줄입니다.
+- 관계가 없는 문서는 `relations: []`이거나 블록을 아예 두지 않아도 됩니다.
+- 문서 맨 아래 `GRAPH_LINKS` 블록은 자동 생성물이므로 직접 고치지 않습니다.
+
 ## 태그로 찾기
 
 문서 첫 줄의 `**태그**` 값으로 검색합니다. GitHub 검색 예시:
@@ -183,7 +230,7 @@ repo:stew0927-kr/tech-archive OracleCloud
 repo:stew0927-kr/tech-archive MCP
 ```
 
-주요 태그: `#agent` `#Hermes` `#ClaudeCode` `#MCP` `#스킬` `#하네스` `#bounded-autonomy` `#dryforge` `#훅` `#LLM` `#OracleCloud` `#VPS` `#도커` `#Cloudflare` `#안드로이드` `#영상AI` `#shorts-pipeline` `#control-room` `#herdr` `#Orca` `#tmux` `#약관` `#로드맵` `#phase` `#agy` `#Neon` `#quota` `#로컬모델` `#fallback`
+주요 태그: `#agent` `#Hermes` `#ClaudeCode` `#MCP` `#스킬` `#하네스` `#bounded-autonomy` `#dryforge` `#훅` `#LLM` `#OracleCloud` `#VPS` `#도커` `#Cloudflare` `#안드로이드` `#영상AI` `#shorts-pipeline` `#control-room` `#herdr` `#Orca` `#tmux` `#약관` `#로드맵` `#phase` `#agy` `#Neon` `#quota` `#로컬모델` `#fallback` `#relations` `#지식그래프` `#GRAPH.json`
 
 ## 수록 기준
 
@@ -195,9 +242,16 @@ repo:stew0927-kr/tech-archive MCP
 ## 갱신 방법
 
 1. 해당 카테고리에 `YYYY-MM-DD-{slug}.md`를 만들고 위 **문서 형식**(4개 섹션 + 2줄 메타데이터)을 채웁니다.
-2. 캡처는 `assets/{YYYY-MM-DD}/`에 넣고, 이미지 경로는 문서 위치 기준 `../assets/{YYYY-MM-DD}/...`로 씁니다.
-3. 이 파일에서 세 곳을 갱신합니다: **요약**의 문서 수 → 해당 카테고리 표의 한 줄 → **상황별 인덱스**에 새 상황이면 그 줄.
-4. 확인: 이미지 경로가 깨지지 않았는지 아래로 검사합니다(정상이면 `OK`).
+2. 관계가 있으면 제목 아래 `relations`에 `type`/`target`/`weight`/`note`를 적습니다(없으면 생략).
+3. 캡처는 `assets/{YYYY-MM-DD}/`에 넣고, 이미지 경로는 문서 위치 기준 `../assets/{YYYY-MM-DD}/...`로 씁니다.
+4. 이 파일에서 네 곳을 갱신합니다: **요약**의 문서 수 → 해당 카테고리 표의 한 줄 → **상황별 인덱스**에 새 상황이면 그 줄 → **요약**의 문서 관계(관계를 추가했다면).
+5. 확인: 관계 블록·`GRAPH.json`을 다시 만들고 검증합니다(정상이면 `✅ 검사 통과`).
+
+```bash
+python3 scripts/build_graph.py && python3 scripts/build_graph.py --check
+```
+
+이미지 경로만 따로 볼 때:
 
 ```bash
 python3 -c "import re,glob,os;b=[(f,m) for f in glob.glob('0*/*.md') for m in re.findall(r'\]\((\.\./assets/[^)]+)\)',open(f).read()) if not os.path.exists(os.path.normpath(os.path.join(os.path.dirname(f),m)))];print(b or 'OK')"

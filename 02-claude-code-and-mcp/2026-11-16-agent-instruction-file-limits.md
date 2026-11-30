@@ -27,3 +27,12 @@
 
 - https://docs.anthropic.com/en/docs/claude-code/memory
 - https://github.com/openai/codex (`project_doc_max_bytes`)
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+아직 다른 문서와 연결되지 않았습니다. 다른 문서와 관계가 생기면 문서 상단 `relations`에 `- type: synergy` / `target: ../카테고리/문서.md`를 추가하고 `python3 scripts/build_graph.py`를 실행하세요.
+
+<!-- GRAPH_LINKS_END -->

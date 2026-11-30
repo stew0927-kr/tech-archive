@@ -1,5 +1,13 @@
 # 클로드 CLI를 서버에 설치하기 — 비대화형(`claude -p`) 모드
 
+<!-- relations
+relations:
+  - type: synergy
+    target: ../01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md
+    weight: 0.5
+    note: CLI 세션을 pane에 띄워 병렬로 돌리는 전제
+-->
+
 **날짜** 2026-11-20 · **태그** `#ClaudeCode` `#CLI` `#자동화` `#서버`
 
 **한 줄** claude CLI는 Node.js 없이 공식 인스톨러로 리눅스에 설치되고, 서버·스크립트 호출은 비대화형 claude -p로 한다 · **읽을 때** 서버·스크립트에서 클로드를 비대화형으로 돌릴 때
@@ -27,3 +35,14 @@
 
 - https://claude.ai/install.sh
 - https://docs.anthropic.com/en/docs/claude-code
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🤝 함께 쓰기 (0.5): [herdr · Orca 비교와 1차 전략 — 에이전트용 터미널 작업대 vs 사람용 관제 앱](../01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md) — CLI 세션을 pane에 띄워 병렬로 돌리는 전제
+
+<!-- GRAPH_LINKS_END -->

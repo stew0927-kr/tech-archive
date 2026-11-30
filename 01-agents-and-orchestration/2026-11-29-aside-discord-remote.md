@@ -1,5 +1,17 @@
 # Aside(어사이드) + 디스코드 vs Claude 리모트 컨트롤
 
+<!-- relations
+relations:
+  - type: alternative
+    target: 2026-11-29-orca.md
+    weight: 0.3
+    note: 폰·디스코드로 원격 조종 vs 한 화면에서 병렬 관제
+  - type: alternative
+    target: ../02-claude-code-and-mcp/2026-11-20-claude-desktop-computer-use.md
+    weight: 0.3
+    note: 밖에서 PC를 움직이는 다른 경로 — 디스코드 봇 vs Computer use
+-->
+
 **날짜** 2026-11-29 · **태그** `#agent` `#PC제어` `#원격` `#디스코드`
 
 **한 줄** Aside는 PC 앱만 있어 디스코드 봇(Pro 이상)으로 폰에서 명령하고 PC가 처리하는 우회 구성 — 다루는 대상은 클로드 세션이지 피클이 아니다 · **읽을 때** 밖에서 폰·디스코드로 에이전트를 조종하는 경로를 고를 때
@@ -28,3 +40,15 @@
 
 - https://claude.ai/code (리모트 컨트롤 안내)
 - Aside 제품 안내 페이지(스레드 캡처 기준)
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- ↔️ 비교/대안 (0.3): [Orca(오르카) — 여러 CLI 에이전트를 한 화면에서 병렬 실행하는 관제 앱](2026-11-29-orca.md) — 폰·디스코드로 원격 조종 vs 한 화면에서 병렬 관제
+- ↔️ 비교/대안 (0.3): [Claude Desktop Computer use로 PC 앱 자동 조작·예약 실행](../02-claude-code-and-mcp/2026-11-20-claude-desktop-computer-use.md) — 밖에서 PC를 움직이는 다른 경로 — 디스코드 봇 vs Computer use
+
+<!-- GRAPH_LINKS_END -->

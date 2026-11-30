@@ -1,5 +1,13 @@
 # 앱 복제(Island·Shelter)와 앱 동결 — 업무용 보조 에이전트 두는 법
 
+<!-- relations
+relations:
+  - type: alternative
+    target: 2026-11-29-shizuku-autojs6.md
+    weight: 0.3
+    note: 폰에 보조 에이전트를 두는 두 방식 — 복제·동결 vs 화면 자동화
+-->
+
 **날짜** 2026-11-29 · **태그** `#안드로이드` `#앱복제` `#동결` `#보안폴더`
 
 **한 줄** Island는 순정 Work Profile만 켜는 방식이라 가볍지만 Play 서비스가 한 벌 더 뜬다 — 갤럭시는 듀얼 메신저 같은 순정 대안이 더 가볍다 · **읽을 때** 폰에 업무용 보조 에이전트를 격리해 둘 때
@@ -31,3 +39,14 @@
 
 - https://github.com/oasisfeng/island
 - https://github.com/PeterCxy/Shelter
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- ↔️ 비교/대안 (0.3): [Shizuku + AutoJs6 — 루팅 없이 폰 화면을 코드로 자동 조종하기](2026-11-29-shizuku-autojs6.md) — 폰에 보조 에이전트를 두는 두 방식 — 복제·동결 vs 화면 자동화
+
+<!-- GRAPH_LINKS_END -->

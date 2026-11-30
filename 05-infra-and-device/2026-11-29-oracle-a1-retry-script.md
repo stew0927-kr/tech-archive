@@ -1,5 +1,13 @@
 # 오라클 오사카 A1(2 OCPU·12GB) 잡기 — 자동 재시도 스크립트
 
+<!-- relations
+relations:
+  - type: depends_on
+    target: 2026-11-28-oracle-signup-card.md
+    weight: 1.0
+    note: 가입·카드·MFA를 통과해야 인스턴스를 만들 수 있다
+-->
+
 **날짜** 2026-11-29 · **태그** `#OracleCloud` `#A1Flex` `#용량부족` `#자동화`
 
 **한 줄** A1 무료 한도는 월 1,500 OCPU시간·9,000GB시간 = 상시 2 OCPU·12GB, OS는 Ubuntu 24.04 LTS — 용량 부족은 사양을 낮추지 말고 빈자리 재시도로 잡는다 · **읽을 때** A1 용량 부족으로 인스턴스 생성이 안 될 때
@@ -34,3 +42,20 @@
 
 - https://www.oracle.com/cloud/free/
 - https://docs.oracle.com/en-us/iaas/Content/API/Concepts/sdkconfig.htm
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🔗 필수 선행 (1.0): [오라클 클라우드 가입 — 체크카드 거절(CyberSource)과 MFA 통과기](2026-11-28-oracle-signup-card.md) — 가입·카드·MFA를 통과해야 인스턴스를 만들 수 있다
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🔗 이 문서를 선행 조건으로 참조함 (0.9): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](../01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — Phase 0 기반 인스턴스 확보 절차
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [오라클 무료 티어의 함정 — 무통보 정지와 요금 폭탄은 사실일까](2026-11-29-oracle-free-tier-risks.md) — 무통보 정지·유휴 회수 함정 — A1을 상시 서비스로 쓰기 전 안전장치
+- ↔️ 비교/대안으로 참조함 (0.3): [Hostinger — 오라클 대신 유료 VPS를 살 필요가 있나](2026-11-29-hostinger-vps.md) — 오라클 무료 A1을 잡을지 vs 유료 VPS를 살지
+
+<!-- GRAPH_LINKS_END -->

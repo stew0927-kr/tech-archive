@@ -35,3 +35,16 @@
 - https://shizuku.rikka.app/
 - https://github.com/SuperMonster003/AutoJs6
 - https://developer.android.com/tools/adb
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [토스 "0원 뽑기" 자동화는 왜 안 되나 — 구조적 불가 + 정책 리스크](../06-tools-and-ui/2026-11-13-toss-automation-policy.md) — 폰 화면 자동화가 약관상 어디까지 위험한지 먼저 확인하는 안전장치
+- ↔️ 비교/대안으로 참조함 (0.3): [Claude Desktop Computer use로 PC 앱 자동 조작·예약 실행](../02-claude-code-and-mcp/2026-11-20-claude-desktop-computer-use.md) — PC 앱 조작 vs 폰 화면 자동화 — 기기 쪽 대안
+- ↔️ 비교/대안으로 참조함 (0.3): [앱 복제(Island·Shelter)와 앱 동결 — 업무용 보조 에이전트 두는 법](2026-11-29-app-cloning-freeze.md) — 폰에 보조 에이전트를 두는 두 방식 — 복제·동결 vs 화면 자동화
+
+<!-- GRAPH_LINKS_END -->

@@ -1,5 +1,13 @@
 # 클로드 스킬 설치 경로와 보안 감사 스킬 적용 시점
 
+<!-- relations
+relations:
+  - type: synergy
+    target: 2026-11-26-design-skills-5.md
+    weight: 0.7
+    note: 설치 경로 규칙 위에 실제 디자인 스킬 5종을 얹은 기록
+-->
+
 **날짜** 2026-11-15 · **태그** `#스킬` `#플러그인` `#보안감사` `#설치경로`
 
 **한 줄** 보안 감사 스킬은 DB·인증 표면이 생긴 뒤(스토어 테스트 배포 직전)에 돌려야 의미가 있고, 설치는 전역 ~/.claude/skills/ 또는 npx skills add -g · **읽을 때** 스킬 설치 위치와 보안 감사 시점을 정할 때
@@ -31,3 +39,14 @@
 
 - https://github.com/vercel-labs/skills
 - https://github.com/anthropics/skills
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🤝 함께 쓰기 (0.7): [클로드 디자인 스킬 5종 추가 — 파일 수 제한과 추천기](2026-11-26-design-skills-5.md) — 설치 경로 규칙 위에 실제 디자인 스킬 5종을 얹은 기록
+
+<!-- GRAPH_LINKS_END -->

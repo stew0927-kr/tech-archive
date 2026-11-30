@@ -1,5 +1,13 @@
 # herdr · Orca 비교와 1차 전략 — 에이전트용 터미널 작업대 vs 사람용 관제 앱
 
+<!-- relations
+relations:
+  - type: synergy
+    target: 2026-11-29-orca.md
+    weight: 0.7
+    note: 기능 중복 70%·상호보완 — 함께 비교해야 도입 순서가 정해진다
+-->
+
 **날짜** 2026-11-29 · **태그** `#agent` `#herdr` `#Orca` `#오케스트레이션` `#Hermes` `#ClaudeCode` `#MCP` `#OracleCloud` `#control-room` `#tmux`
 
 **한 줄** herdr = tmux의 에이전트 특화판(Rust 단일 바이너리, blocked/done 자동 감지), Orca = Electron 관제 앱 — 기능 중복 70%·상호보완이라 1차는 herdr만 도입 · **읽을 때** 에이전트 병렬 작업대를 무엇부터 도입할지 정할 때
@@ -113,3 +121,20 @@
 - 구독 세션 위임 선례: [`Hermes에 Claude Code를 OAuth로 붙이기`](2026-11-28-hermes-claude-code-oauth.md)
 - 무료 두뇌 모델 한도: [`무료 LLM 3종 비교`](../03-models-and-apis/2026-11-29-free-llm-compare.md)
 - 오라클 서버 준비: [`오라클 무료 티어의 함정`](../05-infra-and-device/2026-11-29-oracle-free-tier-risks.md), [`오라클 오사카 A1 자동 재시도 스크립트`](../05-infra-and-device/2026-11-29-oracle-a1-retry-script.md)
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🤝 함께 쓰기 (0.7): [Orca(오르카) — 여러 CLI 에이전트를 한 화면에서 병렬 실행하는 관제 앱](2026-11-29-orca.md) — 기능 중복 70%·상호보완 — 함께 비교해야 도입 순서가 정해진다
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🔗 이 문서를 선행 조건으로 참조함 (1.0): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](2026-11-30-agent-architecture-roadmap.md) — Phase 1 작업대(herdr) 선택의 근거
+- 🤝 이 문서와 함께 쓰기 (0.7): [피클·대시보드 비동기 공유 창구와 다중 에이전트 선점(inbox) 프로토콜](2026-11-29-async-agent-inbox-protocol.md) — 선점(claim) 창구를 herdr 작업대 위에서 돌리는 조합
+- 🤝 이 문서와 함께 쓰기 (0.5): [클로드 CLI를 서버에 설치하기 — 비대화형(`claude -p`) 모드](../02-claude-code-and-mcp/2026-11-20-claude-cli-noninteractive.md) — CLI 세션을 pane에 띄워 병렬로 돌리는 전제
+
+<!-- GRAPH_LINKS_END -->

@@ -1,5 +1,17 @@
 # Claude Code 한도 소진 시 갈아타기 — `claude-code-local`(`keep going`)과 `StopFailure` 훅
 
+<!-- relations
+relations:
+  - type: depends_on
+    target: ../03-models-and-apis/2026-11-29-free-llm-compare.md
+    weight: 0.8
+    note: 폴백에 쓸 무료 모델의 한도·품질 비교가 전제
+  - type: alternative
+    target: ../01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md
+    weight: 0.3
+    note: 같은 '훅으로 강제' 발상이지만 호스트가 다르다(Claude Code vs Hermes)
+-->
+
 **날짜** 2026-11-30 · **태그** `#ClaudeCode` `#로컬모델` `#MLX` `#llama.cpp` `#OpenRouter` `#훅` `#한도` `#fallback` `#개인정보` `#Windows`
 
 **한 줄** 한도에 걸리면 `exit` → `keep going`(수동) 또는 `StopFailure`(matcher `rate_limit`) 훅으로 **같은 대화를** 무료 OpenRouter 모델·로컬 모델에 이어 붙인다 — 로컬 품질은 Mac 통합메모리 8~16GB에서 Qwen 3.5 2B/4B·16K, 64~96GB에서 Gemma 4 31B·Qwen 3.8 27B · **읽을 때** Claude 구독 한도가 바닥났을 때 작업을 끊지 않을 방법을 정할 때, 또는 에이전트에 '한도 폴백' 스위치를 넣을 때
@@ -132,3 +144,21 @@
 - https://github.com/nicedreamzapp/claude-failover — `claude -p` 스크립트용 수동 폴백(macOS 전용, 단발 텍스트)
 - https://nicedreamzapp.github.io/claude-code-local/ — 설치·사용 문서
 - 관련: [`에이전트 환경 통합 로드맵(Phase 0~4)`](../01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) · [`Hermes에 Claude Code를 OAuth로 붙이기`](../01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md) · [`Hermes 훅 하네스`](../01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md)
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🔗 필수 선행 (0.8): [무료 LLM 3종 비교 — Nemotron 3 Ultra · Gemini 3.8 Flash · Groq](../03-models-and-apis/2026-11-29-free-llm-compare.md) — 폴백에 쓸 무료 모델의 한도·품질 비교가 전제
+- ↔️ 비교/대안 (0.3): [Hermes 훅 하네스 — "프롬프트 말고 코드로 강제하기"](../01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) — 같은 '훅으로 강제' 발상이지만 호스트가 다르다(Claude Code vs Hermes)
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [Hermes에 Claude Code를 OAuth로 붙이기 — 구독 한도로 무거운 작업 위임](../01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md) — 구독 한도로 위임하는 구성의 반대편 — 한도가 바닥날 때의 폴백
+- 🤝 이 문서와 함께 쓰기 (0.7): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](../01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — Phase 3 선택 항목 — 한도 소진 폴백 스위치
+- 🤝 이 문서와 함께 쓰기 (0.7): [Claude Code 실행 모드 정리 — 오토모드·플랜모드·`/model opusplan`](2026-11-11-claude-code-modes.md) — 모델·사용량 운용의 연장 — 한도가 바닥날 때
+
+<!-- GRAPH_LINKS_END -->

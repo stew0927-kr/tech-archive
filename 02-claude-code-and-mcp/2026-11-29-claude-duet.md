@@ -1,5 +1,13 @@
 # Claude Duet 대기신청 — 입력 항목과 조건
 
+<!-- relations
+relations:
+  - type: alternative
+    target: 2026-11-29-claude-mythos-cvp.md
+    weight: 0.3
+    note: 둘 다 Anthropic의 신청·대기 프로그램 — 조건과 심사가 다르다
+-->
+
 **날짜** 2026-11-29 · **태그** `#Claude` `#Duet` `#대기신청` `#리서치프리뷰`
 
 **한 줄** Claude Duet은 미국 Pro·Max·Ultra부터 순차 초대 — 신청 이메일 = 클로드 계정 = Play 계정이 일치해야 초대 메일이 열린다 · **읽을 때** Duet 초대 조건·신청 상태를 확인할 때
@@ -27,3 +35,14 @@
 ## 참고 링크
 
 - https://claude.com/product/claude-duet
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- ↔️ 비교/대안 (0.3): [Claude Mythos / CVP — 신청, 심사 단계, 그리고 통과 가능성](2026-11-29-claude-mythos-cvp.md) — 둘 다 Anthropic의 신청·대기 프로그램 — 조건과 심사가 다르다
+
+<!-- GRAPH_LINKS_END -->

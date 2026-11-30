@@ -1,5 +1,13 @@
 # 오라클 무료 티어의 함정 — 무통보 정지와 요금 폭탄은 사실일까
 
+<!-- relations
+relations:
+  - type: guards
+    target: 2026-11-29-oracle-a1-retry-script.md
+    weight: 0.8
+    note: 무통보 정지·유휴 회수 함정 — A1을 상시 서비스로 쓰기 전 안전장치
+-->
+
 **날짜** 2026-11-29 · **태그** `#OracleCloud` `#AlwaysFree` `#DDoS` `#백업`
 
 **한 줄** '무통보 정지'는 절반만 사실 — 대부분 30일 체험 종료 회수이고, 자동 보안 심사 정지는 드물게 실제 발생하므로 중요 데이터는 외부 백업이 필수 · **읽을 때** 오라클 무료 티어에 상시 서비스를 올리기 전
@@ -30,3 +38,14 @@
 
 - https://www.oracle.com/cloud/free/
 - https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🛡️ 안전장치 (0.8): [오라클 오사카 A1(2 OCPU·12GB) 잡기 — 자동 재시도 스크립트](2026-11-29-oracle-a1-retry-script.md) — 무통보 정지·유휴 회수 함정 — A1을 상시 서비스로 쓰기 전 안전장치
+
+<!-- GRAPH_LINKS_END -->

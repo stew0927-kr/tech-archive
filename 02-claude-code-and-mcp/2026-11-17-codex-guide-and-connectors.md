@@ -1,5 +1,13 @@
 # Codex 사용 조원용 가이드와 커넥터·플러그인 현황 정리
 
+<!-- relations
+relations:
+  - type: synergy
+    target: 2026-11-25-mcp-4kinds.md
+    weight: 0.7
+    note: 조원용 커넥터 현황 정리의 근거 조사
+-->
+
 **날짜** 2026-11-17 · **태그** `#Codex` `#커넥터` `#플러그인` `#팀협업`
 
 **한 줄** Codex 사용자용으로 클로드 전용 지시를 걷어낸 별도 가이드(A4 5쪽)를 만들고, 저장소는 Settings → Danger Zone → Make private로 전환한다 · **읽을 때** 조원에게 Codex를 안내하거나 저장소 공개 범위를 바꿀 때
@@ -27,3 +35,14 @@
 
 - https://docs.github.com (저장소 공개 범위 변경)
 - https://github.com/openai/codex
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🤝 함께 쓰기 (0.7): [MCP 4종 조사 — 구글·Composio·Baalda·(미확인)hapoprame](2026-11-25-mcp-4kinds.md) — 조원용 커넥터 현황 정리의 근거 조사
+
+<!-- GRAPH_LINKS_END -->

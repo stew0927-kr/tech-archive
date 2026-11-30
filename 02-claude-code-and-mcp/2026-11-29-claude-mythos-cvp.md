@@ -36,3 +36,14 @@
 
 - https://portal.anthropic.com/programs
 - https://www.hackerone.com · https://bugcrowd.com (실적 증빙)
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- ↔️ 비교/대안으로 참조함 (0.3): [Claude Duet 대기신청 — 입력 항목과 조건](2026-11-29-claude-duet.md) — 둘 다 Anthropic의 신청·대기 프로그램 — 조건과 심사가 다르다
+
+<!-- GRAPH_LINKS_END -->

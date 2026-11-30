@@ -1,5 +1,13 @@
 # Isom Studio 구조 이식 — 편(Episode) 단위 편집기 설계
 
+<!-- relations
+relations:
+  - type: synergy
+    target: 2026-11-29-papercraft-shorts-pipeline.md
+    weight: 0.7
+    note: 편(Episode) 단위 편집기 구조를 파이프라인에 이식
+-->
+
 **날짜** 2026-11-29 · **태그** `#shorts-pipeline` `#UI` `#TTS` `#설계`
 
 **한 줄** profiles/*.yaml로 장르별 엔진·템플릿을 분리하고, '끊임없는 움직임'은 I2V·papercraft·clip_kenburns 3종 어댑터로 처리하는 구조 · **읽을 때** 쇼츠 편집기를 편 단위·장르 프로필로 설계할 때
@@ -38,3 +46,19 @@
 ## 참고 링크
 
 - https://github.com/stew0927-kr/shorts-pipeline (비공개)
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- 🤝 함께 쓰기 (0.7): [종이인형 신화 쇼츠 — papercraft 엔진과 반자동 파이프라인](2026-11-29-papercraft-shorts-pipeline.md) — 편(Episode) 단위 편집기 구조를 파이프라인에 이식
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [Higgsfield 블랙프라이데이 세일과 API 단가](2026-11-29-higgsfield-pricing.md) — I2V 어댑터를 쓸 때 드는 단가 근거
+- ↔️ 비교/대안으로 참조함 (0.3): [HyperFrames — 영상 제작 MCP 두 갈래](../02-claude-code-and-mcp/2026-11-25-hyperframes-mcp.md) — 템플릿 모션그래픽 MCP vs 편 단위 편집기 구조
+
+<!-- GRAPH_LINKS_END -->

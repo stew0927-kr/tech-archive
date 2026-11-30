@@ -1,5 +1,13 @@
 # Trina AX · 리눅스 서버 · 도커 — 지금 필요한가?
 
+<!-- relations
+relations:
+  - type: alternative
+    target: 2026-11-28-mac-mini.md
+    weight: 0.3
+    note: 상시 구동 장비를 새로 살지 vs 있는 서버·도커로 돌릴지
+-->
+
 **날짜** 2026-11-27 · **태그** `#인프라` `#도커` `#서버` `#Trina`
 
 **한 줄** Trina AX는 팀 채팅+Claude Code/Codex를 한 서버에 묶은 AGPL 워크스페이스(모델 비용 별도), 도커는 실행 환경을 통째로 포장한 상자 · **읽을 때** 서버·도커·팀 워크스페이스 도입을 판단할 때
@@ -30,3 +38,18 @@
 
 - https://ax.trina.app/
 - https://docs.docker.com/get-started/
+
+<!-- GRAPH_LINKS_START -->
+## 🔗 문서 관계 (자동 생성)
+
+> 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
+
+**이 문서를 읽을 때 함께 볼 문서**
+
+- ↔️ 비교/대안 (0.3): [맥미니는 무엇이고, 지금 필요한가](2026-11-28-mac-mini.md) — 상시 구동 장비를 새로 살지 vs 있는 서버·도커로 돌릴지
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- ↔️ 비교/대안으로 참조함 (0.3): [Cloudflare Pages Direct Upload — 관리자 웹 배포 경로](2026-11-26-cloudflare-pages-upload.md) — 정적 호스팅 vs 서버·도커 — 배포 경로 두 갈래
+
+<!-- GRAPH_LINKS_END -->
