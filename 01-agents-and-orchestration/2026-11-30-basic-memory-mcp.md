@@ -180,6 +180,7 @@ tags: [payment]
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🤝 이 문서와 함께 쓰기 (0.5): [듀오링고식 SRS 퀴즈·리마인드 패턴 — 542강 AI 과외 커리큘럼에서 '내고·채점하고·다시 꺼내는' 부분만 뽑아 매일 1~2문항 봇으로](2026-11-30-srs-quiz-reminder-pattern.md) — SRS 상태를 '작업 기억'이 아니라 장기 상태로 둘 때의 자리 — 마크다운 1파일 원칙은 같다
 - 🤝 이 문서와 함께 쓰기 (0.5): [클로드 코드 플러그인 34가지 — 설치 명령·저장소·라이선스 한 번에 (learn.bizni.us 원문 수록)](../02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) — Claude-Mem·Graphify와 Basic Memory가 겹치는 '세션 간 기억' 자리를 어디에 둘지
 
 <!-- GRAPH_LINKS_END -->

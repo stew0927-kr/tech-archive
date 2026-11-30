@@ -2,13 +2,13 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 54,
-    "edges": 82,
+    "documents": 55,
+    "edges": 85,
     "not_connected": 3,
     "by_type": {
       "alternative": 25,
-      "synergy": 44,
-      "depends_on": 10,
+      "synergy": 46,
+      "depends_on": 11,
       "guards": 3
     }
   },
@@ -288,7 +288,7 @@
         "#MCP"
       ],
       "out_degree": 8,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
@@ -308,7 +308,7 @@
         "#로컬"
       ],
       "out_degree": 5,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
@@ -333,7 +333,7 @@
         "#원문수록"
       ],
       "out_degree": 7,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
@@ -354,6 +354,28 @@
       ],
       "out_degree": 3,
       "in_degree": 1
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-11-30-srs-quiz-reminder-pattern.md",
+      "category": "01-agents-and-orchestration",
+      "title": "듀오링고식 SRS 퀴즈·리마인드 패턴 — 542강 AI 과외 커리큘럼에서 '내고·채점하고·다시 꺼내는' 부분만 뽑아 매일 1~2문항 봇으로",
+      "date": "2026-11-30",
+      "summary": "542강 AI 과외 스킬 묶음에서 개념 수업을 걷어내면 남는 건 셋 — **8문항 퀴즈 규약**(`/check-understanding`), **상태 파일 하나**(`LEARNING.md`), **필요한 것만 뽑는 `--phase` 필터**이고, 이 셋으로 '개념 설명 없이 하루 1~2문항 · 정답이면 3→7→21일 · 오답이면 내일 · 틀렸을 때만 3줄 풀이' 봇을 만들 수 있다(원문 그대로는 과목·푸시·SRS가 없어 반쪽)",
+      "tags": [
+        "#SRS",
+        "#간격반복",
+        "#SM-2",
+        "#퀴즈",
+        "#리마인드",
+        "#문제은행",
+        "#LEARNING.md",
+        "#Hermes",
+        "#텔레그램",
+        "#control-room",
+        "#OracleCloud"
+      ],
+      "out_degree": 3,
+      "in_degree": 0
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-11-claude-code-modes.md",
@@ -1215,6 +1237,27 @@
       "note": "로드맵이 '적용 순서'라면 이 문서는 '문서 탐색 순서'"
     },
     {
+      "source": "01-agents-and-orchestration/2026-11-30-srs-quiz-reminder-pattern.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "이 봇은 Phase 3(협업 창구) 뒤에 붙는 '연습 루프' — 오라클 인스턴스·텔레그램·control-room이 전제"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-srs-quiz-reminder-pattern.md",
+      "target": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "SRS 상태를 '작업 기억'이 아니라 장기 상태로 둘 때의 자리 — 마크다운 1파일 원칙은 같다"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-srs-quiz-reminder-pattern.md",
+      "target": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "푸시→답변→채점→다음 만기는 '순차 + 휴먼인더루프' 패턴의 가장 작은 실물"
+    },
+    {
       "source": "02-claude-code-and-mcp/2026-11-11-claude-code-modes.md",
       "target": "02-claude-code-and-mcp/2026-11-27-claude-code-mods-4.md",
       "type": "synergy",
@@ -1728,6 +1771,20 @@
       "note": "로드맵이 '적용 순서'라면 이 문서는 '문서 탐색 순서'"
     },
     {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "01-agents-and-orchestration/2026-11-30-srs-quiz-reminder-pattern.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "이 봇은 Phase 3(협업 창구) 뒤에 붙는 '연습 루프' — 오라클 인스턴스·텔레그램·control-room이 전제"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "target": "01-agents-and-orchestration/2026-11-30-srs-quiz-reminder-pattern.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "SRS 상태를 '작업 기억'이 아니라 장기 상태로 둘 때의 자리 — 마크다운 1파일 원칙은 같다"
+    },
+    {
       "source": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
       "target": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
       "type": "synergy",
@@ -1740,6 +1797,13 @@
       "type": "synergy",
       "weight": 0.5,
       "note": "도구·스킬 패턴에 '기억'을 더하는 층 — MCP 서버 한 개로 붙는 가장 싼 형태"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
+      "target": "01-agents-and-orchestration/2026-11-30-srs-quiz-reminder-pattern.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "푸시→답변→채점→다음 만기는 '순차 + 휴먼인더루프' 패턴의 가장 작은 실물"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
