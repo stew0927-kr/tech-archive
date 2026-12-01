@@ -16,6 +16,7 @@
 - **Hydrogen(`gemini-4-hydrogen`)**: 11월 출시, **무료 티어 지원** 모델. 돈을 들이지 않고 Hermes 두뇌를 굴리려면 이쪽 또는 **Gemini 3.8 Flash**.
 - **판단 기준**: "웹에서 써 보는 것"과 "API로 에이전트에 붙이는 것"은 요금 구조가 완전히 다르다 — 무료 여부는 반드시 **API 티어** 기준으로 확인.
 - **2026-11-30 보강 — "API로는 유료"와 "아예 못 쓴다"는 다르다**: **Google AI Pro(유료) 구독 세션**을 `agy`(Antigravity CLI)로 부르면 Neon을 **구독 사용량 안에서, 종량 과금 없이** 쓸 수 있다. 진입 경로(`gemini` CLI는 2026-06-18부로 Pro/Ultra 로그인 지원 중단)·한도·헤드리스 호출법은 [`Neon 대시보드 오케스트레이터`의 2026-11-30 보강 절](../01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) 참고.
+- **2026-12-01 보강 — 약관 개정**: 수정하지 않은 `agy`를 헤드리스(`agy -p`)·ACP·다른 하네스의 도구·하위 에이전트로 부르는 것이 허용됐다. 그래서 Hermes는 **도구로 `agy -p`에 무거운 일을 위임**할 수 있다. 다만 Hermes의 **모델 공급자**를 `agy` 세션으로 바꾸는 것은 여전히 금지('원본 모델 프록시')라서, Hermes 두뇌 자체를 Neon으로 하려면 이 문서의 API 키(종량제) 경로다. → [`Antigravity 약관 6조 개정`](../01-agents-and-orchestration/2026-12-01-antigravity-terms-update.md)
 
 ## 에이전트 적용 방안
 
@@ -39,6 +40,7 @@
 - 🔗 이 문서를 선행 조건으로 참조함 (1.0): [Gemini 4 Neon 대시보드 오케스트레이터 설계 (Orca/agy + Groq 라우터)](../01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) — Neon 단가와 '무료 API 티어 없음'이 이 우회 설계의 전제
 - 🔗 이 문서를 선행 조건으로 참조함 (1.0): [headroom — LLM에 보내기 전 긴 로그·JSON을 가역 압축 (Neon $10 API · Hermes 적용)](../01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) — Neon 입력 $3 / 출력 $15 per 1M 단가와 '무료 API 티어 없음'이 절감 계산의 기준
 - 🔗 이 문서를 선행 조건으로 참조함 (1.0): [판촉 쇼츠 커스토머 페르소나 검수 — 렌더 전·후 2단계 품질 필터 설계](../04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md) — Stage 2 멀티모달 검수의 모델 선택(무료 hydrogen vs 유료 neon)과 단가 전제
+- 🤝 이 문서와 함께 쓰기 (0.7): [Antigravity 약관 6조 개정(2026-12-01) — agy를 다른 에이전트가 부려도 된다, 단 "원본 모델 프록시"는 금지](../01-agents-and-orchestration/2026-12-01-antigravity-terms-update.md) — 구독(agy) 경로와 API 키 경로 중 어느 쪽을 쓸지 다시 나누는 근거
 - ↔️ 비교/대안으로 참조함 (0.3): [무료 LLM 3종 비교 — Nemotron 3 Ultra · Gemini 3.8 Flash · Groq](2026-11-29-free-llm-compare.md) — 무료 3종 vs 유료 전용 Neon — 같은 비교 축
 
 <!-- GRAPH_LINKS_END -->
