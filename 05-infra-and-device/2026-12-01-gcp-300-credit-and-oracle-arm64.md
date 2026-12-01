@@ -51,7 +51,7 @@ relations:
   2. **Gemini platform(옛 Vertex AI) 서비스** — 2026-11-16 이후에 무료 체험을 시작하거나 유료로 전환한 계정은 대상 아님.
   3. **관리형 API로 제공되는 생성형 AI 파트너 모델(model as a service)**.
 - **Free Trial(비과금 계정) 상태에서 아예 못 하는 것**: VM에 **GPU·TPU 추가**, Cloud Marketplace 사용, 할당량 증가 요청, Windows Server 이미지 VM 생성, VMware Engine. 약관상 **Compute Engine 동시 8코어** 제한도 있다.
-  - GPU는 **유료 계정으로 전환하면** 크레딧 대상이 된다(남은 크레딧은 최초 90일 안에서만 유효). 즉 "GPU를 크레딧으로 쓰려면 유료 전환"이지 "GPU에 크레딧을 못 쓴다"가 아니다.
+  - GPU는 **유료 계정으로 전환해야** VM에 붙일 수 있고, 전환 후에도 남은 크레딧은 최초 90일 안에서만 유효하다. 공식 문서의 크레딧 제외 목록에 GPU가 없어 **전환 뒤 GPU 사용에도 크레딧이 적용된다고 안내되지만**(지원 답변·해석 기준), 금액이 큰 항목이라 콘솔 청구서에서 직접 확인하고 쓰는 게 안전하다.
 - 정리하면 이 크레딧은 **LLM 크레딧이 아니라 인프라·데이터·음성 API 크레딧**이다. Gemini 호출은 기존 무료 티어(`gemini-4-hydrogen` 등)나 Google AI Pro 구독 세션(`agy`)으로 계속 돌린다.
 
 ### 2) Compute Engine 과금 구조 — "켜 둔 시간"만큼
