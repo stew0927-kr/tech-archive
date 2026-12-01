@@ -196,6 +196,7 @@ playwright-cli close
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.8): [Spotted in Prod — 에이전트 기반 프로덕션 UI·모션 레퍼런스 수집](../06-tools-and-ui/2026-12-01-spottedinprod-agent-workflow.md) — Playwright/Playwriter로 로그인 없이 클립 목록·태그·mp4 URL을 수집하는 구조
+- 🤝 이 문서와 함께 쓰기 (0.7): [n8n Nod — 내 컴퓨터에 자기 컴퓨터와 브라우저를 들고 있는 오픈소스 개인 비서](../01-agents-and-orchestration/2026-12-01-n8n-nod.md) — 브라우저를 '격리 컨테이너에 새로 띄울지 내 크롬 탭에 붙을지' 판단의 실제 구현 사례 — Nod는 컨테이너 쪽
 - ↔️ 비교/대안으로 참조함 (0.6): [CLI-Anything & CLI-Hub — GUI 데스크톱 앱을 에이전트용 CLI로 바꾸는 하네스](2026-12-01-cli-anything.md) — 웹 앱 제어는 Playwright/Playwriter, 로컬 데스크톱 GUI 앱 제어는 CLI-Anything
 
 <!-- GRAPH_LINKS_END -->

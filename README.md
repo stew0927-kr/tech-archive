@@ -60,6 +60,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | 홈서버·**맥미니**가 필요한지 | [mac-mini](05-infra-and-device/2026-11-28-mac-mini.md) |
 | 이 **자동화가 약관상 되는지** | [toss-automation-policy](06-tools-and-ui/2026-11-13-toss-automation-policy.md) |
 | **로컬 모델**로 개인 비서 만들기 | [openjarvis](01-agents-and-orchestration/2026-11-27-openjarvis.md) → [lablab-aigo20](01-agents-and-orchestration/2026-11-28-lablab-aigo20.md) |
+| **PC·서버에서 도는 개인 비서 앱**을 직접 굴려보기(자체 샌드박스·Chromium, 승인 검사·Vault·작업 영수증) | [n8n-nod](01-agents-and-orchestration/2026-12-01-n8n-nod.md) → [lablab-aigo20](01-agents-and-orchestration/2026-11-28-lablab-aigo20.md) |
 | **캠포 앱 UI**(지도 핀·바텀시트·사진 앨범·하단 탭·온보딩)를 실제 iOS 모션에서 골라 개선 | [spottedinprod-campo-ui-references](06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md) → [design-skills-5](02-claude-code-and-mcp/2026-11-26-design-skills-5.md) |
 
 ## 프로젝트별 지도
@@ -73,10 +74,11 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | **campo** (캠포 앱) | [vworld-ngii-api](05-infra-and-device/2026-11-16-vworld-ngii-api.md) · [cloudflare-pages-upload](05-infra-and-device/2026-11-26-cloudflare-pages-upload.md) · [skills-install-paths](02-claude-code-and-mcp/2026-11-15-skills-install-paths.md) · [claude-code-34-plugins](02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) · [playwright-vs-playwriter](02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) · [spottedinprod-campo-ui-references](06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md) |
 | **오라클 서버·VPS** | [oracle-signup-card](05-infra-and-device/2026-11-28-oracle-signup-card.md) · [oracle-free-tier-risks](05-infra-and-device/2026-11-29-oracle-free-tier-risks.md) · [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [linux-server-docker-trina](05-infra-and-device/2026-11-27-linux-server-docker-trina.md) |
 | **폰 자동화** (갤럭시 S21) | [shizuku-autojs6](05-infra-and-device/2026-11-29-shizuku-autojs6.md) · [app-cloning-freeze](05-infra-and-device/2026-11-29-app-cloning-freeze.md) |
+| **개인 비서 앱**(로컬·서버) | [n8n-nod](01-agents-and-orchestration/2026-12-01-n8n-nod.md) · [openjarvis](01-agents-and-orchestration/2026-11-27-openjarvis.md) · [lablab-aigo20](01-agents-and-orchestration/2026-11-28-lablab-aigo20.md) |
 
 ## 문서 관계 지도 (Knowledge Graph)
 
-문서 61개는 서로 **관계(relations)** 로 이어져 있습니다.
+문서 62개는 서로 **관계(relations)** 로 이어져 있습니다.
 
 | `type` | 뜻 | 기본 `weight` |
 |---|---|---|
@@ -103,15 +105,15 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 항목 | 값 |
 |---|---|
 | 기간 | 2026-11-11 ~ 2026-12-01 |
-| 문서 수 | **61** |
+| 문서 수 | **62** |
 | 카테고리 | 6개 |
-| 문서 관계 | **107개** — `synergy` 60 · `alternative` 26 · `depends_on` 15 · `guards` 6 |
+| 문서 관계 | **114개** — `synergy` 62 · `alternative` 30 · `depends_on` 15 · `guards` 7 |
 | 미연결 문서 | 3개 (`github-device-auth`, `agent-instruction-file-limits`, `vworld-ngii-api`) |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
 ## 카테고리
 
-- [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구, 통합 로드맵, 지식 그래프, 7가지 에이전트 패턴, Basic Memory 공용 기억, SRS 퀴즈·리마인드 패턴, headroom 입력 토큰 압축 (19개)
+- [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구, 통합 로드맵, 지식 그래프, 7가지 에이전트 패턴, Basic Memory 공용 기억, SRS 퀴즈·리마인드 패턴, headroom 입력 토큰 압축, n8n Nod 개인 비서 (20개)
 - [`02-claude-code-and-mcp/`](02-claude-code-and-mcp/) **Claude Code & MCP** — 클로드 코드 모드·CLI·스킬·플러그인·Mod, MCP 커넥터, Duet/Mythos, 한도 폴백, 플러그인 34개 목록·트레이더 스킬, 브라우저 자동화(Playwright vs Playwriter), CLI-Anything (18개)
 - [`03-models-and-apis/`](03-models-and-apis/) **모델 & API** — 무료 LLM 비교, Gemini 4 계열, Hermes 다중 모델/폴백 (2개)
 - [`04-video-and-content-ai/`](04-video-and-content-ai/) **영상·콘텐츠 AI** — Higgsfield·OpenDesign·Isom Studio·papercraft 쇼츠 파이프라인·클로드 코드 릴스 편집 가이드·Earshot 효과음·판촉 쇼츠 페르소나 검수 (7개)
@@ -141,6 +143,7 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 2026-11-30 | [basic-memory-mcp](01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md) | Basic Memory — 마크다운 폴더 하나를 모든 AI(Claude·Codex·Cursor·ChatGPT)의 공용 기억 MCP로 | — |
 | 2026-11-30 | [srs-quiz-reminder-pattern](01-agents-and-orchestration/2026-11-30-srs-quiz-reminder-pattern.md) | 듀오링고식 SRS 문제 푸시 — 542강 과외에서 퀴즈 규약·`LEARNING.md`·`--phase`만 뽑아 하루 1~2문항 봇 설계 | — |
 | 2026-11-30 | [headroom-token-compression](01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) | headroom — LLM 호출 직전 로그·JSON 가역 압축(21~57%), control-room Neon $10은 `compress()` in-process, `wrap hermes`는 anthropic/openai 프로바이더만 | — |
+| 2026-12-01 | [n8n-nod](01-agents-and-orchestration/2026-12-01-n8n-nod.md) | n8n Labs Nod — 자체 리눅스 샌드박스·Chromium을 든 Apache-2.0 개인 비서(`v0.10.5`), 모델은 내 키·ChatGPT 로그인, 서버 trust check·Vault·$5 체크인, self-host는 ARM64 지원 | — |
 
 ## Claude Code & MCP (02-claude-code-and-mcp)
 
@@ -256,7 +259,7 @@ repo:stew0927-kr/tech-archive OracleCloud
 repo:stew0927-kr/tech-archive MCP
 ```
 
-주요 태그: `#agent` `#Hermes` `#ClaudeCode` `#MCP` `#스킬` `#하네스` `#bounded-autonomy` `#dryforge` `#훅` `#LLM` `#OracleCloud` `#VPS` `#도커` `#Cloudflare` `#안드로이드` `#영상AI` `#shorts-pipeline` `#control-room` `#herdr` `#Orca` `#tmux` `#약관` `#로드맵` `#phase` `#agy` `#Neon` `#quota` `#로컬모델` `#fallback` `#relations` `#지식그래프` `#GRAPH.json` `#에이전트패턴` `#서브에이전트` `#오케스트레이터` `#휴먼인더루프`
+주요 태그: `#agent` `#Hermes` `#ClaudeCode` `#MCP` `#스킬` `#하네스` `#bounded-autonomy` `#dryforge` `#훅` `#LLM` `#OracleCloud` `#VPS` `#도커` `#Cloudflare` `#안드로이드` `#영상AI` `#shorts-pipeline` `#control-room` `#herdr` `#Orca` `#tmux` `#약관` `#로드맵` `#phase` `#agy` `#Neon` `#quota` `#로컬모델` `#fallback` `#relations` `#지식그래프` `#GRAPH.json` `#에이전트패턴` `#서브에이전트` `#오케스트레이터` `#휴먼인더루프` `#개인비서` `#Nod` `#Vault` `#승인게이트` `#브라우저자동화`
 
 ## 수록 기준
 

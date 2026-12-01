@@ -2,14 +2,14 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 61,
-    "edges": 107,
+    "documents": 62,
+    "edges": 114,
     "not_connected": 3,
     "by_type": {
-      "alternative": 26,
-      "synergy": 60,
+      "alternative": 30,
+      "synergy": 62,
       "depends_on": 15,
-      "guards": 6
+      "guards": 7
     }
   },
   "types": {
@@ -53,7 +53,7 @@
         "#프라이버시"
       ],
       "out_degree": 1,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "01-agents-and-orchestration/2026-11-27-posteady.md",
@@ -114,7 +114,7 @@
         "#국산"
       ],
       "out_degree": 0,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-agent-office-ui.md",
@@ -144,7 +144,7 @@
         "#디스코드"
       ],
       "out_degree": 2,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
@@ -249,7 +249,7 @@
         "#에이전트안정화"
       ],
       "out_degree": 0,
-      "in_degree": 7
+      "in_degree": 8
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-orca.md",
@@ -264,7 +264,7 @@
         "#control-room"
       ],
       "out_degree": 1,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
@@ -397,6 +397,28 @@
         "#OracleCloud"
       ],
       "out_degree": 3,
+      "in_degree": 0
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "category": "01-agents-and-orchestration",
+      "title": "n8n Nod — 내 컴퓨터에 자기 컴퓨터와 브라우저를 들고 있는 오픈소스 개인 비서",
+      "date": "2026-12-01",
+      "summary": "n8n Labs가 2026-11-10 공개한 Apache-2.0 단일 사용자 개인 비서 — 자체 리눅스 샌드박스와 Chromium을 들고 실제 웹사이트에서 일하고, 결제·발송 전엔 서버의 별도 검사 모델에 묻고, 비밀번호는 모델에 안 보여주며, 작업마다 영수증을 남긴다(최신 `v0.10.5`, 2026-12-01 확인)",
+      "tags": [
+        "#agent",
+        "#개인비서",
+        "#오픈소스",
+        "#n8n",
+        "#Nod",
+        "#브라우저자동화",
+        "#샌드박스",
+        "#Vault",
+        "#승인게이트",
+        "#비용가드레일",
+        "#로컬모델"
+      ],
+      "out_degree": 7,
       "in_degree": 0
     },
     {
@@ -690,7 +712,7 @@
         "#campo"
       ],
       "out_degree": 5,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "03-models-and-apis/2026-11-29-free-llm-compare.md",
@@ -1018,7 +1040,7 @@
         "#토스"
       ],
       "out_degree": 1,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",
@@ -1404,6 +1426,55 @@
       "type": "synergy",
       "weight": 0.6,
       "note": "푸시→답변→채점→다음 만기는 '순차 + 휴먼인더루프' 패턴의 가장 작은 실물"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "target": "01-agents-and-orchestration/2026-11-27-openjarvis.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "둘 다 '오픈소스 개인 비서'지만 OpenJarvis는 로컬 모델 중심, Nod는 내 모델·자체 샌드박스·브라우저 중심"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "target": "01-agents-and-orchestration/2026-11-28-lablab-aigo20.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "둘 다 PC에서 도는 에이전트 앱 + 도커 샌드박스 — 결제·승인 게이트 유무가 갈림"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "target": "01-agents-and-orchestration/2026-11-29-aside-discord-remote.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "폰에서 지시하는 통로가 디스코드 리모트냐 Nod 내장 Telegram/WhatsApp이냐"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "target": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Nod의 서버측 trust check는 훅과 같은 자리 — 다만 모델 판단이라 훅만큼 결정적이지 않다는 대조"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "target": "01-agents-and-orchestration/2026-11-29-orca.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "Orca는 여러 CLI 세션을 사람이 관제, Nod는 한 소유자의 잡무를 백그라운드에서 병렬 처리"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "브라우저를 '격리 컨테이너에 새로 띄울지 내 크롬 탭에 붙을지' 판단의 실제 구현 사례 — Nod는 컨테이너 쪽"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "target": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "남의 사이트에 로그인해 결제·해지를 대신하는 도구라, 서비스 약관·차단 리스크를 먼저 확인하는 안전장치"
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-11-claude-code-modes.md",
@@ -1828,6 +1899,13 @@
   ],
   "backlinks": [
     {
+      "source": "01-agents-and-orchestration/2026-11-27-openjarvis.md",
+      "target": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "둘 다 '오픈소스 개인 비서'지만 OpenJarvis는 로컬 모델 중심, Nod는 내 모델·자체 샌드박스·브라우저 중심"
+    },
+    {
       "source": "01-agents-and-orchestration/2026-11-28-jsk-hud.md",
       "target": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
       "type": "synergy",
@@ -1842,11 +1920,25 @@
       "note": "둘 다 'PC에서 도는 로컬 에이전트 앱' 후보 — 격리·모델 선택 방식이 달라 비교 대상"
     },
     {
+      "source": "01-agents-and-orchestration/2026-11-28-lablab-aigo20.md",
+      "target": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "둘 다 PC에서 도는 에이전트 앱 + 도커 샌드박스 — 결제·승인 게이트 유무가 갈림"
+    },
+    {
       "source": "01-agents-and-orchestration/2026-11-29-agent-office-ui.md",
       "target": "01-agents-and-orchestration/2026-11-28-jsk-hud.md",
       "type": "alternative",
       "weight": 0.3,
       "note": "옵시디언 볼트를 그리는 관제 시각화 vs 서브에이전트 상태 뷰어"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-aside-discord-remote.md",
+      "target": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "폰에서 지시하는 통로가 디스코드 리모트냐 Nod 내장 Telegram/WhatsApp이냐"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
@@ -2011,6 +2103,13 @@
     },
     {
       "source": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "target": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Nod의 서버측 trust check는 훅과 같은 자리 — 다만 모델 판단이라 훅만큼 결정적이지 않다는 대조"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
       "target": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
       "type": "alternative",
       "weight": 0.3,
@@ -2043,6 +2142,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "기능 중복 70%·상호보완 — 함께 비교해야 도입 순서가 정해진다"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-orca.md",
+      "target": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "Orca는 여러 CLI 세션을 사람이 관제, Nod는 한 소유자의 잡무를 백그라운드에서 병렬 처리"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
@@ -2295,6 +2401,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "모델·사용량 운용의 연장 — 한도가 바닥날 때"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "target": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "브라우저를 '격리 컨테이너에 새로 띄울지 내 크롬 탭에 붙을지' 판단의 실제 구현 사례 — Nod는 컨테이너 쪽"
     },
     {
       "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
@@ -2561,6 +2674,13 @@
       "type": "guards",
       "weight": 0.8,
       "note": "폰 화면 자동화가 약관상 어디까지 위험한지 먼저 확인하는 안전장치"
+    },
+    {
+      "source": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
+      "target": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "남의 사이트에 로그인해 결제·해지를 대신하는 도구라, 서비스 약관·차단 리스크를 먼저 확인하는 안전장치"
     },
     {
       "source": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",

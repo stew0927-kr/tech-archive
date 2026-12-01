@@ -51,4 +51,8 @@ relations:
 - ↔️ 비교/대안 (0.3): [Orca(오르카) — 여러 CLI 에이전트를 한 화면에서 병렬 실행하는 관제 앱](2026-11-29-orca.md) — 폰·디스코드로 원격 조종 vs 한 화면에서 병렬 관제
 - ↔️ 비교/대안 (0.3): [Claude Desktop Computer use로 PC 앱 자동 조작·예약 실행](../02-claude-code-and-mcp/2026-11-20-claude-desktop-computer-use.md) — 밖에서 PC를 움직이는 다른 경로 — 디스코드 봇 vs Computer use
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- ↔️ 비교/대안으로 참조함 (0.3): [n8n Nod — 내 컴퓨터에 자기 컴퓨터와 브라우저를 들고 있는 오픈소스 개인 비서](2026-12-01-n8n-nod.md) — 폰에서 지시하는 통로가 디스코드 리모트냐 Nod 내장 Telegram/WhatsApp이냐
+
 <!-- GRAPH_LINKS_END -->
