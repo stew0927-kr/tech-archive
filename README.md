@@ -34,6 +34,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | **프롬프트가 무시되는 동작**을 코드로 막기(훅) | [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) |
 | 피클·클로드·Hermes 사이 **지시·승인 창구** 만들기 | [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) |
 | **여러 CLI 에이전트 병렬 실행**·관제 도구 고르기 | [herdr-and-orca-strategy](01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md) → [orca](01-agents-and-orchestration/2026-11-29-orca.md) → [claude-code-mods-4](02-claude-code-and-mcp/2026-11-27-claude-code-mods-4.md) |
+| **구독 `agy`(Neon)를 대시보드·Hermes·herdr·서버에서 자동으로 부려도 되는지**(2026-12-01 약관 개정) | [antigravity-terms-update](01-agents-and-orchestration/2026-12-01-antigravity-terms-update.md) → [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) |
 | 여러 세션을 **대시보드에서 지휘**하는 구조 | [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) |
 | 밖에서 **폰·디스코드로 에이전트 조종** | [aside-discord-remote](01-agents-and-orchestration/2026-11-29-aside-discord-remote.md) |
 | Claude Code **모드·모델 배분·사용량** 관리 | [claude-code-modes](02-claude-code-and-mcp/2026-11-11-claude-code-modes.md) → [claude-code-mods-4](02-claude-code-and-mcp/2026-11-27-claude-code-mods-4.md) |
@@ -78,7 +79,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 
 ## 문서 관계 지도 (Knowledge Graph)
 
-문서 62개는 서로 **관계(relations)** 로 이어져 있습니다.
+문서 63개는 서로 **관계(relations)** 로 이어져 있습니다.
 
 | `type` | 뜻 | 기본 `weight` |
 |---|---|---|
@@ -105,9 +106,9 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 항목 | 값 |
 |---|---|
 | 기간 | 2026-11-11 ~ 2026-12-01 |
-| 문서 수 | **62** |
+| 문서 수 | **63** |
 | 카테고리 | 6개 |
-| 문서 관계 | **114개** — `synergy` 62 · `alternative` 30 · `depends_on` 15 · `guards` 7 |
+| 문서 관계 | **118개** — `synergy` 64 · `alternative` 30 · `depends_on` 15 · `guards` 9 |
 | 미연결 문서 | 3개 (`github-device-auth`, `agent-instruction-file-limits`, `vworld-ngii-api`) |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
@@ -143,6 +144,7 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 2026-11-30 | [basic-memory-mcp](01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md) | Basic Memory — 마크다운 폴더 하나를 모든 AI(Claude·Codex·Cursor·ChatGPT)의 공용 기억 MCP로 | — |
 | 2026-11-30 | [srs-quiz-reminder-pattern](01-agents-and-orchestration/2026-11-30-srs-quiz-reminder-pattern.md) | 듀오링고식 SRS 문제 푸시 — 542강 과외에서 퀴즈 규약·`LEARNING.md`·`--phase`만 뽑아 하루 1~2문항 봇 설계 | — |
 | 2026-11-30 | [headroom-token-compression](01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) | headroom — LLM 호출 직전 로그·JSON 가역 압축(21~57%), control-room Neon $10은 `compress()` in-process, `wrap hermes`는 anthropic/openai 프로바이더만 | — |
+| 2026-12-01 | [antigravity-terms-update](01-agents-and-orchestration/2026-12-01-antigravity-terms-update.md) | Antigravity 약관 6조 개정 — 수정 안 한 `agy`를 헤드리스·ACP·하위 에이전트로 부르기 허용, 원본 모델 프록시·토큰 복사·구독 공유는 금지 | — |
 | 2026-12-01 | [n8n-nod](01-agents-and-orchestration/2026-12-01-n8n-nod.md) | n8n Labs Nod — 자체 리눅스 샌드박스·Chromium을 든 Apache-2.0 개인 비서(`v0.10.5`), 모델은 내 키·ChatGPT 로그인, 서버 trust check·Vault·$5 체크인, self-host는 ARM64 지원 | — |
 
 ## Claude Code & MCP (02-claude-code-and-mcp)
