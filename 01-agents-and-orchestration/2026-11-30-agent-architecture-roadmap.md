@@ -219,6 +219,7 @@ relations:
 - 🔗 이 문서를 선행 조건으로 참조함 (0.8): [듀오링고식 SRS 퀴즈·리마인드 패턴 — 542강 AI 과외 커리큘럼에서 '내고·채점하고·다시 꺼내는' 부분만 뽑아 매일 1~2문항 봇으로](2026-11-30-srs-quiz-reminder-pattern.md) — 이 봇은 Phase 3(협업 창구) 뒤에 붙는 '연습 루프' — 오라클 인스턴스·텔레그램·control-room이 전제
 - 🤝 이 문서와 함께 쓰기 (0.7): [Basic Memory — 마크다운 폴더 하나를 모든 AI의 공용 기억으로 (Claude 아티팩트 세팅 가이드 정리 + 우리 환경 비교)](2026-11-30-basic-memory-mcp.md) — Phase 2~3에서 모델을 갈아탈 때 세션 맥락을 넘기는 자리에 이 MCP를 놓을 수 있는지
 - 🤝 이 문서와 함께 쓰기 (0.7): [headroom — LLM에 보내기 전 긴 로그·JSON을 가역 압축 (Neon $10 API · Hermes 적용)](2026-11-30-headroom-token-compression.md) — Phase 2(control-room 라우터)에서 압축 단계를 끼우는 위치
+- 🤝 이 문서와 함께 쓰기 (0.7): [GCP $300 환영 크레딧 90일 활용 가이드 — 서울 리전 비용 계산과 오라클 ARM64 A1 비교](../05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md) — Phase 0(오라클 A1 미확보)의 임시 서버로 Compute Engine을 쓰는 선택지
 - ↔️ 비교/대안으로 참조함 (0.3): [지식 그래프(relations) — 문서끼리 관계를 적어 에이전트가 최신 문서를 스스로 찾게 하기](2026-11-30-knowledge-graph-relations.md) — 로드맵이 '적용 순서'라면 이 문서는 '문서 탐색 순서'
 
 <!-- GRAPH_LINKS_END -->

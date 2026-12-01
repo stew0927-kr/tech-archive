@@ -51,6 +51,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | **긴 로그·JSON을 LLM에 넣기 전에** 토큰·크레딧 아끼기(Neon $10·Hermes) | [headroom-token-compression](01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) → [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) |
 | **무료·저가 모델** 고르기, 폴백 구성 | [free-llm-compare](03-models-and-apis/2026-11-29-free-llm-compare.md) → [gemini-4-neon-hydrogen](03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md) |
 | **오라클 무료 서버** 띄우기·리스크 확인 | [oracle-signup-card](05-infra-and-device/2026-11-28-oracle-signup-card.md) → [oracle-free-tier-risks](05-infra-and-device/2026-11-29-oracle-free-tier-risks.md) → [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) |
+| **GCP $300 환영 크레딧**으로 임시 서버·단발 워커 돌리기, 90일 소모량 계산, 오라클 ARM64와 비교 | [gcp-300-credit-and-oracle-arm64](05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md) → [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) |
 | 서버·도커·**배포 경로** | [linux-server-docker-trina](05-infra-and-device/2026-11-27-linux-server-docker-trina.md) → [cloudflare-pages-upload](05-infra-and-device/2026-11-26-cloudflare-pages-upload.md) → [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) |
 | **쇼츠 파이프라인** 구조·편집기·영상 API 단가 | [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) → [isom-studio](04-video-and-content-ai/2026-11-29-isom-studio.md) → [higgsfield-pricing](04-video-and-content-ai/2026-11-29-higgsfield-pricing.md) |
 | **촬영본을 클로드 코드로 릴스 편집**(폴더 셋·브랜드 시트·무음 컷·스토리보드 승인) | [claude-shorts-reels-guide](04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) → [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) |
@@ -73,13 +74,13 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | **control-room** (대시보드·관제) | [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) · [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) · [headroom-token-compression](01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) · [orca](01-agents-and-orchestration/2026-11-29-orca.md) · [herdr-and-orca-strategy](01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md) · [aside-discord-remote](01-agents-and-orchestration/2026-11-29-aside-discord-remote.md) · [basic-memory-mcp](01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md) |
 | **shorts-pipeline** (영상 제작) | [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) · [isom-studio](04-video-and-content-ai/2026-11-29-isom-studio.md) · [opendesign-go](04-video-and-content-ai/2026-11-29-opendesign-go.md) · [higgsfield-pricing](04-video-and-content-ai/2026-11-29-higgsfield-pricing.md) · [claude-shorts-reels-guide](04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) · [earshot-sfx-guide](04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md) · [shorts-customer-persona-review](04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md) · [code-structure-for-review](06-tools-and-ui/2026-11-29-code-structure-for-review.md) |
 | **campo** (캠포 앱) | [vworld-ngii-api](05-infra-and-device/2026-11-16-vworld-ngii-api.md) · [cloudflare-pages-upload](05-infra-and-device/2026-11-26-cloudflare-pages-upload.md) · [skills-install-paths](02-claude-code-and-mcp/2026-11-15-skills-install-paths.md) · [claude-code-34-plugins](02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) · [playwright-vs-playwriter](02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) · [spottedinprod-campo-ui-references](06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md) · [chrome-devtools-mcp-autoconnect](02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md) |
-| **오라클 서버·VPS** | [oracle-signup-card](05-infra-and-device/2026-11-28-oracle-signup-card.md) · [oracle-free-tier-risks](05-infra-and-device/2026-11-29-oracle-free-tier-risks.md) · [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [linux-server-docker-trina](05-infra-and-device/2026-11-27-linux-server-docker-trina.md) |
+| **오라클 서버·VPS** | [oracle-signup-card](05-infra-and-device/2026-11-28-oracle-signup-card.md) · [oracle-free-tier-risks](05-infra-and-device/2026-11-29-oracle-free-tier-risks.md) · [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) · [gcp-300-credit-and-oracle-arm64](05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [linux-server-docker-trina](05-infra-and-device/2026-11-27-linux-server-docker-trina.md) |
 | **폰 자동화** (갤럭시 S21) | [shizuku-autojs6](05-infra-and-device/2026-11-29-shizuku-autojs6.md) · [app-cloning-freeze](05-infra-and-device/2026-11-29-app-cloning-freeze.md) |
 | **개인 비서 앱**(로컬·서버) | [n8n-nod](01-agents-and-orchestration/2026-12-01-n8n-nod.md) · [openjarvis](01-agents-and-orchestration/2026-11-27-openjarvis.md) · [lablab-aigo20](01-agents-and-orchestration/2026-11-28-lablab-aigo20.md) |
 
 ## 문서 관계 지도 (Knowledge Graph)
 
-문서 63개는 서로 **관계(relations)** 로 이어져 있습니다.
+문서 64개는 서로 **관계(relations)** 로 이어져 있습니다.
 
 | `type` | 뜻 | 기본 `weight` |
 |---|---|---|
@@ -106,9 +107,9 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 항목 | 값 |
 |---|---|
 | 기간 | 2026-11-11 ~ 2026-12-01 |
-| 문서 수 | **63** |
+| 문서 수 | **64** |
 | 카테고리 | 6개 |
-| 문서 관계 | **120개** — `synergy` 64 · `alternative` 32 · `depends_on` 15 · `guards` 9 |
+| 문서 관계 | **126개** — `synergy` 68 · `alternative` 34 · `depends_on` 15 · `guards` 9 |
 | 미연결 문서 | 3개 (`github-device-auth`, `agent-instruction-file-limits`, `vworld-ngii-api`) |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
@@ -118,7 +119,7 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 - [`02-claude-code-and-mcp/`](02-claude-code-and-mcp/) **Claude Code & MCP** — 클로드 코드 모드·CLI·스킬·플러그인·Mod, MCP 커넥터, Duet/Mythos, 한도 폴백, 플러그인 34개 목록·트레이더 스킬, 브라우저 자동화(Playwright vs Playwriter), Chrome DevTools MCP(`--autoConnect`), CLI-Anything (19개)
 - [`03-models-and-apis/`](03-models-and-apis/) **모델 & API** — 무료 LLM 비교, Gemini 4 계열, Hermes 다중 모델/폴백 (2개)
 - [`04-video-and-content-ai/`](04-video-and-content-ai/) **영상·콘텐츠 AI** — Higgsfield·OpenDesign·Isom Studio·papercraft 쇼츠 파이프라인·클로드 코드 릴스 편집 가이드·Earshot 효과음·판촉 쇼츠 페르소나 검수 (7개)
-- [`05-infra-and-device/`](05-infra-and-device/) **인프라 & 디바이스** — 오라클 클라우드·VPS·도커·Cloudflare·맥미니·안드로이드 기기 자동화 (11개)
+- [`05-infra-and-device/`](05-infra-and-device/) **인프라 & 디바이스** — 오라클 클라우드·GCP `$300` 크레딧·VPS·도커·Cloudflare·맥미니·안드로이드 기기 자동화 (12개)
 - [`06-tools-and-ui/`](06-tools-and-ui/) **툴 & 기타** — 자동화 경계/정책, 코드 구조 원칙, UI·모션 레퍼런스 수집, 캠포 UI 레퍼런스(Spotted in Prod) (4개)
 
 ## 에이전트 & 오케스트레이션 (01-agents-and-orchestration)
@@ -204,6 +205,7 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 2026-11-29 | [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) | Hostinger — 오라클 대신 유료 VPS를 살 필요가 있나 | ✅ |
 | 2026-11-29 | [app-cloning-freeze](05-infra-and-device/2026-11-29-app-cloning-freeze.md) | 앱 복제(Island·Shelter)와 앱 동결 — 업무용 보조 에이전트 | — |
 | 2026-11-29 | [shizuku-autojs6](05-infra-and-device/2026-11-29-shizuku-autojs6.md) | Shizuku + AutoJs6 — 루팅 없이 폰 화면 자동 조종 | ✅ |
+| 2026-12-01 | [gcp-300-credit-and-oracle-arm64](05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md) | GCP `$300` 크레딧 90일 — Gemini·GPU 제외, 서울 `e2-standard-2` 상시 3개월 ~$193, Cloud SQL 대신 Supabase, 오라클 A1(ARM64·12GB) 비교 | — |
 
 ## 툴 & 기타 (06-tools-and-ui)
 

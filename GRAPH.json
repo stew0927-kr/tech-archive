@@ -2,12 +2,12 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 63,
-    "edges": 120,
+    "documents": 64,
+    "edges": 126,
     "not_connected": 3,
     "by_type": {
-      "alternative": 32,
-      "synergy": 64,
+      "alternative": 34,
+      "synergy": 68,
       "depends_on": 15,
       "guards": 9
     }
@@ -288,7 +288,7 @@
         "#MCP"
       ],
       "out_degree": 8,
-      "in_degree": 5
+      "in_degree": 6
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
@@ -765,7 +765,7 @@
         "#Hermes"
       ],
       "out_degree": 0,
-      "in_degree": 4
+      "in_degree": 5
     },
     {
       "id": "04-video-and-content-ai/2026-11-29-higgsfield-pricing.md",
@@ -825,7 +825,7 @@
         "#파이프라인"
       ],
       "out_degree": 1,
-      "in_degree": 8
+      "in_degree": 9
     },
     {
       "id": "04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md",
@@ -1000,7 +1000,7 @@
         "#Hermes"
       ],
       "out_degree": 1,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "05-infra-and-device/2026-11-29-oracle-a1-retry-script.md",
@@ -1015,7 +1015,7 @@
         "#자동화"
       ],
       "out_degree": 1,
-      "in_degree": 4
+      "in_degree": 5
     },
     {
       "id": "05-infra-and-device/2026-11-29-oracle-free-tier-risks.md",
@@ -1030,7 +1030,7 @@
         "#백업"
       ],
       "out_degree": 1,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "05-infra-and-device/2026-11-29-shizuku-autojs6.md",
@@ -1047,6 +1047,27 @@
       ],
       "out_degree": 0,
       "in_degree": 3
+    },
+    {
+      "id": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "category": "05-infra-and-device",
+      "title": "GCP $300 환영 크레딧 90일 활용 가이드 — 서울 리전 비용 계산과 오라클 ARM64 A1 비교",
+      "date": "2026-12-01",
+      "summary": "$300 환영 크레딧(2026-11-30 가입 → 2027-02-28 만료)은 AI Studio Gemini·Gemini platform(옛 Vertex AI)·파트너 모델·GPU에 못 쓰고 인프라에만 쓰인다 — 서울 `e2-standard-2` 상시 24시간이면 90일 ~$193로 크레딧의 2/3, `e2-medium`이면 ~$99라 오라클 A1(2 OCPU·12GB, ARM64)이 잡힐 때까지의 임시 서버가 최적",
+      "tags": [
+        "#GCP",
+        "#GoogleCloud",
+        "#FreeTrial",
+        "#ComputeEngine",
+        "#CloudRun",
+        "#CloudSQL",
+        "#OracleCloud",
+        "#A1Flex",
+        "#ARM64",
+        "#비용"
+      ],
+      "out_degree": 6,
+      "in_degree": 0
     },
     {
       "id": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
@@ -1904,6 +1925,48 @@
       "note": "무통보 정지·유휴 회수 함정 — A1을 상시 서비스로 쓰기 전 안전장치"
     },
     {
+      "source": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Phase 0(오라클 A1 미확보)의 임시 서버로 Compute Engine을 쓰는 선택지"
+    },
+    {
+      "source": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "target": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "AI Studio Gemini API는 $300 대상이 아니다 — 모델 비용은 기존 무료 티어·구독(agy) 경로 유지"
+    },
+    {
+      "source": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "target": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "FFmpeg·Playwright 렌더를 Cloud Run 단발 워커나 GCS 임시 저장소로 빼는 구성"
+    },
+    {
+      "source": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "target": "05-infra-and-device/2026-11-29-hostinger-vps.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "90일 뒤 임시 서버를 무엇으로 이어갈지 — 유료 VPS vs GCP 유료 전환"
+    },
+    {
+      "source": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "target": "05-infra-and-device/2026-11-29-oracle-a1-retry-script.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "A1이 잡힐 때까지 24시간 서버를 대신 세우는 임시 인프라 — 잡히면 이 경로로 이사"
+    },
+    {
+      "source": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "target": "05-infra-and-device/2026-11-29-oracle-free-tier-risks.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "90일 만료 대비는 '서버는 사라질 수 있다' 전제(외부 백업·bootstrap)를 그대로 공유"
+    },
+    {
       "source": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
       "target": "05-infra-and-device/2026-11-29-shizuku-autojs6.md",
       "type": "guards",
@@ -2256,6 +2319,13 @@
       "note": "이 봇은 Phase 3(협업 창구) 뒤에 붙는 '연습 루프' — 오라클 인스턴스·텔레그램·control-room이 전제"
     },
     {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Phase 0(오라클 A1 미확보)의 임시 서버로 Compute Engine을 쓰는 선택지"
+    },
+    {
       "source": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
       "target": "01-agents-and-orchestration/2026-11-30-srs-quiz-reminder-pattern.md",
       "type": "synergy",
@@ -2592,6 +2662,13 @@
       "note": "Stage 2 멀티모달 검수의 모델 선택(무료 hydrogen vs 유료 neon)과 단가 전제"
     },
     {
+      "source": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
+      "target": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "AI Studio Gemini API는 $300 대상이 아니다 — 모델 비용은 기존 무료 티어·구독(agy) 경로 유지"
+    },
+    {
       "source": "04-video-and-content-ai/2026-11-29-higgsfield-pricing.md",
       "target": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
       "type": "synergy",
@@ -2670,6 +2747,13 @@
     },
     {
       "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "target": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "FFmpeg·Playwright 렌더를 Cloud Run 단발 워커나 GCS 임시 저장소로 빼는 구성"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
       "target": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",
       "type": "synergy",
       "weight": 0.7,
@@ -2732,6 +2816,13 @@
       "note": "장비 구매 vs VPS 임대"
     },
     {
+      "source": "05-infra-and-device/2026-11-29-hostinger-vps.md",
+      "target": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "90일 뒤 임시 서버를 무엇으로 이어갈지 — 유료 VPS vs GCP 유료 전환"
+    },
+    {
       "source": "05-infra-and-device/2026-11-29-oracle-a1-retry-script.md",
       "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
       "type": "depends_on",
@@ -2758,6 +2849,20 @@
       "type": "guards",
       "weight": 0.8,
       "note": "무통보 정지·유휴 회수 함정 — A1을 상시 서비스로 쓰기 전 안전장치"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-29-oracle-a1-retry-script.md",
+      "target": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "A1이 잡힐 때까지 24시간 서버를 대신 세우는 임시 인프라 — 잡히면 이 경로로 이사"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-29-oracle-free-tier-risks.md",
+      "target": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "90일 만료 대비는 '서버는 사라질 수 있다' 전제(외부 백업·bootstrap)를 그대로 공유"
     },
     {
       "source": "05-infra-and-device/2026-11-29-shizuku-autojs6.md",
