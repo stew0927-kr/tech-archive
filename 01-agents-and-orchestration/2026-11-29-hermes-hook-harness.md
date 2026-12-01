@@ -41,6 +41,7 @@
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🔗 이 문서를 선행 조건으로 참조함 (0.8): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](2026-11-30-agent-architecture-roadmap.md) — Phase 3 강제 계층(훅)의 원문
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [Chrome DevTools MCP `--autoConnect` — 평소 로그인된 내 크롬에 클로드 코드를 붙이는 공식 서버, 어디까지 맡겨도 되나](../02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md) — 승인 팝업·탭 범위는 사람 손에 달려 결정적이지 않다 — 무인에서 막아야 하는 것은 프롬프트가 아니라 훅
 - 🤝 이 문서와 함께 쓰기 (0.8): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](2026-11-30-claude-7-agent-patterns.md) — 휴먼인더루프를 '프롬프트'가 아니라 코드 훅으로 강제하는 원칙
 - 🤝 이 문서와 함께 쓰기 (0.7): [Hermes에 Claude Code를 OAuth로 붙이기 — 구독 한도로 무거운 작업 위임](2026-11-28-hermes-claude-code-oauth.md) — Hermes에 붙이는 플러그인 계열 — OAuth 위임과 훅 강제를 같이 설계한다
 - 🤝 이 문서와 함께 쓰기 (0.7): [피클·대시보드 비동기 공유 창구와 다중 에이전트 선점(inbox) 프로토콜](2026-11-29-async-agent-inbox-protocol.md) — inbox 판정 결과를 훅이 읽어 중복 실행을 코드로 차단

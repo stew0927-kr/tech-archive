@@ -189,6 +189,7 @@ relations:
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.7): [headroom — LLM에 보내기 전 긴 로그·JSON을 가역 압축 (Neon $10 API · Hermes 적용)](../01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) — 포니테일은 '덜 쓰기'(출력·코드량), headroom은 '덜 보내기'(입력) — 같은 한도·비용 문제의 양쪽
+- 🤝 이 문서와 함께 쓰기 (0.7): [Chrome DevTools MCP `--autoConnect` — 평소 로그인된 내 크롬에 클로드 코드를 붙이는 공식 서버, 어디까지 맡겨도 되나](2026-12-01-chrome-devtools-mcp-autoconnect.md) — 34개 목록에서 4순위였던 'Playwright MCP' 자리를 대신 채울 수 있는 공식 대안 — 플러그인 설치 명령이 여기 있다
 - 🤝 이 문서와 함께 쓰기 (0.7): [Playwright vs Playwriter — 격리 브라우저를 새로 띄울 것인가, 내 크롬 탭에 붙을 것인가](2026-12-01-playwright-vs-playwriter.md) — 이 문서 4순위였던 'Playwright MCP'를 CLI+skill로 바꿀지 판단하는 근거가 여기 있다
 - 🤝 이 문서와 함께 쓰기 (0.7): [이어샷(Earshot) — 클로드에게 '귀'를 달아 효과음을 코드로 고르고 만들기 (learn.bizni.us 원문 수록)](../04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md) — 플러그인 34개 목록의 '영상·이미지·소리' 칸에 있던 항목을 단독으로 확장
 - 🤝 이 문서와 함께 쓰기 (0.6): [Spotted in Prod — 에이전트 기반 프로덕션 UI·모션 레퍼런스 수집](../06-tools-and-ui/2026-12-01-spottedinprod-agent-workflow.md) — 수집한 레퍼런스를 Impeccable·UI 디자인 스킬과 함께 시안 개선에 활용

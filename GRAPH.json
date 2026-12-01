@@ -2,14 +2,14 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 62,
-    "edges": 114,
+    "documents": 63,
+    "edges": 120,
     "not_connected": 3,
     "by_type": {
-      "alternative": 30,
-      "synergy": 62,
+      "alternative": 32,
+      "synergy": 64,
       "depends_on": 15,
-      "guards": 7
+      "guards": 9
     }
   },
   "types": {
@@ -249,7 +249,7 @@
         "#에이전트안정화"
       ],
       "out_degree": 0,
-      "in_degree": 8
+      "in_degree": 9
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-orca.md",
@@ -419,7 +419,7 @@
         "#로컬모델"
       ],
       "out_degree": 7,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-11-claude-code-modes.md",
@@ -583,7 +583,7 @@
         "#토큰절약"
       ],
       "out_degree": 1,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-29-claude-duet.md",
@@ -633,7 +633,7 @@
         "#campo"
       ],
       "out_degree": 5,
-      "in_degree": 5
+      "in_degree": 6
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
@@ -676,6 +676,27 @@
       "in_degree": 0
     },
     {
+      "id": "02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md",
+      "category": "02-claude-code-and-mcp",
+      "title": "Chrome DevTools MCP `--autoConnect` — 평소 로그인된 내 크롬에 클로드 코드를 붙이는 공식 서버, 어디까지 맡겨도 되나",
+      "date": "2026-12-01",
+      "summary": "구글 Chrome DevTools 팀 공식 MCP 서버(`ChromeDevTools/chrome-devtools-mcp`, npm **1.14.0**·Apache-2.0)에 `--autoConnect`를 주면, Chrome **144+**의 `chrome://inspect/#remote-debugging` 토글을 켠 **평소 로그인된 기본 크롬 세션**에 붙어 열린 탭·네트워크 요청·콘솔(소스맵 스택)·DOM 스냅샷·성능 트레이스를 클로드 코드에 넘긴다 — 다만 **WebSocket 연결마다** 크롬이 `Allow remote debugging?` 팝업을 띄우고 사람이 **60초 안에** 눌러야 하며(기억하기 없음·이슈 #825 열림), 기본 프로필 **전체**가 노출되므로 **PC 앞에서 디버깅할 때만** 쓰고 무인 자동화는 전용 프로필+`9222` 또는 Playwright로 돌린다",
+      "tags": [
+        "#MCP",
+        "#ChromeDevTools",
+        "#autoConnect",
+        "#ClaudeCode",
+        "#브라우저자동화",
+        "#CDP",
+        "#원격디버깅",
+        "#프롬프트인젝션",
+        "#WSL2",
+        "#campo"
+      ],
+      "out_degree": 6,
+      "in_degree": 0
+    },
+    {
       "id": "02-claude-code-and-mcp/2026-12-01-cli-anything.md",
       "category": "02-claude-code-and-mcp",
       "title": "CLI-Anything & CLI-Hub — GUI 데스크톱 앱을 에이전트용 CLI로 바꾸는 하네스",
@@ -712,7 +733,7 @@
         "#campo"
       ],
       "out_degree": 5,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "03-models-and-apis/2026-11-29-free-llm-compare.md",
@@ -729,7 +750,7 @@
         "#Hermes"
       ],
       "out_degree": 1,
-      "in_degree": 5
+      "in_degree": 6
     },
     {
       "id": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
@@ -1617,6 +1638,48 @@
       "note": "같은 '링크 한 줄로 스킬 묶음 설치' 패턴 — 34개 목록 밖의 스킬 사례"
     },
     {
+      "source": "02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md",
+      "target": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "승인 팝업·탭 범위는 사람 손에 달려 결정적이지 않다 — 무인에서 막아야 하는 것은 프롬프트가 아니라 훅"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md",
+      "target": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "브라우저를 내 크롬에 빌려줄지(autoConnect), 에이전트 전용 컨테이너 Chromium을 들려줄지(Nod)의 갈림"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md",
+      "target": "02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "이 패키지도 이제 MCP + CLI + skills를 같이 배포한다 — '코딩 에이전트는 CLI/skill' 결론이 구글 공식 도구에도 적용됨"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "34개 목록에서 4순위였던 'Playwright MCP' 자리를 대신 채울 수 있는 공식 대안 — 플러그인 설치 명령이 여기 있다"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "type": "alternative",
+      "weight": 0.6,
+      "note": "브라우저를 에이전트에 붙이는 세 번째 길 — 확장(Playwriter)·CLI attach(Playwright)와 달리 Chrome이 직접 승인 팝업을 띄우고 프로필 전체를 넘긴다"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md",
+      "target": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "기본 프로필에 붙으면 로그인 탭 스냅샷이 그대로 모델 입력이 된다 — 무료 티어로 사적 페이지를 넘기지 않는 선"
+    },
+    {
       "source": "02-claude-code-and-mcp/2026-12-01-cli-anything.md",
       "target": "02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md",
       "type": "synergy",
@@ -2117,6 +2180,13 @@
     },
     {
       "source": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "승인 팝업·탭 범위는 사람 손에 달려 결정적이지 않다 — 무인에서 막아야 하는 것은 프롬프트가 아니라 훅"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
       "target": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",
       "type": "synergy",
       "weight": 0.7,
@@ -2219,6 +2289,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "같은 '문서를 잇는 지식 그래프'지만 이쪽은 가중치·관계 타입이 없는 [[링크]] 수준 — 대체가 아니라 역할 분담"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "브라우저를 내 크롬에 빌려줄지(autoConnect), 에이전트 전용 컨테이너 Chromium을 들려줄지(Nod)의 갈림"
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-15-skills-install-paths.md",
@@ -2327,6 +2404,13 @@
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "이 패키지도 이제 MCP + CLI + skills를 같이 배포한다 — '코딩 에이전트는 CLI/skill' 결론이 구글 공식 도구에도 적용됨"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md",
       "target": "02-claude-code-and-mcp/2026-12-01-cli-anything.md",
       "type": "synergy",
       "weight": 0.7,
@@ -2359,6 +2443,13 @@
       "type": "synergy",
       "weight": 0.5,
       "note": "같은 '링크 한 줄로 스킬 묶음 설치' 패턴 — 34개 목록 밖의 스킬 사례"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "34개 목록에서 4순위였던 'Playwright MCP' 자리를 대신 채울 수 있는 공식 대안 — 플러그인 설치 명령이 여기 있다"
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
@@ -2411,6 +2502,13 @@
     },
     {
       "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md",
+      "type": "alternative",
+      "weight": 0.6,
+      "note": "브라우저를 에이전트에 붙이는 세 번째 길 — 확장(Playwriter)·CLI attach(Playwright)와 달리 Chrome이 직접 승인 팝업을 띄우고 프로필 전체를 넘긴다"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
       "target": "02-claude-code-and-mcp/2026-12-01-cli-anything.md",
       "type": "alternative",
       "weight": 0.6,
@@ -2436,6 +2534,13 @@
       "type": "depends_on",
       "weight": 0.8,
       "note": "폴백에 쓸 무료 모델의 한도·품질 비교가 전제"
+    },
+    {
+      "source": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "기본 프로필에 붙으면 로그인 탭 스냅샷이 그대로 모델 입력이 된다 — 무료 티어로 사적 페이지를 넘기지 않는 선"
     },
     {
       "source": "03-models-and-apis/2026-11-29-free-llm-compare.md",
