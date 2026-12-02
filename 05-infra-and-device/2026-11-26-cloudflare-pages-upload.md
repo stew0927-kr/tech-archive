@@ -53,4 +53,9 @@ relations:
 
 - ↔️ 비교/대안 (0.3): [Trina AX · 리눅스 서버 · 도커 — 지금 필요한가?](2026-11-27-linux-server-docker-trina.md) — 정적 호스팅 vs 서버·도커 — 배포 경로 두 갈래
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🔗 이 문서를 선행 조건으로 참조함 (0.8): [에어테이블 콘텐츠 캘린더 → 인스타그램 자동 게시](../00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md) — 이미지·영상은 공개 서버 URL이어야 인스타가 가져간다
+- 🔗 이 문서를 선행 조건으로 참조함 (0.8): [Make + Threads 공식 API로 자동 발행 — 권한과 2단계 게시](../00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md) — 미디어는 공개 URL이어야 한다 — 썸네일을 공개 호스팅에 올리는 선행 작업
+
 <!-- GRAPH_LINKS_END -->

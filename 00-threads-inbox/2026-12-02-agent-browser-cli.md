@@ -124,4 +124,8 @@ relations:
 - 🤝 함께 쓰기 (0.6): [실행 계층 — 두뇌(harness)와 손(sandbox)을 나누고, 자율성은 단계별로 준다](2026-12-02-agent-runtime-harness-sandbox.md) — 손(sandbox) 계층의 브라우저 실행 기반 후보
 - ↔️ 비교/대안 (0.6): [Chrome DevTools MCP `--autoConnect` — 평소 로그인된 내 크롬에 클로드 코드를 붙이는 공식 서버, 어디까지 맡겨도 되나](../02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md) — 내 로그인 크롬에 붙는 두 방식(CDP 자동 연결) — 보안 경계가 정반대
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [HyCLI — 웹사이트를 결정론적 CLI·MCP로 바꿔 에이전트에 쥐여주기](../00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md) — 같은 '브라우저 대신 CLI' 계열 — agent-browser는 범용 CLI, HyCLI는 사이트별 생성기
+
 <!-- GRAPH_LINKS_END -->

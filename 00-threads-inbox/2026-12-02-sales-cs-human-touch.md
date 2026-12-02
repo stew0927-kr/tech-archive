@@ -111,4 +111,8 @@ relations:
 - 🤝 함께 쓰기 (0.7): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](../01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md) — 사람으로 넘기는 HITL 패턴과 전환 트리거 설계
 - 🤝 함께 쓰기 (0.7): [판촉 쇼츠 커스토머 페르소나 검수 — 렌더 전·후 2단계 품질 필터 설계](../04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md) — '고객이 어떻게 느끼는가'를 게이트로 만드는 같은 발상 — 판촉 콘텐츠 검수와 문장 경계
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🛡️ 이 문서를 안전장치로 참조함 (0.7): [노션 명단 98명에게 개별 메일 — 루프·플래그로 멱등하게](../00-threads-automation-inbox/2026-12-03-notion-batch-personal-mail.md) — 고객에게 나가는 문장 — 자동화해도 '누가 보냈는가'와 수신거부가 문제된다
+
 <!-- GRAPH_LINKS_END -->

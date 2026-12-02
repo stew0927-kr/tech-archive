@@ -195,10 +195,12 @@ playwright-cli close
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🔗 이 문서를 선행 조건으로 참조함 (0.8): [Playwright가 로그인에서 막힐 때 — 우회가 아니라 세션을 물려받기](../00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md) — '내 크롬 vs 격리 headless' 어디에 붙일지 정한 뒤의 실패 지점 — 세션 이전·만료
 - 🤝 이 문서와 함께 쓰기 (0.8): [Spotted in Prod — 에이전트 기반 프로덕션 UI·모션 레퍼런스 수집](../06-tools-and-ui/2026-12-01-spottedinprod-agent-workflow.md) — Playwright/Playwriter로 로그인 없이 클립 목록·태그·mp4 URL을 수집하는 구조
 - ↔️ 비교/대안으로 참조함 (0.8): [Vercel agent-browser — 스크린샷 대신 ref 텍스트, 'CLI + 버전 정합 스킬'의 브라우저판](../00-threads-inbox/2026-12-02-agent-browser-cli.md) — '격리 headless vs 내 로그인 크롬' 구도를 CLI 네이티브 도구로 다시 푼 사례
 - 🤝 이 문서와 함께 쓰기 (0.7): [n8n Nod — 내 컴퓨터에 자기 컴퓨터와 브라우저를 들고 있는 오픈소스 개인 비서](../01-agents-and-orchestration/2026-12-01-n8n-nod.md) — 브라우저를 '격리 컨테이너에 새로 띄울지 내 크롬 탭에 붙을지' 판단의 실제 구현 사례 — Nod는 컨테이너 쪽
 - ↔️ 비교/대안으로 참조함 (0.6): [Chrome DevTools MCP `--autoConnect` — 평소 로그인된 내 크롬에 클로드 코드를 붙이는 공식 서버, 어디까지 맡겨도 되나](2026-12-01-chrome-devtools-mcp-autoconnect.md) — 브라우저를 에이전트에 붙이는 세 번째 길 — 확장(Playwriter)·CLI attach(Playwright)와 달리 Chrome이 직접 승인 팝업을 띄우고 프로필 전체를 넘긴다
 - ↔️ 비교/대안으로 참조함 (0.6): [CLI-Anything & CLI-Hub — GUI 데스크톱 앱을 에이전트용 CLI로 바꾸는 하네스](2026-12-01-cli-anything.md) — 웹 앱 제어는 Playwright/Playwriter, 로컬 데스크톱 GUI 앱 제어는 CLI-Anything
+- ↔️ 비교/대안으로 참조함 (0.3): [Aside — 사내 업무를 브라우저 에이전트로 옮긴 5가지 이유](../00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md) — 개발자 도구로 같은 일을 하는 경로와 비교
 
 <!-- GRAPH_LINKS_END -->

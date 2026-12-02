@@ -55,5 +55,6 @@ relations:
 - 🤝 이 문서와 함께 쓰기 (0.7): [CLI-Anything & CLI-Hub — GUI 데스크톱 앱을 에이전트용 CLI로 바꾸는 하네스](2026-12-01-cli-anything.md) — 에이전트에게 무거운 MCP 대신 CLI + SKILL.md를 주는 같은 방향성
 - 🤝 이 문서와 함께 쓰기 (0.7): [Playwright vs Playwriter — 격리 브라우저를 새로 띄울 것인가, 내 크롬 탭에 붙을 것인가](2026-12-01-playwright-vs-playwriter.md) — '툴 스키마 대신 코드/CLI로' — 같은 결론을 브라우저 영역에서 확인
 - 🤝 이 문서와 함께 쓰기 (0.6): [검증 계층 — 만든 자와 검사한 자를 나누고, 루프는 훅으로 닫는다](../00-threads-inbox/2026-12-02-agent-verification-layer.md) — 도구 출력을 파일로 떨어뜨려 결정론적 검사(grep·스키마)로 검증하는 결합
+- ↔️ 비교/대안으로 참조함 (0.3): [HyCLI — 웹사이트를 결정론적 CLI·MCP로 바꿔 에이전트에 쥐여주기](../00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md) — Code Mode는 툴 표면 축소, HyCLI는 사이트를 리버싱해 툴을 새로 만든다
 
 <!-- GRAPH_LINKS_END -->

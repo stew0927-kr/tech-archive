@@ -123,8 +123,11 @@ TOC Institute의 경고: "1~3단계를 제대로 하면 첫 몇 달 안에 **최
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [에어테이블 콘텐츠 캘린더 → 인스타그램 자동 게시](../00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md) — 게시 승인 상태를 사람이 바꾸는 1단계 — 자동 게시의 안전장치
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [Make + Threads 공식 API로 자동 발행 — 권한과 2단계 게시](../00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md) — 자동 발행의 병목은 생성이 아니라 사람 검수 — 승인 상태일 때만 발행
 - 🤝 이 문서와 함께 쓰기 (0.8): [실행 계층 — 두뇌(harness)와 손(sandbox)을 나누고, 자율성은 단계별로 준다](2026-12-02-agent-runtime-harness-sandbox.md) — 병목이 옮겨가는 문제의 상세(TOC·대기열 산수)는 그 문서로 분리
 - 🛡️ 이 문서를 안전장치로 참조함 (0.7): [리뷰 용량 — 에이전트 산출량을 사람이 읽을 수 있는 양으로 제한한다](2026-12-02-agent-code-review-capacity.md) — 산출량을 리뷰 용량 안으로 제한하지 않으면 병목이 검수자 책상으로 온다
+- 🤝 이 문서와 함께 쓰기 (0.7): [조용히 비는 큐 — 자동화가 실패를 말하지 않을 때](../00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md) — 병목이 승인 대기인지 앞단 실패인지 구분하는 진단
 - 🛡️ 이 문서를 안전장치로 참조함 (0.6): [ServerBench — 에이전트가 만든 것을 어떻게 채점할 것인가 (33회 중 22회만 검증 통과)](2026-12-02-serverbench-agent-eval.md) — 팬아웃·평가가 늘면 검수 대기열이 병목이 된다 — 처리량 상한과 함께 본다
 
 <!-- GRAPH_LINKS_END -->

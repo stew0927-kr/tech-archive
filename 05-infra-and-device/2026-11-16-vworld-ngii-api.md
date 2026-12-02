@@ -36,6 +36,8 @@
 
 > 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
 
-아직 다른 문서와 연결되지 않았습니다. 다른 문서와 관계가 생기면 문서 상단 `relations`에 `- type: synergy` / `target: ../카테고리/문서.md`를 추가하고 `python3 scripts/build_graph.py`를 실행하세요.
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [건축물대장·등기부등본 자동화 — 무료 공식 API와 "없는 API"](../00-threads-automation-inbox/2026-12-03-building-register-api-automation.md) — 같은 국내 공공 API 사용 패턴 — 키 발급·시군구/법정동 코드·응답 파싱
 
 <!-- GRAPH_LINKS_END -->

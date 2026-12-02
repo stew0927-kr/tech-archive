@@ -131,6 +131,7 @@ relations:
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [n8n 워크플로를 Claude Code로 만들고 고치기 — n8n MCP](../00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md) — 두뇌(에이전트)와 손(n8n) 분리 — MCP로 워크플로를 고칠 수 있다는 것은 권한을 준다는 뜻
 - 🤝 이 문서와 함께 쓰기 (0.8): [자동화 병목 — AI를 앞단에 붙이면 병목은 검수자 책상으로 옮겨간다](2026-12-02-automation-bottleneck-review-queue.md) — 실행 계층의 '병목은 옮겨간다' 결론과 같은 사례를 이 문서가 상세히 다룬다
 - 🤝 이 문서와 함께 쓰기 (0.8): [결정론적 게이팅과 자동 모드 경계 — 훅 5종·`onFailure`·deny 우회·Code Mode](2026-12-02-deterministic-gating-sandbox.md) — 실행 계층의 L0~L2·zero-secrets를 실제 권한 계산·샌드박스로 구체화
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 리서치 인덱스 — 3갈래 13문서 + 추가 4갈래 12문서 (2026-12-02)](2026-12-02-threads-research-overview.md) — ④ 실행 계층 상세

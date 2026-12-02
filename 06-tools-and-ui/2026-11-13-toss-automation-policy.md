@@ -50,6 +50,10 @@ relations:
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [건축물대장·등기부등본 자동화 — 무료 공식 API와 "없는 API"](../00-threads-automation-inbox/2026-12-03-building-register-api-automation.md) — 공공·민간 서비스의 자동화 금지 약관 — 수집 대상이 아니라 '내가 뗀 문서'를 다루는 구조
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [셀프호스트 웹 변경 감지 — changedetection.io](../00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md) — 크롤러인 이상 차단·약관 경계가 적용된다 — 대상 사이트 정책 확인
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [HyCLI — 웹사이트를 결정론적 CLI·MCP로 바꿔 에이전트에 쥐여주기](../00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md) — 리버싱·자동화가 대상 사이트 약관에서 금지되는 경우 — 도구가 허용을 만들지 않는다
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [Playwright가 로그인에서 막힐 때 — 우회가 아니라 세션을 물려받기](../00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md) — 로그인 뒤 자동 조회·조작은 플랫폼 약관 경계 — 읽기와 쓰기를 분리해 판단
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [세일즈·CS 자동화 — '사람 냄새'와 AI 표시 의무가 긋는 경계](../00-threads-inbox/2026-12-02-sales-cs-human-touch.md) — 약관·정책 리스크를 먼저 보는 태도 — AI 표시 의무·플랫폼 정책도 같은 선에서 검토
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [n8n Nod — 내 컴퓨터에 자기 컴퓨터와 브라우저를 들고 있는 오픈소스 개인 비서](../01-agents-and-orchestration/2026-12-01-n8n-nod.md) — 남의 사이트에 로그인해 결제·해지를 대신하는 도구라, 서비스 약관·차단 리스크를 먼저 확인하는 안전장치
 

@@ -2,14 +2,14 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 89,
-    "edges": 239,
-    "not_connected": 2,
+    "documents": 106,
+    "edges": 307,
+    "not_connected": 1,
     "by_type": {
-      "alternative": 40,
-      "synergy": 150,
-      "guards": 29,
-      "depends_on": 20
+      "synergy": 187,
+      "depends_on": 29,
+      "guards": 45,
+      "alternative": 46
     }
   },
   "types": {
@@ -41,6 +41,320 @@
   },
   "nodes": [
     {
+      "id": "00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md",
+      "category": "00-threads-automation-inbox",
+      "title": "에어테이블 콘텐츠 캘린더 → 인스타그램 자동 게시",
+      "date": "2026-12-03",
+      "summary": "Airtable을 **콘텐츠 SSOT(유형·미디어 출처·작성 주체·게시 시각·상태)** 로 두고 Make가 유형별로 분기해 인스타에 게시하는 구조 — 선행 조건은 **Instagram professional 계정 + 연결된 페이지 + Meta 앱**이고, 한도는 **24시간 100건 게시**, 이미지는 **JPEG만**이다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#Instagram",
+        "#InstagramGraphAPI",
+        "#Airtable",
+        "#Make",
+        "#콘텐츠캘린더"
+      ],
+      "out_degree": 4,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "category": "00-threads-automation-inbox",
+      "title": "상시 가동 PC + 원격 조종 — \"폰으로 다 된다\"의 실제 조건",
+      "date": "2026-12-03",
+      "summary": "\"폰으로 일 시키기\"는 **클라우드 세션**(PC 불필요, 연결 끊겨도 계속)·**Remote Control**(내 PC에서 도는 세션을 폰에서 조종, **PC·프로세스가 살아 있어야 함**)·**예약 작업**·**채널(Telegram 등)** 네 가지가 섞인 말이고, 원문의 **\"인증 유효기간 28일\"은 공식 문서에서 확인되지 않았다** — 상시 PC는 절전 해제·자동 복구·원격 2단계 인증·마지막 성공 감시까지 갖춰야 운영이 된다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#ClaudeCode",
+        "#RemoteControl",
+        "#클라우드세션",
+        "#상시PC",
+        "#보안"
+      ],
+      "out_degree": 4,
+      "in_degree": 2
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-03-apps-script-price-watch.md",
+      "category": "00-threads-automation-inbox",
+      "title": "구글시트 + Apps Script로 하루 1회 가격 추적, 목표가에 메일",
+      "date": "2026-12-03",
+      "summary": "시트에 `상품명 | URL | 목표가 | 최저가 | 마지막 확인 | 알림여부`를 적고 **하루 1회** `UrlFetchApp`으로 가격을 뽑아 목표가 이하면 `MailApp`으로 메일 — 소비자 계정 쿼터는 **URL Fetch 20,000회/일 · 메일 100명/일 · 1회 실행 6분**이고, 진짜 리스크는 쿼터가 아니라 **HTML 구조 변경으로 조용히 0원이 되는 파싱**이다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#GoogleAppsScript",
+        "#GoogleSheets",
+        "#가격추적",
+        "#UrlFetchApp",
+        "#크롤링예절"
+      ],
+      "out_degree": 3,
+      "in_degree": 2
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md",
+      "category": "00-threads-automation-inbox",
+      "title": "Aside — 사내 업무를 브라우저 에이전트로 옮긴 5가지 이유",
+      "date": "2026-12-03",
+      "summary": "크롬을 대체하는 **에이전트용 브라우저**(로그인된 사이트를 사람처럼 조작, Vault autofill, 결제·게시·메시지는 확인 대기)로 사내 업무를 옮긴 사례 — 갈아탄 이유는 성능이 아니라 **비개발자가 30분 교육으로 자기 업무를 자동화**하게 된 진입장벽이고, 대가는 **PC가 켜져 있어야 한다**는 것과 **화면 자동화라 UI 변경에 취약**하다는 것이다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#Aside",
+        "#브라우저에이전트",
+        "#업무자동화",
+        "#비개발자",
+        "#권한설계"
+      ],
+      "out_degree": 4,
+      "in_degree": 2
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-03-building-register-api-automation.md",
+      "category": "00-threads-automation-inbox",
+      "title": "건축물대장·등기부등본 자동화 — 무료 공식 API와 \"없는 API\"",
+      "date": "2026-12-03",
+      "summary": "두 서류의 난이도는 완전히 다르다 — **건축물대장은 무료·자동승인 공식 API**(data.go.kr 15134735, 오퍼레이션 10종, 월간 갱신)가 있지만 **등기부등본은 공식 API가 사실상 없고** 열람 700원·발급 1,000원의 유료이며, 민간 \"등기 API\"는 **스크래핑+열람권 대행**이라 약관·개인정보 리스크가 있다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#공공API",
+        "#건축물대장",
+        "#등기부등본",
+        "#data.go.kr",
+        "#부동산",
+        "#개인정보"
+      ],
+      "out_degree": 3,
+      "in_degree": 0
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
+      "category": "00-threads-automation-inbox",
+      "title": "셀프호스트 웹 변경 감지 — changedetection.io",
+      "date": "2026-12-03",
+      "summary": "페이지의 **diff·재입고·가격 변동·PDF 변경**을 감시하는 셀프호스트 도구로, 도커 한 줄이면 뜨고 **무료**(SaaS는 $8.99/월)이며 AI 요약·MCP는 **LLM 키를 넣어야** 동작한다 — 감시 대상이 많아지면 노이즈가 곧 실패이므로 `Trigger on text`로 원하는 문장만 잡아야 유지된다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#changedetection",
+        "#Docker",
+        "#셀프호스트",
+        "#모니터링",
+        "#MCP",
+        "#LLM"
+      ],
+      "out_degree": 3,
+      "in_degree": 3
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-03-excel-bulk-edit-3step.md",
+      "category": "00-threads-automation-inbox",
+      "title": "엑셀 3,000~55,000건을 안전하게 고치기 — \"10건 → 일부 → 전체\"",
+      "date": "2026-12-03",
+      "summary": "3,000~55,000행 수정은 **원본 가격 열 백업 → `=IF(B2=\"\",\"\",ROUND(B2*1.05,-1))` 같은 파생 열 → 10건 → 일부 → 전체 순서로 실행하며 매번 재조회**가 정답이고, 파이썬에서는 `openpyxl`이 **수식을 계산하지 않으며**(`data_only=True`는 Excel이 저장한 캐시만 반환, 그대로 저장하면 수식이 사라짐) \"Univer가 오픈소스니까 XLSX 내보내기도 무료\"는 **부분 사실**이다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#엑셀",
+        "#openpyxl",
+        "#ROUND",
+        "#대량수정",
+        "#검증",
+        "#Univer"
+      ],
+      "out_degree": 3,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
+      "category": "00-threads-automation-inbox",
+      "title": "HyCLI — 웹사이트를 결정론적 CLI·MCP로 바꿔 에이전트에 쥐여주기",
+      "date": "2026-12-03",
+      "summary": "사이트 URL과 의도를 주면 AI 워커 3개가 문서·프런트엔드 번들·네트워크 트래픽을 조사해 **타입 있는 CLI 서브커맨드 + MCP 툴셋**을 만들고, 실행은 명령 1회 = JSON 1개라 AI 브라우저보다 토큰이 적게 든다 — 쓰기는 **기본 차단(`writes: false`)이고 CLI당 1회 승인**이며, \"캡차 신경 안 써도 된다\"는 **작성자 과장**(README는 anti-bot resilience·stealth 전략)이고 **리버싱은 약관 위반 소지**가 있다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#HyCLI",
+        "#MCP",
+        "#브라우저자동화",
+        "#CLI",
+        "#토큰효율",
+        "#오픈소스"
+      ],
+      "out_degree": 4,
+      "in_degree": 3
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "category": "00-threads-automation-inbox",
+      "title": "아침 글감 파이프라인 — RSS 3곳 → 마크다운 한 장 (API 키 0)",
+      "date": "2026-12-03",
+      "summary": "구글 트렌드 한국 급상승 RSS(10건)·구글 뉴스 검색 RSS(감시어별 `when:1d`)를 **파이썬 표준 라이브러리만으로** 받아 마크다운 한 장으로 저장하는 30~60분짜리 파이프라인 — 실측 결과 **User-Agent 헤더가 없으면 1,103바이트 \"Sorry\" 페이지**가 오고, 구글 뉴스 RSS는 **개인·비상업 피드 리더** 용도로만 허용된다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#RSS",
+        "#GoogleTrends",
+        "#GoogleNews",
+        "#파이썬",
+        "#글감",
+        "#실측"
+      ],
+      "out_degree": 3,
+      "in_degree": 3
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md",
+      "category": "00-threads-automation-inbox",
+      "title": "n8n 워크플로를 Claude Code로 만들고 고치기 — n8n MCP",
+      "date": "2026-12-03",
+      "summary": "n8n **2.13.0 이상**에서 Settings > Instance-level MCP를 켜면 Claude Code가 `execute_workflow`로 실행하고 **워크플로 생성·편집**까지 할 수 있다(서버 URL `/mcp-server/http`, Starter €20/월 포함·Community 무료) — 다만 MCP 클라이언트별로 노출 워크플로를 나눌 수 없고, LLM이 만든 HTTP 노드에 비밀값이 평문으로 들어가는 사고가 흔하므로 **생성은 에이전트, 활성화는 사람**이 원칙이다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#n8n",
+        "#MCP",
+        "#ClaudeCode",
+        "#워크플로생성",
+        "#보안"
+      ],
+      "out_degree": 4,
+      "in_degree": 0
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-03-notion-batch-personal-mail.md",
+      "category": "00-threads-automation-inbox",
+      "title": "노션 명단 98명에게 개별 메일 — 루프·플래그로 멱등하게",
+      "date": "2026-12-03",
+      "summary": "행사 안내처럼 **개인별 고유 코드가 들어간 메일**은 BCC가 아니라 **Notion 필터 조회 → Loop(batch 1) → Gmail → 발송 플래그 Update → Wait** 순서로 보내고, Gmail은 **하루 500통·한 통 500명**이 한도이며 대량 발신자는 SPF/DKIM(5,000통 이상은 DMARC·원클릭 수신거부)이 필요하다 — 98명은 한도 안이지만 뉴스레터 규모가 되면 ESP로 가야 한다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#n8n",
+        "#Notion",
+        "#Gmail",
+        "#대량메일",
+        "#멱등"
+      ],
+      "out_degree": 4,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md",
+      "category": "00-threads-automation-inbox",
+      "title": "Playwright가 로그인에서 막힐 때 — 우회가 아니라 세션을 물려받기",
+      "date": "2026-12-03",
+      "summary": "Playwright의 로그인 실패는 **세션 부재**와 **플랫폼 정책**이 섞인 문제라서 우회로 풀 수 없다 — `storageState`(쿠키·localStorage·IndexedDB·passkey)로 **사람이 만든 세션을 저장해 물려주고**, 로그인 화면이 보이면 **즉시 중단·알림**하며, 구글 계열은 Playwright 대신 OAuth/API를 쓴다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#Playwright",
+        "#로그인",
+        "#storageState",
+        "#세션",
+        "#브라우저자동화"
+      ],
+      "out_degree": 4,
+      "in_degree": 2
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "category": "00-threads-automation-inbox",
+      "title": "조용히 비는 큐 — 자동화가 실패를 말하지 않을 때",
+      "date": "2026-12-03",
+      "summary": "자동화는 만드는 순간이 아니라 **돌리는 동안** 무너지고, 파이프라인은 **0건 수집·빈 승인 큐도 \"성공\"으로 끝나기 때문에** 오류 없이 조용히 비어 버린다 — dead man's switch(마지막 성공 시각 ping) + **입구/출구 건수 대조** + **산출물 1건 실제로 열기**의 3중 계측이 답이고, 같은 방법 2회 실패는 멈추고 사람에게 한 줄 보낸다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#모니터링",
+        "#deadmanswitch",
+        "#Healthchecks",
+        "#검증",
+        "#게이트"
+      ],
+      "out_degree": 3,
+      "in_degree": 9
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
+      "category": "00-threads-automation-inbox",
+      "title": "Make + Threads 공식 API로 자동 발행 — 권한과 2단계 게시",
+      "date": "2026-12-03",
+      "summary": "쓰레드 자동 발행에서 실제로 막는 것은 Make 사용법이 아니라 **Meta 앱 심사(`threads_content_publish` 고급 액세스)와 토큰 수명**이고, 게시는 **컨테이너 생성 → 30초 대기 → publish** 2단계이며, 텍스트 500자·24시간 250건이라는 한도가 있다 — 개인 테스터 계정이면 심사 없이 시작할 수 있다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#ThreadsAPI",
+        "#Meta",
+        "#Make",
+        "#SNS발행",
+        "#콘텐츠"
+      ],
+      "out_degree": 4,
+      "in_degree": 3
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "category": "00-threads-automation-inbox",
+      "title": "쓰레드 자동화 인덱스 — 콘텐츠·발행·수집 8건 + AI·브라우저·업무 8건 (2026-12-03)",
+      "date": "2026-12-03",
+      "summary": "쓰레드에서 실제로 돌아가는 자동화 **16건**을 4섹션 문서로 정리했고, 관통하는 결론은 **\"소스는 RSS·공식 API로 통일하고, 발행은 공식 API가 있는 곳만, 병목은 생성이 아니라 검수·권한이며, 실패는 오류가 아니라 0건으로 온다\"** — 8건은 콘텐츠·발행·수집, 8건은 AI·MCP·브라우저·업무 자동화다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#리서치",
+        "#인덱스",
+        "#n8n",
+        "#Make",
+        "#MCP",
+        "#브라우저자동화",
+        "#검증"
+      ],
+      "out_degree": 10,
+      "in_degree": 0
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
+      "category": "00-threads-automation-inbox",
+      "title": "쓰레드 글을 매일 아침 메일로 — RSS.app + n8n 6노드",
+      "date": "2026-12-03",
+      "summary": "쓰레드에는 RSS가 없어서 **RSS.app(제3자 스크래퍼, Basic $8.32/월)로 피드를 만들고 n8n 6노드(Schedule → RSS → Edit Fields → Limit → Code → Gmail)로 하루 3건을 한 통에 묶는** 구성 — 실패 지점은 노드가 아니라 **60분 갱신 주기와 피드 중단**이다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#n8n",
+        "#RSS",
+        "#Gmail",
+        "#뉴스레터",
+        "#ThreadsAPI"
+      ],
+      "out_degree": 4,
+      "in_degree": 3
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-03-worklog-mail-calendar-commit.md",
+      "category": "00-threads-automation-inbox",
+      "title": "퇴근 일지 자동 작성 — 메일·일정·커밋을 하루 한 장으로",
+      "date": "2026-12-03",
+      "summary": "매일 19시에 **Gmail(보낸 메일) · Calendar(확정 일정) · GitHub(지정 저장소 커밋)** 를 Merge로 합쳐 항목당 120자 요약을 만들고 시트에 `Date | Source | Summary`로 쌓는 7노드 구성 — \"설치 15분\"은 **자격증명이 이미 있는 사람 기준**이고, 실제 함정은 **Merge 입력 개수·시트 생성 로직·n8n 실행 시간 상한**이다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#n8n",
+        "#Gmail",
+        "#GoogleCalendar",
+        "#GitHub",
+        "#GoogleSheets",
+        "#LLM"
+      ],
+      "out_degree": 4,
+      "in_degree": 0
+    },
+    {
       "id": "00-threads-inbox/2026-12-02-agent-browser-cli.md",
       "category": "00-threads-inbox",
       "title": "Vercel agent-browser — 스크린샷 대신 ref 텍스트, 'CLI + 버전 정합 스킬'의 브라우저판",
@@ -60,7 +374,7 @@
         "#Threads"
       ],
       "out_degree": 4,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "00-threads-inbox/2026-12-02-agent-code-review-capacity.md",
@@ -186,7 +500,7 @@
         "#Threads"
       ],
       "out_degree": 5,
-      "in_degree": 5
+      "in_degree": 6
     },
     {
       "id": "00-threads-inbox/2026-12-02-agent-verification-layer.md",
@@ -208,7 +522,7 @@
         "#Threads"
       ],
       "out_degree": 4,
-      "in_degree": 7
+      "in_degree": 8
     },
     {
       "id": "00-threads-inbox/2026-12-02-agentproof-task-contract.md",
@@ -251,7 +565,7 @@
         "#Threads"
       ],
       "out_degree": 4,
-      "in_degree": 3
+      "in_degree": 6
     },
     {
       "id": "00-threads-inbox/2026-12-02-claude-code-mcp-tasks.md",
@@ -481,7 +795,7 @@
         "#Threads"
       ],
       "out_degree": 3,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "00-threads-inbox/2026-12-02-serverbench-agent-eval.md",
@@ -541,7 +855,7 @@
         "#인덱스"
       ],
       "out_degree": 9,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "00-threads-inbox/2026-12-02-uber-mcp-gateway.md",
@@ -668,7 +982,7 @@
         "#디스코드"
       ],
       "out_degree": 2,
-      "in_degree": 1
+      "in_degree": 3
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
@@ -812,7 +1126,7 @@
         "#MCP"
       ],
       "out_degree": 8,
-      "in_degree": 13
+      "in_degree": 15
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
@@ -943,7 +1257,7 @@
         "#로컬모델"
       ],
       "out_degree": 7,
-      "in_degree": 3
+      "in_degree": 6
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-11-claude-code-modes.md",
@@ -1033,7 +1347,7 @@
         "#한계"
       ],
       "out_degree": 1,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-25-hyperframes-mcp.md",
@@ -1107,7 +1421,7 @@
         "#토큰절약"
       ],
       "out_degree": 1,
-      "in_degree": 8
+      "in_degree": 9
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-29-claude-duet.md",
@@ -1257,7 +1571,7 @@
         "#campo"
       ],
       "out_degree": 5,
-      "in_degree": 5
+      "in_degree": 7
     },
     {
       "id": "03-models-and-apis/2026-11-29-free-llm-compare.md",
@@ -1349,7 +1663,7 @@
         "#파이프라인"
       ],
       "out_degree": 1,
-      "in_degree": 9
+      "in_degree": 13
     },
     {
       "id": "04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md",
@@ -1418,7 +1732,7 @@
         "#위성지도"
       ],
       "out_degree": 0,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "05-infra-and-device/2026-11-26-cloudflare-pages-upload.md",
@@ -1433,7 +1747,7 @@
         "#Pages"
       ],
       "out_degree": 1,
-      "in_degree": 0
+      "in_degree": 2
     },
     {
       "id": "05-infra-and-device/2026-11-26-github-device-auth.md",
@@ -1463,7 +1777,7 @@
         "#Trina"
       ],
       "out_degree": 1,
-      "in_degree": 1
+      "in_degree": 3
     },
     {
       "id": "05-infra-and-device/2026-11-28-mac-mini.md",
@@ -1478,7 +1792,7 @@
         "#자동화"
       ],
       "out_degree": 1,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "05-infra-and-device/2026-11-28-oracle-signup-card.md",
@@ -1606,7 +1920,7 @@
         "#토스"
       ],
       "out_degree": 1,
-      "in_degree": 2
+      "in_degree": 6
     },
     {
       "id": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",
@@ -1664,6 +1978,482 @@
     }
   ],
   "edges": [
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "같은 Meta 그래프 API — media 컨테이너 → publish 2단계, 공개 URL 미디어"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md",
+      "target": "00-threads-inbox/2026-12-02-automation-bottleneck-review-queue.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "게시 승인 상태를 사람이 바꾸는 1단계 — 자동 게시의 안전장치"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md",
+      "target": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "type": "depends_on",
+      "weight": 0.7,
+      "note": "제작 파이프라인의 산출물이 콘텐츠 큐로 들어오는 상류"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md",
+      "target": "05-infra-and-device/2026-11-26-cloudflare-pages-upload.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "이미지·영상은 공개 서버 URL이어야 인스타가 가져간다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "target": "00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "Aside 루틴도 '켜진 PC'가 전제 — 같은 상시 가동 조건을 공유"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "세션은 프로세스에 묶인다 — 마지막 성공 시각을 감시하지 않으면 조용히 멈춘다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "target": "01-agents-and-orchestration/2026-11-29-aside-discord-remote.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "밖에서 폰·디스코드로 조종하는 기존 정리와 실행 위치 관점"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "target": "05-infra-and-device/2026-11-28-mac-mini.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "상시 가동할 하드웨어 선택 — 맥미니 vs 오라클 서버"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-apps-script-price-watch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "가격만 필요하면 시트+스크립트, 페이지의 무엇이든 바뀌면 변경 감지 도구"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-apps-script-price-watch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-excel-bulk-edit-3step.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 스프레드시트 자동화 계열 — 쓰기 전 백업·단계별 재조회 원칙을 공유"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-apps-script-price-watch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "파싱 실패는 예외 없이 '0원'이 된다 — 0건·추출 실패를 따로 알린다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md",
+      "target": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "루틴·원격 실행은 'Aside가 켜진 PC'가 살아 있어야 한다 — 상시 PC가 전제"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md",
+      "target": "01-agents-and-orchestration/2026-11-29-aside-discord-remote.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Aside를 원격·채널로 조종하는 기존 정리"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md",
+      "target": "02-claude-code-and-mcp/2026-11-20-claude-desktop-computer-use.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "브라우저 계층 vs OS(컴퓨터 유즈) 계층 — Aside는 브라우저만 다룬다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "개발자 도구로 같은 일을 하는 경로와 비교"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-building-register-api-automation.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "guards",
+      "weight": 0.7,
+      "note": "월간 갱신 데이터라 '최신'으로 오인하면 조용한 실패 — 확인 시점·출처를 남긴다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-building-register-api-automation.md",
+      "target": "05-infra-and-device/2026-11-16-vworld-ngii-api.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 국내 공공 API 사용 패턴 — 키 발급·시군구/법정동 코드·응답 파싱"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-building-register-api-automation.md",
+      "target": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "공공·민간 서비스의 자동화 금지 약관 — 수집 대상이 아니라 '내가 뗀 문서'를 다루는 구조"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
+      "target": "00-threads-automation-inbox/2026-12-03-apps-script-price-watch.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "직접 파싱 vs 전용 변경 감지 — 유지보수 부담이 다르다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
+      "target": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "도커가 이미 도는 서버(오라클 A1)에 컨테이너 하나로 얹는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
+      "target": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "크롤러인 이상 차단·약관 경계가 적용된다 — 대상 사이트 정책 확인"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-excel-bulk-edit-3step.md",
+      "target": "00-threads-automation-inbox/2026-12-03-apps-script-price-watch.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 스프레드시트 자동화 — 읽기·쓰기의 안전 규칙을 공유"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-excel-bulk-edit-3step.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "단계별 재조회·입출구 대조가 없으면 '고쳤다'는 로그만 남고 값은 틀린다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-excel-bulk-edit-3step.md",
+      "target": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "CSV/엑셀 입출력이 있는 파이프라인 — 쓰기 전 백업·재조회를 공통 함수로"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
+      "target": "00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "로그인 세션을 에이전트에 넘기는 두 가지 방식(세션 파일 vs 로컬 vault)"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
+      "target": "00-threads-inbox/2026-12-02-agent-browser-cli.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 '브라우저 대신 CLI' 계열 — agent-browser는 범용 CLI, HyCLI는 사이트별 생성기"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
+      "target": "02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "Code Mode는 툴 표면 축소, HyCLI는 사이트를 리버싱해 툴을 새로 만든다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
+      "target": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "리버싱·자동화가 대상 사이트 약관에서 금지되는 경우 — 도구가 허용을 만들지 않는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "0건 수집·조용한 차단(UA 없음)은 실패로 처리해야 한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 'RSS를 긁어 한 통/한 장으로' 패턴 — 소스와 출력만 다르다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "target": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "글감 → 쇼츠·카드로 이어지는 콘텐츠 상류"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md",
+      "target": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "둘 다 '에이전트가 도구를 만드는' MCP 표면 — 만든 뒤 사람이 읽는 절차가 필요"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md",
+      "target": "00-threads-inbox/2026-12-02-agent-runtime-harness-sandbox.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "두뇌(에이전트)와 손(n8n) 분리 — MCP로 워크플로를 고칠 수 있다는 것은 권한을 준다는 뜻"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md",
+      "target": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "type": "depends_on",
+      "weight": 0.7,
+      "note": "n8n을 실행 엔진으로 두는 전제"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md",
+      "target": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "인스턴스 레벨 MCP를 켜려면 도커로 도는 n8n 인스턴스가 먼저 있다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-notion-batch-personal-mail.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "실패한 행의 플래그를 되돌리고, 같은 방법 2회 실패 시 정지"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-notion-batch-personal-mail.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "같은 '명단 → 개인화 발송'을 SNS 게시로 하는 경우와 비교"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-notion-batch-personal-mail.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 Gmail 발송 계열 — 다이제스트는 1통, 여기는 1인 1통"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-notion-batch-personal-mail.md",
+      "target": "00-threads-inbox/2026-12-02-sales-cs-human-touch.md",
+      "type": "guards",
+      "weight": 0.7,
+      "note": "고객에게 나가는 문장 — 자동화해도 '누가 보냈는가'와 수신거부가 문제된다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md",
+      "target": "00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "브라우저 계층 자동화의 다른 접근 — 세션을 물려받는 원리는 같다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md",
+      "target": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "세션을 로컬 vault로 넘기는 방식(HyCLI)과 세션 파일 방식의 비교 지점"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "'내 크롬 vs 격리 headless' 어디에 붙일지 정한 뒤의 실패 지점 — 세션 이전·만료"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md",
+      "target": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "로그인 뒤 자동 조회·조작은 플랫폼 약관 경계 — 읽기와 쓰기를 분리해 판단"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "0건 수집을 성공으로 끝내지 않는 실제 사례(UA 차단)"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-inbox/2026-12-02-agent-verification-layer.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "만든 자와 검사한 자를 나누는 검증 계층 — 여기는 '검사할 것이 왔는가'를 감시"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-inbox/2026-12-02-automation-bottleneck-review-queue.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "병목이 승인 대기인지 앞단 실패인지 구분하는 진단"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
+      "target": "00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "같은 Meta 그래프 API 계열 — 컨테이너 생성 → publish 2단계 구조가 동일"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
+      "target": "00-threads-inbox/2026-12-02-automation-bottleneck-review-queue.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "자동 발행의 병목은 생성이 아니라 사람 검수 — 승인 상태일 때만 발행"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
+      "target": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "쇼츠 산출물(제목·설명·썸네일)을 쓰레드 카드로 발행하는 하류 단계"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
+      "target": "05-infra-and-device/2026-11-26-cloudflare-pages-upload.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "미디어는 공개 URL이어야 한다 — 썸네일을 공개 호스팅에 올리는 선행 작업"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "'폰으로 다 된다'의 전제 — 실행 위치 구분"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "수집·모니터링 갈래의 정본"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "브라우저 계층 갈래의 정본 — 화면 자동화를 명령으로"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "API 키 없이 수집하는 최소 구성(실측 포함)"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-03-notion-batch-personal-mail.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "명단 → 개인화 발송 갈래의 정본"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "브라우저 자동화가 실제로 멈추는 지점(로그인·세션)"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "16건을 관통하는 마지막 결론 — 실패를 말하게 만드는 계측"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "발행 갈래의 정본(쓰레드 공식 API)"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "target": "00-threads-inbox/2026-12-02-threads-research-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "앞선 25문서 리서치 인덱스 — 에이전트 구조 쪽, 여기는 실행·발행 쪽"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "16건을 로드맵 Phase 중 어디에 붙이는지 정하는 순서표"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
+      "target": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "RSS가 없는 페이지는 변경 감지 도구가 대안"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
+      "target": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "같은 RSS 수집 구조 — 쓰레드 대신 트렌드·뉴스 피드로 바꾼 아침 파이프라인"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "피드가 조용히 끊기는 실패 — Error Trigger·마지막 성공 시각 감시"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
+      "target": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "n8n을 개인 비서 실행 엔진으로 쓰는 관점"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-worklog-mail-calendar-commit.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "매일 도는 작업이 조용히 멈추지 않게 마지막 성공 시각을 감시"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-worklog-mail-calendar-commit.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 n8n 6~8노드 패턴 — 소스만 메일·일정·커밋으로 바뀐다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-worklog-mail-calendar-commit.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "에이전트가 무엇을 했는지 남기는 계측 — Phase 0의 실행 증거"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-worklog-mail-calendar-commit.md",
+      "target": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "n8n을 개인 기록·비서 계층의 실행 엔진으로 쓰는 관점"
+    },
     {
       "source": "00-threads-inbox/2026-12-02-agent-browser-cli.md",
       "target": "00-threads-inbox/2026-12-02-agent-runtime-harness-sandbox.md",
@@ -3340,6 +4130,258 @@
   ],
   "backlinks": [
     {
+      "source": "00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "같은 Meta 그래프 API 계열 — 컨테이너 생성 → publish 2단계 구조가 동일"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "target": "00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "루틴·원격 실행은 'Aside가 켜진 PC'가 살아 있어야 한다 — 상시 PC가 전제"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "'폰으로 다 된다'의 전제 — 실행 위치 구분"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-apps-script-price-watch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "직접 파싱 vs 전용 변경 감지 — 유지보수 부담이 다르다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-apps-script-price-watch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-excel-bulk-edit-3step.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 스프레드시트 자동화 — 읽기·쓰기의 안전 규칙을 공유"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md",
+      "target": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "Aside 루틴도 '켜진 PC'가 전제 — 같은 상시 가동 조건을 공유"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md",
+      "target": "00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "브라우저 계층 자동화의 다른 접근 — 세션을 물려받는 원리는 같다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
+      "target": "00-threads-automation-inbox/2026-12-03-apps-script-price-watch.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "가격만 필요하면 시트+스크립트, 페이지의 무엇이든 바뀌면 변경 감지 도구"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "수집·모니터링 갈래의 정본"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "RSS가 없는 페이지는 변경 감지 도구가 대안"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-excel-bulk-edit-3step.md",
+      "target": "00-threads-automation-inbox/2026-12-03-apps-script-price-watch.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 스프레드시트 자동화 계열 — 쓰기 전 백업·단계별 재조회 원칙을 공유"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
+      "target": "00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "둘 다 '에이전트가 도구를 만드는' MCP 표면 — 만든 뒤 사람이 읽는 절차가 필요"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
+      "target": "00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "세션을 로컬 vault로 넘기는 방식(HyCLI)과 세션 파일 방식의 비교 지점"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "브라우저 계층 갈래의 정본 — 화면 자동화를 명령으로"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "0건 수집을 성공으로 끝내지 않는 실제 사례(UA 차단)"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "API 키 없이 수집하는 최소 구성(실측 포함)"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "같은 RSS 수집 구조 — 쓰레드 대신 트렌드·뉴스 피드로 바꾼 아침 파이프라인"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-notion-batch-personal-mail.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "명단 → 개인화 발송 갈래의 정본"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md",
+      "target": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "로그인 세션을 에이전트에 넘기는 두 가지 방식(세션 파일 vs 로컬 vault)"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "브라우저 자동화가 실제로 멈추는 지점(로그인·세션)"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "세션은 프로세스에 묶인다 — 마지막 성공 시각을 감시하지 않으면 조용히 멈춘다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-apps-script-price-watch.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "파싱 실패는 예외 없이 '0원'이 된다 — 0건·추출 실패를 따로 알린다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-building-register-api-automation.md",
+      "type": "guards",
+      "weight": 0.7,
+      "note": "월간 갱신 데이터라 '최신'으로 오인하면 조용한 실패 — 확인 시점·출처를 남긴다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-excel-bulk-edit-3step.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "단계별 재조회·입출구 대조가 없으면 '고쳤다'는 로그만 남고 값은 틀린다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "0건 수집·조용한 차단(UA 없음)은 실패로 처리해야 한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-notion-batch-personal-mail.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "실패한 행의 플래그를 되돌리고, 같은 방법 2회 실패 시 정지"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "16건을 관통하는 마지막 결론 — 실패를 말하게 만드는 계측"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "피드가 조용히 끊기는 실패 — Error Trigger·마지막 성공 시각 감시"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-worklog-mail-calendar-commit.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "매일 도는 작업이 조용히 멈추지 않게 마지막 성공 시각을 감시"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
+      "target": "00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "같은 Meta 그래프 API — media 컨테이너 → publish 2단계, 공개 URL 미디어"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
+      "target": "00-threads-automation-inbox/2026-12-03-notion-batch-personal-mail.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "같은 '명단 → 개인화 발송'을 SNS 게시로 하는 경우와 비교"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "발행 갈래의 정본(쓰레드 공식 API)"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
+      "target": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 'RSS를 긁어 한 통/한 장으로' 패턴 — 소스와 출력만 다르다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
+      "target": "00-threads-automation-inbox/2026-12-03-notion-batch-personal-mail.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 Gmail 발송 계열 — 다이제스트는 1통, 여기는 1인 1통"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
+      "target": "00-threads-automation-inbox/2026-12-03-worklog-mail-calendar-commit.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 n8n 6~8노드 패턴 — 소스만 메일·일정·커밋으로 바뀐다"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-agent-browser-cli.md",
+      "target": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 '브라우저 대신 CLI' 계열 — agent-browser는 범용 CLI, HyCLI는 사이트별 생성기"
+    },
+    {
       "source": "00-threads-inbox/2026-12-02-agent-code-review-capacity.md",
       "target": "00-threads-inbox/2026-12-02-agentproof-task-contract.md",
       "type": "synergy",
@@ -3425,6 +4467,13 @@
     },
     {
       "source": "00-threads-inbox/2026-12-02-agent-runtime-harness-sandbox.md",
+      "target": "00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "두뇌(에이전트)와 손(n8n) 분리 — MCP로 워크플로를 고칠 수 있다는 것은 권한을 준다는 뜻"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-agent-runtime-harness-sandbox.md",
       "target": "00-threads-inbox/2026-12-02-agent-browser-cli.md",
       "type": "synergy",
       "weight": 0.6,
@@ -3457,6 +4506,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "④ 실행 계층 상세"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-agent-verification-layer.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "만든 자와 검사한 자를 나누는 검증 계층 — 여기는 '검사할 것이 왔는가'를 감시"
     },
     {
       "source": "00-threads-inbox/2026-12-02-agent-verification-layer.md",
@@ -3520,6 +4576,27 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "'증거 없으면 done 없다' — 작업 계약·위험등급의 실행 형식"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-automation-bottleneck-review-queue.md",
+      "target": "00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "게시 승인 상태를 사람이 바꾸는 1단계 — 자동 게시의 안전장치"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-automation-bottleneck-review-queue.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "병목이 승인 대기인지 앞단 실패인지 구분하는 진단"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-automation-bottleneck-review-queue.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "자동 발행의 병목은 생성이 아니라 사람 검수 — 승인 상태일 때만 발행"
     },
     {
       "source": "00-threads-inbox/2026-12-02-automation-bottleneck-review-queue.md",
@@ -3613,11 +4690,25 @@
       "note": "여러 에이전트를 실제로 굴릴 때의 토폴로지·재개·프로토콜"
     },
     {
+      "source": "00-threads-inbox/2026-12-02-sales-cs-human-touch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-notion-batch-personal-mail.md",
+      "type": "guards",
+      "weight": 0.7,
+      "note": "고객에게 나가는 문장 — 자동화해도 '누가 보냈는가'와 수신거부가 문제된다"
+    },
+    {
       "source": "00-threads-inbox/2026-12-02-serverbench-agent-eval.md",
       "target": "00-threads-inbox/2026-12-02-agent-code-review-capacity.md",
       "type": "synergy",
       "weight": 0.7,
       "note": "'무엇을 한 단위로 채점하나'를 사람 리뷰 단위와 맞춘다"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-threads-research-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "앞선 25문서 리서치 인덱스 — 에이전트 구조 쪽, 여기는 실행·발행 쪽"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-27-openjarvis.md",
@@ -3653,6 +4744,20 @@
       "type": "alternative",
       "weight": 0.3,
       "note": "옵시디언 볼트를 그리는 관제 시각화 vs 서브에이전트 상태 뷰어"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-aside-discord-remote.md",
+      "target": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "밖에서 폰·디스코드로 조종하는 기존 정리와 실행 위치 관점"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-aside-discord-remote.md",
+      "target": "00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Aside를 원격·채널로 조종하는 기존 정리"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-29-aside-discord-remote.md",
@@ -4062,6 +5167,20 @@
     },
     {
       "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "16건을 로드맵 Phase 중 어디에 붙이는지 정하는 순서표"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "00-threads-automation-inbox/2026-12-03-worklog-mail-calendar-commit.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "에이전트가 무엇을 했는지 남기는 계측 — Phase 0의 실행 증거"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
       "target": "00-threads-inbox/2026-12-02-agent-instruction-layer.md",
       "type": "depends_on",
       "weight": 0.9,
@@ -4328,6 +5447,27 @@
     },
     {
       "source": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "target": "00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md",
+      "type": "depends_on",
+      "weight": 0.7,
+      "note": "n8n을 실행 엔진으로 두는 전제"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "n8n을 개인 비서 실행 엔진으로 쓰는 관점"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
+      "target": "00-threads-automation-inbox/2026-12-03-worklog-mail-calendar-commit.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "n8n을 개인 기록·비서 계층의 실행 엔진으로 쓰는 관점"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
       "target": "00-threads-inbox/2026-12-02-agent-governance-registry.md",
       "type": "synergy",
       "weight": 0.8,
@@ -4395,6 +5535,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "원샷 `claude -p`는 태스크를 받지 못한다 — 비대화형 실행 형태와 직접 맞물림"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-20-claude-desktop-computer-use.md",
+      "target": "00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "브라우저 계층 vs OS(컴퓨터 유즈) 계층 — Aside는 브라우저만 다룬다"
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-20-claude-desktop-computer-use.md",
@@ -4493,6 +5640,13 @@
       "type": "alternative",
       "weight": 0.4,
       "note": "같은 '클로드 코드에 붙이는 도구'를 Mod/마켓플레이스 쪽에서 고른 목록"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md",
+      "target": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "Code Mode는 툴 표면 축소, HyCLI는 사이트를 리버싱해 툴을 새로 만든다"
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md",
@@ -4626,6 +5780,20 @@
       "type": "alternative",
       "weight": 0.6,
       "note": "내 로그인 크롬에 붙는 두 방식(CDP 자동 연결) — 보안 경계가 정반대"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "target": "00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "개발자 도구로 같은 일을 하는 경로와 비교"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "target": "00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "'내 크롬 vs 격리 headless' 어디에 붙일지 정한 뒤의 실패 지점 — 세션 이전·만료"
     },
     {
       "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
@@ -4769,6 +5937,34 @@
     },
     {
       "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "target": "00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md",
+      "type": "depends_on",
+      "weight": 0.7,
+      "note": "제작 파이프라인의 산출물이 콘텐츠 큐로 들어오는 상류"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "target": "00-threads-automation-inbox/2026-12-03-excel-bulk-edit-3step.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "CSV/엑셀 입출력이 있는 파이프라인 — 쓰기 전 백업·재조회를 공통 함수로"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "target": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "글감 → 쇼츠·카드로 이어지는 콘텐츠 상류"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "쇼츠 산출물(제목·설명·썸네일)을 쓰레드 카드로 발행하는 하류 단계"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
       "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
       "type": "synergy",
       "weight": 0.7,
@@ -4866,11 +6062,53 @@
       "note": "'고객이 어떻게 느끼는가'를 게이트로 만드는 같은 발상 — 판촉 콘텐츠 검수와 문장 경계"
     },
     {
+      "source": "05-infra-and-device/2026-11-16-vworld-ngii-api.md",
+      "target": "00-threads-automation-inbox/2026-12-03-building-register-api-automation.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 국내 공공 API 사용 패턴 — 키 발급·시군구/법정동 코드·응답 파싱"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-26-cloudflare-pages-upload.md",
+      "target": "00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "이미지·영상은 공개 서버 URL이어야 인스타가 가져간다"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-26-cloudflare-pages-upload.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "미디어는 공개 URL이어야 한다 — 썸네일을 공개 호스팅에 올리는 선행 작업"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",
+      "target": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "도커가 이미 도는 서버(오라클 A1)에 컨테이너 하나로 얹는다"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",
+      "target": "00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "인스턴스 레벨 MCP를 켜려면 도커로 도는 n8n 인스턴스가 먼저 있다"
+    },
+    {
       "source": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",
       "target": "05-infra-and-device/2026-11-26-cloudflare-pages-upload.md",
       "type": "alternative",
       "weight": 0.3,
       "note": "정적 호스팅 vs 서버·도커 — 배포 경로 두 갈래"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-28-mac-mini.md",
+      "target": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "상시 가동할 하드웨어 선택 — 맥미니 vs 오라클 서버"
     },
     {
       "source": "05-infra-and-device/2026-11-28-mac-mini.md",
@@ -4976,6 +6214,34 @@
       "type": "synergy",
       "weight": 0.5,
       "note": "같은 구글 계정 계열의 쿼터·과금 변화를 함께 볼 때"
+    },
+    {
+      "source": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
+      "target": "00-threads-automation-inbox/2026-12-03-building-register-api-automation.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "공공·민간 서비스의 자동화 금지 약관 — 수집 대상이 아니라 '내가 뗀 문서'를 다루는 구조"
+    },
+    {
+      "source": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
+      "target": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "크롤러인 이상 차단·약관 경계가 적용된다 — 대상 사이트 정책 확인"
+    },
+    {
+      "source": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
+      "target": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "리버싱·자동화가 대상 사이트 약관에서 금지되는 경우 — 도구가 허용을 만들지 않는다"
+    },
+    {
+      "source": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
+      "target": "00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "로그인 뒤 자동 조회·조작은 플랫폼 약관 경계 — 읽기와 쓰기를 분리해 판단"
     },
     {
       "source": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",

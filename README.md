@@ -1,6 +1,6 @@
 # 기술 아카이브 (tech-archive)
 
-스레드·레딧·인스타·커뮤니티에서 가져온 **AI·에이전트·자동화·인프라 기술 질문**과 그때의 조사·설계를 원본 캡처와 함께 정리한 개인 아카이브입니다. 날짜는 질문한 날(2026-11-11 ~ 2026-12-02) 기준입니다.
+스레드·레딧·인스타·커뮤니티에서 가져온 **AI·에이전트·자동화·인프라 기술 질문**과 그때의 조사·설계를 원본 캡처와 함께 정리한 개인 아카이브입니다. 날짜는 질문한 날(2026-11-11 ~ 2026-12-03) 기준입니다.
 
 **이 저장소는 "정답 문서"가 아니라 "그때 확인한 사실 + 내 환경에 붙이는 설계" 기록입니다.** 가격·한도·버전·정책은 문서의 `**날짜**` 시점 값이므로, 실제로 실행하기 전에는 각 문서 `## 참고 링크`의 원본에서 다시 확인하세요.
 
@@ -58,11 +58,41 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | 2026-12-02 | [deterministic-gating-sandbox](00-threads-inbox/2026-12-02-deterministic-gating-sandbox.md) | 결정론적 게이팅 — 훅 5종·`onFailure:"block"`·2.1.321 권한 누수·Code Mode | `01-agents-and-orchestration/` |
 | 2026-12-02 | [multi-agent-orchestration-topology](00-threads-inbox/2026-12-02-multi-agent-orchestration-topology.md) | 오케스트레이션 — handoff/subagent/workflow, 재개·멱등, A2A 보류, worktree+PR | `01-agents-and-orchestration/` |
 
+## 00-threads-automation-inbox (검수 대기)
+
+2026-12-03에 정리한 **쓰레드 자동화 사례 16건**을 개별 문서로 둔 **검수 대기 폴더**입니다 — ① 콘텐츠·SNS·뉴스레터·수집/모니터링·노코드(8건) ② AI·MCP·CLI·브라우저/업무 자동화(8건) + 인덱스. 4섹션 + `relations` + 2줄 메타데이터 형식을 따르고 `build_graph.py` 검증을 통과하지만 아직 카테고리로 옮기지 않았습니다.
+
+- **먼저 볼 문서**: [쓰레드 자동화 인덱스](00-threads-automation-inbox/2026-12-03-threads-automation-overview.md) — 16건 비교표·교차 결론 7문장·4주 적용 순서·원자료가 엇갈리는 지점·남은 미확인 3개
+- **원자료**(저장소 밖 작업 폴더): `downloads/threads_auto_1.md`(콘텐츠·발행·수집 8건) · `downloads/threads_auto_2.md`(AI·브라우저·업무 8건, 엔드포인트 실측 포함)
+- **관통 결론**: 소스는 RSS·공식 API로 통일 · 발행은 공식 API가 있는 곳만 · 개인 Gmail은 발행기가 아니다 · 노코드 비용은 호출 수 · 모니터링은 전용 도구 · 브라우저 자동화는 세션에서 멈춘다 · **실패는 오류가 아니라 0건으로 온다**
+
+| 날짜 | 문서 | 한 줄 요약 | 이동 후보 |
+|---|---|---|---|
+| 2026-12-03 | [threads-automation-overview](00-threads-automation-inbox/2026-12-03-threads-automation-overview.md) | 16건 인덱스 — 비교표·교차 결론·4주 순서·미확인 목록 | `01-agents-and-orchestration/` |
+| 2026-12-03 | [threads-rss-mail-digest](00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md) | RSS.app($8.32/월)+n8n 6노드 — 쓰레드→아침 메일 3건, 60분 갱신·피드 중단이 실패 지점 | `01-agents-and-orchestration/` |
+| 2026-12-03 | [threads-api-make-publish](00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md) | Threads API 2단계 게시 — 500자·24h 250건·앱 심사·장기 토큰 | `02-claude-code-and-mcp/` |
+| 2026-12-03 | [worklog-mail-calendar-commit](00-threads-automation-inbox/2026-12-03-worklog-mail-calendar-commit.md) | 메일·일정·커밋→시트 일지 — Merge Append·0건 처리·LLM 마스킹 | `01-agents-and-orchestration/` |
+| 2026-12-03 | [notion-batch-personal-mail](00-threads-automation-inbox/2026-12-03-notion-batch-personal-mail.md) | 노션 98명 개별 메일 — Loop batch 1·발송 플래그·Gmail 500통 한도 | `01-agents-and-orchestration/` |
+| 2026-12-03 | [airtable-instagram-publish](00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md) | Airtable 콘텐츠 큐→인스타 — JPEG만·24h 100건·professional 계정 | `04-video-and-content-ai/` |
+| 2026-12-03 | [apps-script-price-watch](00-threads-automation-inbox/2026-12-03-apps-script-price-watch.md) | 시트+Apps Script 가격 추적 — URL Fetch 2만/일·파싱 실패가 진짜 리스크 | `06-tools-and-ui/` |
+| 2026-12-03 | [changedetection-selfhost](00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md) | changedetection.io — 도커 1줄·0원, AI 요약은 LLM 키 필요 | `05-infra-and-device/` |
+| 2026-12-03 | [n8n-mcp-claude-code](00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md) | n8n MCP+Claude Code — 2.13.0+·워크플로 생성, 활성화는 사람 | `02-claude-code-and-mcp/` |
+| 2026-12-03 | [hycli-deterministic-cli-mcp](00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md) | HyCLI — 사이트를 CLI·MCP로 생성, 쓰기 기본 차단·1회 승인 | `02-claude-code-and-mcp/` |
+| 2026-12-03 | [aside-browser-agent-adoption](00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md) | Aside — 비개발자 30분 교육이 핵심, 대가는 켜진 PC·UI 취약 | `01-agents-and-orchestration/` |
+| 2026-12-03 | [playwright-login-session-handoff](00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md) | Playwright 로그인 — storageState로 세션 물려받기, 로그인 화면이면 중단 | `02-claude-code-and-mcp/` |
+| 2026-12-03 | [morning-topic-rss-pipeline](00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md) | 아침 글감 RSS 3곳→마크다운 1장 — UA 없으면 차단(실측) | `04-video-and-content-ai/` |
+| 2026-12-03 | [building-register-api-automation](00-threads-automation-inbox/2026-12-03-building-register-api-automation.md) | 건축물대장 무료 API vs 등기부등본 '없는 API' — 비용·약관·개인정보 | `06-tools-and-ui/` |
+| 2026-12-03 | [always-on-pc-remote-control](00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md) | 클라우드 세션 vs Remote Control vs 예약 vs 채널 — 실행 위치 구분 | `05-infra-and-device/` |
+| 2026-12-03 | [excel-bulk-edit-3step](00-threads-automation-inbox/2026-12-03-excel-bulk-edit-3step.md) | 엑셀 대량 수정 — 10건→일부→전체·백업 열, openpyxl 함정 | `06-tools-and-ui/` |
+| 2026-12-03 | [silent-queue-deadmans-switch](00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md) | 조용히 비는 큐 — ping·입출구 건수·실물 확인 3중 계측 | `01-agents-and-orchestration/` |
+
 ## 상황별 인덱스 (When to Read Matrix)
 
 | 지금 하려는 일 | 먼저 읽을 문서 |
 |---|---|
 | **Threads에서 사람들이 에이전트를 실제로 쓰는 방식**을 한 번에 훑기(4계층·하네스·오케스트레이션·MCP 도구·실무 병목) | [threads-research-overview](00-threads-inbox/2026-12-02-threads-research-overview.md) → [agent-instruction-layer](00-threads-inbox/2026-12-02-agent-instruction-layer.md) |
+| **쓰레드 자동화 사례 16건**(수집·발행·모니터링·브라우저·엑셀·조용한 실패)에서 내 상황에 맞는 것 고르기 | [threads-automation-overview](00-threads-automation-inbox/2026-12-03-threads-automation-overview.md) → [silent-queue-deadmans-switch](00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md) |
+| **SNS 자동 발행**(쓰레드·인스타)을 공식 API로 붙이기, 앱 심사·토큰에서 막혔을 때 | [threads-api-make-publish](00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md) → [airtable-instagram-publish](00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md) |
 | **문서끼리 선행·대체·안전장치 관계**를 보고 읽을 순서 정하기 | [knowledge-graph-relations](01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md) |
 | **에이전트 환경 전체를 어떤 순서로** 붙일지, 지금 다음 단계 정하기 | [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) |
 | 새 에이전트를 **어떤 모양으로** 만들지 고르기(도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터) | [claude-7-agent-patterns](01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md) |
@@ -117,7 +147,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 
 ## 문서 관계 지도 (Knowledge Graph)
 
-문서 89개는 서로 **관계(relations)** 로 이어져 있습니다.
+문서 106개는 서로 **관계(relations)** 로 이어져 있습니다.
 
 | `type` | 뜻 | 기본 `weight` |
 |---|---|---|
@@ -143,16 +173,17 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 
 | 항목 | 값 |
 |---|---|
-| 기간 | 2026-11-11 ~ 2026-12-02 |
-| 문서 수 | **89** (검수 대기 `00-threads-inbox/` 25개 포함) |
-| 카테고리 | 6개 + 검수 대기 1개 |
-| 문서 관계 | **239개** — `synergy` 150 · `alternative` 40 · `guards` 29 · `depends_on` 20 |
-| 미연결 문서 | 2개 (`github-device-auth`, `vworld-ngii-api`) |
+| 기간 | 2026-11-11 ~ 2026-12-03 |
+| 문서 수 | **106** (검수 대기 `00-threads-inbox/` 25개 + `00-threads-automation-inbox/` 17개 포함) |
+| 카테고리 | 6개 + 검수 대기 2개 |
+| 문서 관계 | **307개** — `synergy` 187 · `alternative` 46 · `guards` 45 · `depends_on` 29 |
+| 미연결 문서 | 1개 (`github-device-auth`) |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
 ## 카테고리
 
 - [`00-threads-inbox/`](00-threads-inbox/) **검수 대기 (Threads 2026-12-02)** — 4계층(지시·기억·검증·실행), 자동화 병목, 거버넌스, 세일즈·CS 경계, 1인 사업 규칙 파일, Uber MCP Gateway, Google Workspace MCP 규정, MCP Tasks, agent-browser, 결정 검토·캐시 경계·pstack·지식 4층, agentproof·ServerBench·기억 선별·리뷰 용량, 하네스 해부·컴팩션·게이팅, 멀티에이전트 오케스트레이션 (25개)
+- [`00-threads-automation-inbox/`](00-threads-automation-inbox/) **검수 대기 (Threads 자동화 2026-12-03)** — 콘텐츠·발행·수집 8건(RSS 메일 다이제스트, Threads/Instagram 공식 API 발행, 일지·명단 메일, 가격 추적, changedetection, n8n MCP) + AI·브라우저·업무 8건(HyCLI, Aside, Playwright 세션, 아침 글감 RSS, 건축물대장·등기, 상시 PC·원격, 엑셀 대량 수정, 조용한 실패) + 인덱스 (17개)
 - [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구, 통합 로드맵, 지식 그래프, 7가지 에이전트 패턴, Basic Memory 공용 기억, SRS 퀴즈·리마인드 패턴, headroom 입력 토큰 압축, n8n Nod 개인 비서 (20개)
 - [`02-claude-code-and-mcp/`](02-claude-code-and-mcp/) **Claude Code & MCP** — 클로드 코드 모드·CLI·스킬·플러그인·Mod, MCP 커넥터, Duet/Mythos, 한도 폴백, 플러그인 34개 목록·트레이더 스킬, 브라우저 자동화(Playwright vs Playwriter), Chrome DevTools MCP(`--autoConnect`), CLI-Anything (19개)
 - [`03-models-and-apis/`](03-models-and-apis/) **모델 & API** — 무료 LLM 비교, Gemini 4 계열, Hermes 다중 모델/폴백 (2개)
