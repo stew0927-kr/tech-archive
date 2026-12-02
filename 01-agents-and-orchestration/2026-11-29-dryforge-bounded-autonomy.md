@@ -159,9 +159,12 @@ your-project/
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [실행 계층 — 두뇌(harness)와 손(sandbox)을 나누고, 자율성은 단계별로 준다](../00-threads-inbox/2026-12-02-agent-runtime-harness-sandbox.md) — L0~L2 자율성 단계와 승인 게이트의 같은 결론
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [검증 계층 — 만든 자와 검사한 자를 나누고, 루프는 훅으로 닫는다](../00-threads-inbox/2026-12-02-agent-verification-layer.md) — 검증자를 늘리는 대신 승인 게이트로 되돌릴 수 없는 행동을 막는 안전장치
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [자동화 병목 — AI를 앞단에 붙이면 병목은 검수자 책상으로 옮겨간다](../00-threads-inbox/2026-12-02-automation-bottleneck-review-queue.md) — 승인 게이트에 무엇을 남길지의 기준을 '되돌릴 수 있나'로 정량화
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [결정 검토 — AI를 결정 심판이 아니라 반대변인으로 쓰는 3규칙과 그 반론](../00-threads-inbox/2026-12-02-decision-review-anti-sycophancy.md) — 승인 게이트 앞단에서 '판단 오염(순응성·앵커링)'을 막는 장치
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [1인 사업의 'AI 직원' — 규칙 파일 4개와 출력 계약이 검토 시간을 줄인다](../00-threads-inbox/2026-12-02-solo-business-rule-files.md) — 결제·전송·삭제는 초안까지만 — 되돌릴 수 없는 행동의 승인 게이트
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [Uber MCP Gateway — '발견은 노출이 아니다', 등록부가 통제면이 되다](../00-threads-inbox/2026-12-02-uber-mcp-gateway.md) — 도구 노출도 승인 범위 안에서 — '기본 차단 + 소유자 승인' 규율
 - 🤝 이 문서와 함께 쓰기 (0.8): [지시 계층 — 에이전트는 폴더 하나에서 시작하고, 위임은 세 줄에서 갈린다](../00-threads-inbox/2026-12-02-agent-instruction-layer.md) — '하지 않을 일/승인 범위'를 문서 3장으로 고정하는 같은 발상
+- 🤝 이 문서와 함께 쓰기 (0.8): [agentproof — "증거 없으면 done 없다", 작업 계약서를 쓰는 에이전트 프로토콜](../00-threads-inbox/2026-12-02-agentproof-task-contract.md) — 위험등급별 자율성(Tier 0·1·2)을 작업 파일에 적는 bounded autonomy의 실행 형식
+- 🛡️ 이 문서를 안전장치로 참조함 (0.7): [결정론적 게이팅과 자동 모드 경계 — 훅 5종·`onFailure`·deny 우회·Code Mode](../00-threads-inbox/2026-12-02-deterministic-gating-sandbox.md) — 되돌릴 수 없는 행동을 승인 게이트 앞에서 코드로 막는 안전장치
 - 🛡️ 이 문서를 안전장치로 참조함 (0.7): [클로드 트레이더 스킬(Trader Skill) — SEC 공시·실적·의원 거래를 공개 자료로 직접 읽기 (learn.bizni.us 원문 수록)](../02-claude-code-and-mcp/2026-11-30-claude-trader-skill-sec.md) — 이 묶음의 risk/broker 게이트(주문 하나마다 '예')는 승인 범위 안에서만 실행하는 하네스의 실제 사례
 - 🤝 이 문서와 함께 쓰기 (0.7): [에이전트 거버넌스 — 대장·중단 조건·비용 한도·섀도 탐지](../00-threads-inbox/2026-12-02-agent-governance-registry.md) — 위험도에 따른 권한 분리(L0~L2)와 같은 규율
 - 🤝 이 문서와 함께 쓰기 (0.7): [피클·대시보드 비동기 공유 창구와 다중 에이전트 선점(inbox) 프로토콜](2026-11-29-async-agent-inbox-protocol.md) — 승인 기록을 inbox에 남겨 Dryforge 승인 게이트와 연결

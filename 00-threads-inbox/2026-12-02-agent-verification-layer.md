@@ -36,7 +36,7 @@ relations:
   - **글쓴이 본인 답글**: "나도 에이전트를 엄청 만들어서 쓰진 않는데 이론적으론 이게 맞을 것 같아" → 이 글은 **구현기가 아니라 방향 제시**로 읽어야 한다.
 - `@jinwoojinlife` — 에이전트 둘을 연결하면 2배 빨라질까 (2026-11-06 · 좋아요 7) — https://www.threads.com/@jinwoojinlife/post/DfZPrCeiHcf
   - 인용: "꼭 그렇진 않아요. **둘 다 같은 잘못된 정보를 믿으면 오류가 2배로 복제**될 수도 있거든요. 하나는 자료 조사, 하나는 **반박·검증**에 집중시키세요. '같은 답을 두 번 듣는 것'과 '서로 다른 관점으로 확인하는 것'은 다릅니다."
-- `@seokholeeeeee` — 발주 입력 자동화의 사전 비교 시험 (2026-11-29경 · 좋아요 4) — **개별 게시글 링크 미확인**(`@levelupdigitallab` 글의 '관련 스레드'에서 본문만 확인)
+- `@seokholeeeeee` — 발주 입력 자동화의 사전 비교 시험 (2026-11-29경 · 좋아요 4 · **답글 0**) — https://www.threads.com/@seokholeeeeee/post/DgT0VUzmfjV (**2026-12-02 로그인 상태에서 permalink 확정**, 추가 반론·댓글 없음)
   - 작은 팀이 발주서를 표로 옮기는 일을 자동화할 때의 **평가셋 설계**:
     1. **고객 정보 없는 가상 발주서**를 준비하고 담당자가 기준 결과를 만든다.
     2. AI 결과는 **별도 표에만 저장**하고 실제 발주·거래처 전송에는 연결하지 않는다.
@@ -115,7 +115,7 @@ BMW/AWS 사례: 파이프라인에서 **검증(결정론적 회귀 테스트)이
 **Threads 원문**
 - `@ibjyng` AI 개발/리뷰/배포 검증 (2026-10-22) — https://www.threads.com/@ibjyng/post/Deyaqjpoz5Y
 - `@jinwoojinlife` 에이전트 둘의 역할 분리 (2026-11-06) — https://www.threads.com/@jinwoojinlife/post/DfZPrCeiHcf
-- `@seokholeeeeee` 발주 입력 사전 비교 시험 (2026-11-29경) — **개별 링크 미확인**
+- `@seokholeeeeee` 발주 입력 사전 비교 시험 (2026-11-29경) — https://www.threads.com/@seokholeeeeee/post/DgT0VUzmfjV
 
 **공식 문서·논문**
 - Claude Code Hooks reference — https://code.claude.com/docs/en/hooks
@@ -144,6 +144,12 @@ BMW/AWS 사례: 파이프라인에서 **검증(결정론적 회귀 테스트)이
 
 **이 문서를 참조하는 문서 (역참조)**
 
-- 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 3갈래 리서치 — 에이전트 4계층·MCP 도구·실무 자동화 (2026-12-02)](2026-12-02-threads-research-overview.md) — ③ 검증 계층 상세
+- 🤝 이 문서와 함께 쓰기 (0.9): [agentproof — "증거 없으면 done 없다", 작업 계약서를 쓰는 에이전트 프로토콜](2026-12-02-agentproof-task-contract.md) — 검증 계층의 '증거·골든셋' 원칙을 작업 단위 계약서·CLI로 구체화한 구현
+- 🤝 이 문서와 함께 쓰기 (0.8): [결정 검토 — AI를 결정 심판이 아니라 반대변인으로 쓰는 3규칙과 그 반론](2026-12-02-decision-review-anti-sycophancy.md) — 검증 대상이 '산출물'에서 '내 결정'까지 확장된다 — 같은 maker≠checker 원칙
+- 🤝 이 문서와 함께 쓰기 (0.8): [모델 라우팅과 캐시 경계 — 모델을 바꾸지 말고 세션을 나눈다, 그리고 '스위치 세금'](2026-12-02-model-routing-cache-boundary.md) — 검증은 구현자의 보고서가 아니라 diff·테스트·화면으로 — 캐시 경계와 같은 결론
+- 🤝 이 문서와 함께 쓰기 (0.8): [ServerBench — 에이전트가 만든 것을 어떻게 채점할 것인가 (33회 중 22회만 검증 통과)](2026-12-02-serverbench-agent-eval.md) — '검증 통과한 것만 점수' — 검증 계층의 평가셋 원칙을 채점 설계로 확장
+- 🛡️ 이 문서를 안전장치로 참조함 (0.7): [하네스는 사서 쓴다 — pstack의 실체와 '검증 스킬만 먼저 이식' 규칙](2026-12-02-harness-adoption-pstack.md) — 이식 전에 eval로 '순정보다 나은지'를 재야 한다 — 효과 주장의 안전장치
+- 🤝 이 문서와 함께 쓰기 (0.7): [멀티에이전트 오케스트레이션 — 토폴로지·조정·재개·프로토콜·팬아웃·프레임워크](2026-12-02-multi-agent-orchestration-topology.md) — 팬아웃 결과의 검증자·리듀서 설계
+- 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 리서치 인덱스 — 3갈래 13문서 + 추가 4갈래 12문서 (2026-12-02)](2026-12-02-threads-research-overview.md) — ③ 검증 계층 상세
 
 <!-- GRAPH_LINKS_END -->

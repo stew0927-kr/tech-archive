@@ -26,7 +26,10 @@ relations:
 
 - `@metehanariman` — 2026-11-27 (조회 시 "5일 전" · 좋아요 5) — https://www.threads.com/@metehanariman/post/DgNY9Trm4qf
   - "Google made its Workspace MCP servers and CLI generally available. Its new AI Tools Addendum says agents must connect through them instead of the REST APIs, with enforcement starting February 1, 2027. If an agent of yours reads Gmail or Drive through the API, move it early. Create a separate OAuth client and tick the option that marks it for an AI agent. One gotcha from the docs: tools/list shows every tool, yet each call still needs its own scope, so a listed tool can still fail."
-- 이어지는 답글은 구글 공식 블로그 링크("Google's announcement")를 포함한다. 게시글의 댓글 5개는 비로그인 상태에서 렌더되지 않아 읽지 못했다(본문·작성자 답글은 확인).
+- 이어지는 답글은 구글 공식 블로그 링크("Google's announcement")를 포함한다.
+- **2026-12-02 로그인 상태 재확인에서 댓글 스레드가 열렸다** — 스코프 함정에 대한 실행 처방이 하나 추가됐다.
+  - **@dr.mohamed_tawfik** (인증 계정): *"I think a smoke test with the agent's own OAuth client is worth it here, a dev token with broader scopes could make everything look fine."*
+  - **@metehanariman** (작성자 답글): *"a dev token usually carries every scope you granted while building, so the agent's first missing scope shows up in production. a smoke test under its own client catches that before launch."*
 
 ## 기술 핵심 요약
 
@@ -60,6 +63,8 @@ relations:
 - **개인용 빠른 설정**: "Personal mode onboarding"이 프로젝트 생성 + API/MCP 서비스 활성화 + OAuth 클라이언트 생성을 한 화면에서 처리(앱 검증·동의화면 별도 설정 불필요). 리다이렉트 URI: Antigravity `https://antigravity.google/oauth-callback`, Claude `https://claude.ai/api/mcp/auth_callback`.
 - **엔드포인트 2종**: `/mcp/v1`(폼 elicitation으로 사용자 승인) vs `/mcp/v1self`(elicitation 미지원 호스트용 self 모드). **툴 집합이 다르다** — 예를 들어 Gmail `v1self`에는 `send_message`·`forward`·`reply`·`apply_sensitive_*_label`이 없다. "전송"이 필요 없으면 self 모드가 더 안전한 기본값이 된다.
 - **스코프 함정(게시글의 그 gotcha)**: `tools/list`는 툴을 전부 보여주지만 호출에는 **툴별 스코프**가 필요하다. 실제 예: Gmail `create_filter`는 `gmail.settings.basic`이 추가로 필요하고, Drive/Docs/Sheets/Slides는 각각 `drive.readonly`/`drive.file` + 제품 스코프 조합을 요구한다 → 목록에 있던 툴이 실패할 수 있다.
+  - **개발 토큰으로는 이 함정이 안 보인다.** 빌드 중 부여한 스코프를 개발 토큰/클라이언트가 전부 갖고 있어서다. 그래서 스코프 누락은 **프로덕션에서만** 드러난다.
+  - 출시 전 **에이전트 전용 OAuth 클라이언트(`is_agentic`)로 실제 호출 목록을 1회씩 실행하는 스모크 테스트**를 둔다 — "출시 전에 그 클라이언트로 한 번 돌려 보는 것"이 이 항목의 실행 처방이다. (`@dr.mohamed_tawfik` 지적 → `@metehanariman` 확인, 2026-12-02 로그인 상태 열람)
 - **매시간 재로그인**: Web OAuth 클라이언트는 `access_type=offline` 또는 `offline_access`를 요청해야 시간당 로그인 프롬프트를 피한다.
 - **보안 문서 항목**: *"Important security consideration: Indirect prompt injection"*, *"Handle user approvals with form elicitation"*, 관리자 통제·거버넌스 섹션이 별도로 있다.
 - **덤**: Developer Knowledge MCP 서버(`search_documents`, `get_documents`, `answer_query`) — 구글 공식 문서를 실시간 검색하는 원격 MCP. Workspace 작업용 서버와 별개로 붙일 수 있다.
@@ -105,5 +110,9 @@ relations:
 - 🛡️ 안전장치 (0.8): [Basic Memory — 마크다운 폴더 하나를 모든 AI의 공용 기억으로 (Claude 아티팩트 세팅 가이드 정리 + 우리 환경 비교)](../01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md) — Gmail·Drive 파생 요약을 장기 기억에 무기한 쌓는 설계에 걸리는 30일 보관·연결 해제 규칙
 - 🤝 함께 쓰기 (0.7): [MCP 4종 조사 — 구글·Composio·Baalda·(미확인)hapoprame](../02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md) — 구글 MCP를 포함한 MCP 4종 조사의 후속 — GA·규정·쿼터 변화
 - 🤝 함께 쓰기 (0.5): [GCP $300 환영 크레딧 90일 활용 가이드 — 서울 리전 비용 계산과 오라클 ARM64 A1 비교](../05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md) — 같은 구글 계정 계열의 쿼터·과금 변화를 함께 볼 때
+
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🛡️ 이 문서를 안전장치로 참조함 (0.7): [지식의 네 층 — '학습'이라는 단어가 감추는 수명 차이](2026-12-02-knowledge-layers-learning-word.md) — Gmail·Drive 파생 지식의 30일 보관·연결 해제 규칙 — 기억 파일에 TTL이 필요한 근거
 
 <!-- GRAPH_LINKS_END -->

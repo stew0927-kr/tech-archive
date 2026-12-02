@@ -40,13 +40,18 @@
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🛡️ 이 문서를 안전장치로 참조함 (0.9): [agentproof — "증거 없으면 done 없다", 작업 계약서를 쓰는 에이전트 프로토콜](../00-threads-inbox/2026-12-02-agentproof-task-contract.md) — 계약을 종이쪽지로 두지 않으려면 훅·CI로 닫아야 한다 — 프롬프트는 확률적, 강제는 코드
 - 🤝 이 문서와 함께 쓰기 (0.9): [검증 계층 — 만든 자와 검사한 자를 나누고, 루프는 훅으로 닫는다](../00-threads-inbox/2026-12-02-agent-verification-layer.md) — 검증을 '프롬프트'가 아니라 훅(Stop/SubagentStop exit 2)으로 강제하는 구현
 - 🔗 이 문서를 선행 조건으로 참조함 (0.8): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](2026-11-30-agent-architecture-roadmap.md) — Phase 3 강제 계층(훅)의 원문
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [에이전트 거버넌스 — 대장·중단 조건·비용 한도·섀도 탐지](../00-threads-inbox/2026-12-02-agent-governance-registry.md) — 정책 집행은 문서가 아니라 실행 지점(훅)에서 한다
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [Claude Code MCP Tasks — 느린 툴은 백그라운드로, 단 '두 번 돌려도 안전'이 전제](../00-threads-inbox/2026-12-02-claude-code-mcp-tasks.md) — 발행·결제 같은 비가역 툴은 승인 게이트에서 막고, 태스크로 넘기지 않는다
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [결정론적 게이팅과 자동 모드 경계 — 훅 5종·`onFailure`·deny 우회·Code Mode](../00-threads-inbox/2026-12-02-deterministic-gating-sandbox.md) — 훅 1개를 '라이브러리'로 관리하고 실패 시 닫히게 만드는 확장
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [Chrome DevTools MCP `--autoConnect` — 평소 로그인된 내 크롬에 클로드 코드를 붙이는 공식 서버, 어디까지 맡겨도 되나](../02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md) — 승인 팝업·탭 범위는 사람 손에 달려 결정적이지 않다 — 무인에서 막아야 하는 것은 프롬프트가 아니라 훅
 - 🤝 이 문서와 함께 쓰기 (0.8): [지시 계층 — 에이전트는 폴더 하나에서 시작하고, 위임은 세 줄에서 갈린다](../00-threads-inbox/2026-12-02-agent-instruction-layer.md) — 파일에 적은 규칙을 훅(exit 2)으로 강제하는 짝
 - 🤝 이 문서와 함께 쓰기 (0.8): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](2026-11-30-claude-7-agent-patterns.md) — 휴먼인더루프를 '프롬프트'가 아니라 코드 훅으로 강제하는 원칙
+- ↔️ 비교/대안으로 참조함 (0.8): [하네스는 사서 쓴다 — pstack의 실체와 '검증 스킬만 먼저 이식' 규칙](../00-threads-inbox/2026-12-02-harness-adoption-pstack.md) — 직접 깎기 vs 사서 쓰기 — 남길 것은 프롬프트가 아니라 강제 계층이라는 공통 결론
+- 🤝 이 문서와 함께 쓰기 (0.7): [하네스 해부학 — 7개 하위시스템·18개 권고, 그리고 멈춤의 설계](../00-threads-inbox/2026-12-02-harness-anatomy-recommendations.md) — 확장성·안전 하위시스템의 실제 구현(훅) — 권고 11의 실행면
+- 🤝 이 문서와 함께 쓰기 (0.7): [멀티에이전트 오케스트레이션 — 토폴로지·조정·재개·프로토콜·팬아웃·프레임워크](../00-threads-inbox/2026-12-02-multi-agent-orchestration-topology.md) — 재개·승인·한도 차단을 코드로 강제하는 계층
 - 🤝 이 문서와 함께 쓰기 (0.7): [Hermes에 Claude Code를 OAuth로 붙이기 — 구독 한도로 무거운 작업 위임](2026-11-28-hermes-claude-code-oauth.md) — Hermes에 붙이는 플러그인 계열 — OAuth 위임과 훅 강제를 같이 설계한다
 - 🤝 이 문서와 함께 쓰기 (0.7): [피클·대시보드 비동기 공유 창구와 다중 에이전트 선점(inbox) 프로토콜](2026-11-29-async-agent-inbox-protocol.md) — inbox 판정 결과를 훅이 읽어 중복 실행을 코드로 차단
 - 🤝 이 문서와 함께 쓰기 (0.7): [Dryforge(드라이포지) — 의도에 묶인 bounded autonomy 하네스, 그리고 훅과의 역할 분리](2026-11-29-dryforge-bounded-autonomy.md) — Dryforge는 마크다운 스킬이라 확률적 — 실제 강제는 훅이 맡는다

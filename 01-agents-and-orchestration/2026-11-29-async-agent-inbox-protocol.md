@@ -215,6 +215,7 @@ control-room/
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🤝 이 문서와 함께 쓰기 (1.0): [멀티에이전트 오케스트레이션 — 토폴로지·조정·재개·프로토콜·팬아웃·프레임워크](../00-threads-inbox/2026-12-02-multi-agent-orchestration-topology.md) — '조정 계층'의 실제 구현 — 이 문서는 lease·멱등 키·재개 필드를 제안한다
 - 🔗 이 문서를 선행 조건으로 참조함 (0.9): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](2026-11-30-agent-architecture-roadmap.md) — Phase 3 협업 창구 규약
 - 🤝 이 문서와 함께 쓰기 (0.7): [기억 계층 — 쓰기는 한 곳(SSOT), 읽기는 뷰](../00-threads-inbox/2026-12-02-agent-memory-ssot.md) — 실행 상태를 한 곳에 직렬화해 넘기는 실제 저장소(agent-inbox)
 - 🤝 이 문서와 함께 쓰기 (0.7): [자동화 병목 — AI를 앞단에 붙이면 병목은 검수자 책상으로 옮겨간다](../00-threads-inbox/2026-12-02-automation-bottleneck-review-queue.md) — 병목 계측(단계별 대기 건수·체류시간)의 실제 저장소가 agent-inbox 폴더 이동 타임스탬프

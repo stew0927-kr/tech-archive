@@ -216,13 +216,17 @@ relations:
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🔗 이 문서를 선행 조건으로 참조함 (0.9): [지시 계층 — 에이전트는 폴더 하나에서 시작하고, 위임은 세 줄에서 갈린다](../00-threads-inbox/2026-12-02-agent-instruction-layer.md) — 4계층 중 ① 지시 계층 — 로드맵 Phase 0에서 정의 파일을 먼저 만드는 순서
+- 🔗 이 문서를 선행 조건으로 참조함 (0.9): [멀티에이전트 오케스트레이션 — 토폴로지·조정·재개·프로토콜·팬아웃·프레임워크](../00-threads-inbox/2026-12-02-multi-agent-orchestration-topology.md) — 6개 항목을 Phase 2~4 중 어디에 붙이는지 정하는 순서표
 - 🔗 이 문서를 선행 조건으로 참조함 (0.9): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](2026-11-30-claude-7-agent-patterns.md) — 7패턴을 Phase 0~4 중 어디에 붙이는지 정하는 순서표
 - 🔗 이 문서를 선행 조건으로 참조함 (0.8): [듀오링고식 SRS 퀴즈·리마인드 패턴 — 542강 AI 과외 커리큘럼에서 '내고·채점하고·다시 꺼내는' 부분만 뽑아 매일 1~2문항 봇으로](2026-11-30-srs-quiz-reminder-pattern.md) — 이 봇은 Phase 3(협업 창구) 뒤에 붙는 '연습 루프' — 오라클 인스턴스·텔레그램·control-room이 전제
 - 🤝 이 문서와 함께 쓰기 (0.8): [실행 계층 — 두뇌(harness)와 손(sandbox)을 나누고, 자율성은 단계별로 준다](../00-threads-inbox/2026-12-02-agent-runtime-harness-sandbox.md) — 4계층 중 ④ 실행 계층 — 로드맵 Phase와 붙이는 위치
-- 🤝 이 문서와 함께 쓰기 (0.8): [쓰레드 3갈래 리서치 — 에이전트 4계층·MCP 도구·실무 자동화 (2026-12-02)](../00-threads-inbox/2026-12-02-threads-research-overview.md) — 4계층을 로드맵 Phase 0~4 중 어디에 붙이는지 정하는 순서표
+- 🤝 이 문서와 함께 쓰기 (0.8): [하네스 해부학 — 7개 하위시스템·18개 권고, 그리고 멈춤의 설계](../00-threads-inbox/2026-12-02-harness-anatomy-recommendations.md) — 로드맵 Phase 위에 '부품 목록'을 얹는 지도 — 감사 체크리스트
+- 🤝 이 문서와 함께 쓰기 (0.8): [쓰레드 리서치 인덱스 — 3갈래 13문서 + 추가 4갈래 12문서 (2026-12-02)](../00-threads-inbox/2026-12-02-threads-research-overview.md) — 4계층을 로드맵 Phase 0~4 중 어디에 붙이는지 정하는 순서표
+- 🤝 이 문서와 함께 쓰기 (0.7): [하네스는 사서 쓴다 — pstack의 실체와 '검증 스킬만 먼저 이식' 규칙](../00-threads-inbox/2026-12-02-harness-adoption-pstack.md) — 도입 시점을 로드맵 Phase와 맞추는 순서표
 - 🤝 이 문서와 함께 쓰기 (0.7): [Basic Memory — 마크다운 폴더 하나를 모든 AI의 공용 기억으로 (Claude 아티팩트 세팅 가이드 정리 + 우리 환경 비교)](2026-11-30-basic-memory-mcp.md) — Phase 2~3에서 모델을 갈아탈 때 세션 맥락을 넘기는 자리에 이 MCP를 놓을 수 있는지
 - 🤝 이 문서와 함께 쓰기 (0.7): [headroom — LLM에 보내기 전 긴 로그·JSON을 가역 압축 (Neon $10 API · Hermes 적용)](2026-11-30-headroom-token-compression.md) — Phase 2(control-room 라우터)에서 압축 단계를 끼우는 위치
 - 🤝 이 문서와 함께 쓰기 (0.7): [GCP $300 환영 크레딧 90일 활용 가이드 — 서울 리전 비용 계산과 오라클 ARM64 A1 비교](../05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md) — Phase 0(오라클 A1 미확보)의 임시 서버로 Compute Engine을 쓰는 선택지
+- 🤝 이 문서와 함께 쓰기 (0.6): [ServerBench — 에이전트가 만든 것을 어떻게 채점할 것인가 (33회 중 22회만 검증 통과)](../00-threads-inbox/2026-12-02-serverbench-agent-eval.md) — 평가 하네스는 Phase 2 이후 '측정' 단계의 도구
 - ↔️ 비교/대안으로 참조함 (0.3): [지식 그래프(relations) — 문서끼리 관계를 적어 에이전트가 최신 문서를 스스로 찾게 하기](2026-11-30-knowledge-graph-relations.md) — 로드맵이 '적용 순서'라면 이 문서는 '문서 탐색 순서'
 
 <!-- GRAPH_LINKS_END -->

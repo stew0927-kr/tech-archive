@@ -126,4 +126,8 @@ relations:
 - 🤝 함께 쓰기 (0.7): [Dryforge(드라이포지) — 의도에 묶인 bounded autonomy 하네스, 그리고 훅과의 역할 분리](../01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) — 위험도에 따른 권한 분리(L0~L2)와 같은 규율
 - 🤝 함께 쓰기 (0.7): [headroom — LLM에 보내기 전 긴 로그·JSON을 가역 압축 (Neon $10 API · Hermes 적용)](../01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) — 토큰 절감의 실제 수단 — 모델 교체보다 반복 호출 제거·캐시·프롬프트 다이어트가 먼저
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🛡️ 이 문서를 안전장치로 참조함 (0.7): [결정론적 게이팅과 자동 모드 경계 — 훅 5종·`onFailure`·deny 우회·Code Mode](2026-12-02-deterministic-gating-sandbox.md) — 무인 실행 에이전트 대장의 '중단 조건'을 훅 실패 동작과 맞춘다
+
 <!-- GRAPH_LINKS_END -->

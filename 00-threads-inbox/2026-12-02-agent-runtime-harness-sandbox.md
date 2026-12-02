@@ -132,7 +132,9 @@ relations:
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.8): [자동화 병목 — AI를 앞단에 붙이면 병목은 검수자 책상으로 옮겨간다](2026-12-02-automation-bottleneck-review-queue.md) — 실행 계층의 '병목은 옮겨간다' 결론과 같은 사례를 이 문서가 상세히 다룬다
-- 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 3갈래 리서치 — 에이전트 4계층·MCP 도구·실무 자동화 (2026-12-02)](2026-12-02-threads-research-overview.md) — ④ 실행 계층 상세
+- 🤝 이 문서와 함께 쓰기 (0.8): [결정론적 게이팅과 자동 모드 경계 — 훅 5종·`onFailure`·deny 우회·Code Mode](2026-12-02-deterministic-gating-sandbox.md) — 실행 계층의 L0~L2·zero-secrets를 실제 권한 계산·샌드박스로 구체화
+- 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 리서치 인덱스 — 3갈래 13문서 + 추가 4갈래 12문서 (2026-12-02)](2026-12-02-threads-research-overview.md) — ④ 실행 계층 상세
+- 🛡️ 이 문서를 안전장치로 참조함 (0.6): [컴팩션 정책 — 400K 기본값·13K 버퍼, 그리고 "폴딩 > 컴팩션"](2026-12-02-compaction-policy-folding.md) — 무인 실행의 '조용한 실패'를 막는 상한(압축 루프·예산)과 함께 본다
 - 🤝 이 문서와 함께 쓰기 (0.6): [Vercel agent-browser — 스크린샷 대신 ref 텍스트, 'CLI + 버전 정합 스킬'의 브라우저판](2026-12-02-agent-browser-cli.md) — 손(sandbox) 계층의 브라우저 실행 기반 후보
 
 <!-- GRAPH_LINKS_END -->
