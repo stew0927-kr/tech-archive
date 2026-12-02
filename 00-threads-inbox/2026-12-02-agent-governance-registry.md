@@ -49,7 +49,7 @@ relations:
 
 ### 1) 인벤토리·레지스트리 — "관리할 수 없는 건 통제할 수 없다"
 
-- **Microsoft Agent 365 Registry**(M365 관리센터): Copilot·Copilot Studio·서드파티로 만든 에이전트를 한 목록으로. 기능·데이터 원본·커스텀 액션·권한 메타데이터, 게시/차단/삭제/소유권 재배정, **소유자 없는(ownerless) 에이전트** 식별(만든 사람이 퇴사한 경우), 에이전트별 고위험 Entra 경보를 위험 열로 집계. — https://learn.microsoft.com/en-us/entra/agent-id/agent-registry-convergence
+- **Microsoft Agent 365 Registry**(M365 관리센터 `Agents > All agents > Registry`): Microsoft·외부 파트너·사내 커스텀 에이전트를 한 목록으로(Entra agent identity가 없는 에이전트까지 포함). 플랫폼·채널(Copilot·Teams·Outlook·SharePoint)·**데이터 원본**(임베디드 지식/파인튜닝 모델) 필터, 항목 유형·게시 상태에 따라 `Delete`/`Remove`/`Block` 같은 관리자 조치, **소유자 없는(ownerless) 에이전트** 식별(만든 사람을 조직에서 삭제한 경우 — 집계 카드·원클릭 필터·실시간 갱신, 조치는 차단/삭제), 그리고 Entra·Defender 등 **여러 보안 플랫폼의 위험 신호를 에이전트(인스턴스)별로 모아 보는 위험 상세**. — https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-registry · 레지스트리 통합(Entra → Agent 365) 안내: https://learn.microsoft.com/en-us/entra/agent-id/agent-registry-convergence
 - **AWS Agent Registry fleet view**(2026-12-01): 조직 전체 에이전트를 한 화면에, **위험 신호 + 원클릭 격리(quarantine)** + 디스커버리 정책. 같은 날 함께 나온 **Continuum for agents**는 EKS·서버리스에 컨테이너처럼 숨어 있는 **"아무도 등록하지 않은 섀도 에이전트"**를 태깅·코드 수정 없이 찾아내고, 각 에이전트가 **원래 맡은 일을 넘어서는 접근**을 표시한다. 에이전트별 **비용·사용량**도 레지스트리에 붙는다.
 - **BCG(2026-08)**: 에이전트·MCP 서버·A2A 카드를 배포 시 **자동 등록**하는 중앙 카탈로그, 레지스트리 수준의 **토큰 예산·지출 한도(경보·서킷브레이커)**, 그리고 핵심은 **런타임 정책 집행** — "등록되지 않은 에이전트가 API/MCP를 호출하려 하면 **실행 지점에서** 막는다(서류가 아니라)". 섀도 에이전트는 기업 시스템에서 **행동은 못 하되 시도는 할 수 있게** 두어 골든 패스로 돌아오게 한다. — https://www.bcg.com/publications/2026/how-cios-govern-ai-agents-at-scale
 - **Okta blueprint**: 섀도 AI 탐지 면을 **클라우드·네트워크 이그레스·엔드포인트·브라우저 세션·MDM·메일/협업 흐름**으로 나열. 특히 "사용자를 대신해 메일을 보내고 캘린더를 관리하는 에이전트"를 다른 로그보다 먼저 잡으라고 적는다. — https://www.okta.com/solutions/secure-ai/agentic-enterprise-blueprint/
@@ -59,7 +59,7 @@ relations:
 
 - **FinOps for AI**: 모든 소스를 모으고(클라우드 청구·모델 제공자 사용 export·SaaS 인보이스·관측 데이터), 태그 스킴을 고정(`Project / Environment / Workload / Team / CostCenter / Purpose / Criticality / ShutdownEligible`), **먼저 showback**(보여주기) 후 chargeback. 이상 징후는 일일 지출이 아니라 **분당 토큰**으로 본다 — 에이전트 루프, 프롬프트 변경으로 토큰 2배, 모델 교체로 단가 변동. — https://www.finops.org/wg/finops-for-ai-overview/
 - **Bain(2026-11-23) 설문**: 고비용·고위험 액션에 대한 **사람 승인**을 완전히 갖춘 곳 40%, **에이전트 지출 한도** 30%, 한도 도달 시 **자동 감속·정지** 17%, **팀·에이전트별 실시간 비용 추적** 13%. "어제 쓴 돈을 보여주는 대시보드는 설명은 해도 예방은 못 한다." — https://www.bain.com/insights/ai-agents-are-spending-are-cfos-in-control
-- **Accenture**: chargeback(사용한 팀이 낸다)이 비용 최적화·가치 귀속의 가장 강한 예측 변수인데 **12곳 중 1곳 미만**이 시행. 권고는 "중앙 표준 + 연방식 책임" — 운영 워크로드마다 **명명된 사업 스폰서**가 결과·성공지표·경제성을 설명.
+- **Accenture(2026-07, 750명 설문)**: **chargeback(사용한 팀이 낸다)을 시행하는 곳은 7%** — 12곳 중 1곳에 못 미친다. 그런데 이게 비용·가치를 설명하는 **가장 강한 신호 중 하나**다: 토큰 지출을 재무 결과로 설명할 수 있는 비율이 무배분 5% → 비공식 보고 13% → showback 23% → **chargeback 32%**로 올라간다. 권고의 출발점은 제도 이름이 아니라 **워크로드 단위의 명명된 소유자 + 그 단위의 관측성**이고, 운영 워크로드마다 **명명된 사업부 스폰서**가 결과·성공지표·경제성을 설명해야 한다는 것이 보고서의 사례다. — https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy27/q1/ACN-CIO-Guide-AI-Tokenomics-Report.pdf
 - **Langfuse**: 게이트웨이 키 메타데이터에 `cost_center`를 박아 요청 헤더로 못 바꾸게 하고, **단위 비용(문의 1건당·해결 티켓 1건당)**으로 환산해야 "AI 비용이 비즈니스 대화"가 된다.
 
 ### 3) Shadow AI — 뿌리는 기술이 아니라 기준
@@ -74,7 +74,13 @@ relations:
 1. **에이전트 1개 = 대장 1행.** `agents.md`(또는 `registry.md`) 한 파일에 열을 고정: `이름 / 소유자(=나) / 목적 한 줄 / 쓰는 모델 / 붙은 도구·MCP / 읽는 데이터 / 쓰는(행동하는) 권한 / 월 예산 / 중단 조건 / 마지막 실행일`. Pickle·Hermes·서브에이전트·스케줄 액션까지 전부 포함. **"누가 만들었나"가 아니라 "무엇을 대신 결정할 수 있나"를 적는 게 핵심 열**이다.
 2. **중단 조건을 만들 때부터 적는다.** Imperai 조사에서 "멈추는 기준" 응답이 0%였다는 건, 우리 쪽에서도 가장 빠뜨리기 쉬운 칸이라는 뜻. 예: "월 3회 이상 오탐 → 폐기", "월 비용 $X 초과 → 일시 정지", "30일 실행 0건 → 삭제". "최근 30일 실행 0건 툴은 그달에 폐기" 같은 SaaS 규칙과 같은 발상이다.
 3. **비용은 showback부터.** 세션·스케줄별 토큰·비용을 이미 남기고 있으니(작업 영수증), 주 1회 "에이전트별 지출 상위 5"만 보면 된다. 정지 규칙은 **모델이 아니라 코드**: 예산 70%·85%에서 알림, 100%에서 그 작업 스케줄 비활성화. [`n8n-nod`](../01-agents-and-orchestration/2026-12-01-n8n-nod.md)의 `$5 체크인`(한 작업이 $5 넘으면 다음 단계 전에 멈춤)이 좋은 참조 구현이다.
-4. **섀도 에이전트 = "등록 안 된 세션".** 내 환경에서 섀도는 남의 회사가 아니라 **내가 만든 뒤 잊은 것**이다. 탐지 방법은 탐지 제품이 아니라 **주기적 대조**: 실행 로그에 찍힌 세션 이름 ↔ 대장의 이름. 안 맞는 게 섀도다.
+4. **섀도 에이전트 = "등록 안 된 세션".** 내 환경에서 섀도는 남의 회사가 아니라 **내가 만든 뒤 잊은 것**이다. 탐지 방법은 탐지 제품이 아니라 **주기적 대조**: 실행 로그에 찍힌 세션 이름 ↔ 대장의 이름. 안 맞는 게 섀도다. 주 1회 돌리는 한 줄이면 충분하다(대장 표의 첫 열을 `이름`으로 고정).
+
+   ```bash
+   # 대장(agents.md) 이름 열 vs 실행 로그 세션 이름 — 대장에 없는 것만 출력
+   grep -oE '^\| *[a-z0-9._-]+ *\|' agents.md | tr -d '| ' | sort -u > /tmp/known.txt
+   grep -hoE 'session[=: ]+[a-z0-9._-]+' runs/*.log | sed -E 's/.*[=: ]//' | sort -u | comm -23 - /tmp/known.txt
+   ```
 5. **레지스트리가 무거우면 우회가 생긴다.** Okta가 "등록을 가볍게 하라, 무거우면 팀이 공유 사람 계정으로 우회한다"고 적은 그대로다. 1인 구조에서는 Markdown 표 한 장이면 충분하고, 강제는 문서가 아니라 **실행 지점**(키·토큰 발급 시 대장 행 요구)에서 한다.
 
 **주의점**
@@ -92,11 +98,12 @@ relations:
 - `@harulog.story` SK텔레콤 사내 에이전트 5,000개 보도 요약 (2026-11-03) — https://www.threads.com/@harulog.story/post/DfTA3ziEvZB
 
 **거버넌스·비용**
-- Microsoft, Agent registry (Agent 365 / Entra Agent ID) — https://learn.microsoft.com/en-us/entra/agent-id/agent-registry-convergence
+- Microsoft, Agent registry in Microsoft Agent 365 (M365 관리센터 레지스트리) — https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-registry
+- Microsoft, Agent Registry convergence with Microsoft Agent 365 (2026-11-17 갱신) — https://learn.microsoft.com/en-us/entra/agent-id/agent-registry-convergence
 - AWS, "Agent Registry fleet view" (2026-12-01) — https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/
 - AWS, "Continuum for agents" (2026-12-01) — https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/
 - Okta, Agentic Enterprise Blueprint — https://www.okta.com/solutions/secure-ai/agentic-enterprise-blueprint/
-- BCG, "How CIOs Can Govern AI Agents at Scale in 2026" (2026-08-12) — https://www.bcg.com/publications/2026/how-cios-govern-ai-agents-at-scale
+- BCG, "Enterprise AI Control Plane: The CIO's Guide to Governing and Accelerating AI Agents" (페이지 제목 "How CIOs Can Govern AI Agents at Scale in 2026", 2026-08-14) — https://www.bcg.com/publications/2026/how-cios-govern-ai-agents-at-scale
 - Bain, "AI Agents Are Spending. Are CFOs in Control?" (2026-11-23) — https://www.bain.com/insights/ai-agents-are-spending-are-cfos-in-control
 - FinOps Foundation, FinOps for AI Overview — https://www.finops.org/wg/finops-for-ai-overview/
 - Accenture, "The CIO's guide to AI tokenomics" — https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy27/q1/ACN-CIO-Guide-AI-Tokenomics-Report.pdf

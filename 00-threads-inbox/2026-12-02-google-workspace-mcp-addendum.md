@@ -49,7 +49,7 @@ relations:
 |---|---|
 | 2026-11-24 | Standard / Scaled 티어 출시 (Gmail·Drive·Calendar부터, MCP·CLI 포함) |
 | 2027-02-01 | **AI Tools Addendum 발효** + MCP 요구 집행 시작 |
-| 2027-04-01 | Scaled 티어 선택 시 **일일 무료 한도 초과분만** 과금. 미선택 시 공개 쿼터로 스로틀 |
+| 2027-04-01 | Scaled 티어 과금 시작. **REST API는 일일 무료 한도 초과분부터** 과금되고, **Scaled 티어의 Gmail·Calendar·Drive MCP는 일일 무료 한도가 없어 첫 요청부터** 과금된다(블로그는 "무료 한도 초과분만"이라고만 적고, 쿼터 문서가 MCP 예외를 명시한다). 미선택 시 공개 쿼터로 스로틀 |
 
 - 집행 방식은 "차단"이 아니라 **쿼터 제한**: *"external AI agents … that call Google Workspace REST APIs directly instead of MCP are limited to Standard Tier quotas, regardless of the tier selected."*
 - **내부(internal) 에이전틱 사용은 MCP 강제가 아니다** — 고객이 REST/MCP/`gwscli` 중 선택 가능. 즉 **"개인 프로젝트가 내부 사용에 해당하는가"는 미확인 영역**이고, 개인용 OAuth 클라이언트로 남의 서비스에 붙는 형태는 외부로 분류될 여지가 크다(해석이 갈리는 지점 — 실제 전환 전 재확인 필요).

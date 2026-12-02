@@ -70,6 +70,18 @@ relations:
 ## 에이전트 적용 방안
 
 - **Hermes**: MCP 서버를 직접 만든다면 **`taskId` = 멱등 키**로 규약을 고정하라. ① 요청 ID를 저장하고 같은 ID는 첫 결과 반환 ② **변경을 일으키는 툴은 ID 없는 호출을 거부** ③ 키·비용·상태를 한 줄씩 로그로. 세 줄이면 "환불 2회" 사고가 구조적으로 막힌다.
+
+   ```text
+   [서버 쪽 계약 — tools/call 처리]
+   key = req.taskId or req.headers["idempotency-key"]
+   if tool.mutates and not key:        -> error: idempotency_key_required
+   if key in store:                    -> return store[key]        # 첫 결과 그대로
+   result = run(tool)
+   store[key] = result                 # ttl은 비즈니스 기준(예: 24h), ttlMs와 다르다
+   log.append({key, tool, cost_usd, status, at})
+   ```
+
+   로그는 **키·비용·상태** 세 칸만 있어도 "중복이 무료 적중(free hit)이었는지 두 번 과금이었는지"를 나중에 가를 수 있다.
 - **control-room**: `/tasks` 같은 화면을 대시보드에 옮길 때 **status·statusMessage·pollInterval**을 그대로 노출하고, "중지 = 결과가 오지 않는다는 통보일 뿐 서버 중지가 아님"을 UI 문구에 명시. 관제 화면이 거짓 안심을 주면 안 된다.
 - **shorts-pipeline**: 렌더·업로드·발행은 전형적인 "느린 + 부작용 있음" 조합이다. **업로드/발행 툴은 태스크 응답을 주지 말고**(동기 처리 + 멱등 키), 렌더처럼 재실행이 안전한 것만 태스크로. 이게 이 글의 결론을 파이프라인에 적용하는 가장 직접적인 방법이다.
 - **비대화형 실행**: Hermes가 `claude -p`로 돌린다면 태스크가 아예 안 생긴다(원샷) → stream-json 입력을 열어두고 `CLAUDE_AUTO_BACKGROUND_TASKS=1`을 주거나, 처음부터 동기 타임아웃을 길게 잡는 쪽이 낫다. [`claude-cli-noninteractive`](../02-claude-code-and-mcp/2026-11-20-claude-cli-noninteractive.md)·[`claude-code-local-limit-switch`](../02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md)의 실행 형태와 직접 맞물린다.

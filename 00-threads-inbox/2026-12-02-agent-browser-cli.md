@@ -52,7 +52,7 @@ relations:
 | 모바일 | **iOS 시뮬레이터의 Mobile Safari** |
 | 클라우드 | Browserbase, Browserless, Browser Use, Kernel, AgentCore |
 | 바이너리 | macOS(ARM64/x64), **Linux(ARM64/x64, glibc·musl)**, Windows(x64) |
-| 저장소 | `vercel-labs/agent-browser` · Apache-2.0 · ★55,054 · 최신 **v0.45.0**(2026-11-25) · 생성 2026-01-11 |
+| 저장소 | `vercel-labs/agent-browser` · Apache-2.0 · ★5.5만(55,056 · 2026-12-02 확인) · 최신 **v0.45.0**(2026-11-25 배포) · 생성 2026-01-11 |
 
 (게시글은 "아직 0.44"라고 적었지만 저장소 최신 태그는 **v0.45.0** — 2026-12-02 확인.)
 

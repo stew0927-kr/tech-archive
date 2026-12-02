@@ -78,6 +78,26 @@ BMW/AWS 사례: 파이프라인에서 **검증(결정론적 회귀 테스트)이
 ## 에이전트 적용 방안
 
 1. **검증 루프를 훅으로 닫기**: shorts 렌더·발행 전 `Stop` 훅에서 ① 필수 필드 존재 ② 금지 표현 ③ 링크 유효성 ④ 숫자 일치(원장 대조)를 검사. 실패 시 `decision:"block"` + 이유. → [`hermes-hook-harness`](../01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md)의 `H0~H3`에 **검증 단계(V계층)**를 추가하는 형태.
+
+   ```json
+   {
+     "hooks": {
+       "Stop": [
+         { "hooks": [ { "type": "command", "command": ".claude/hooks/verify-before-finish.sh" } ] }
+       ]
+     }
+   }
+   ```
+
+   ```bash
+   # .claude/hooks/verify-before-finish.sh  (chmod +x, jq 필요)
+   FAILED=$(.claude/hooks/verify-checks.sh)   # ①~④ 결과를 stdout으로 (성공 시 공백)
+   [ -n "$FAILED" ] || exit 0                   # 통과 → 정상 종료
+   jq -n --arg r "$FAILED" '{decision:"block", reason:("검증 실패 — " + $r)}'
+   exit 0                                        # 블록도 exit 0 + JSON으로 돌려준다
+   ```
+
+   `Stop`은 응답이 끝나려 할 때 걸리므로 **최종 산출물이 사용자에게 건네지기 전**에 잡힌다. 다만 같은 턴의 툴 호출은 그 전에 이미 실행됐을 수 있으니, 돈·발행처럼 되돌릴 수 없는 호출은 집행 자체를 `PreToolUse`에서 `permissionDecision:"deny"`로 막는다(응답을 끝내는 차단과 호출을 막는 차단은 다르다).
 2. **verifier는 만들되 1개만**: 조사 담당과 검증 담당을 분리하고, 검증 담당에게는 **원문 접근 권한**과 **기각 권한**만 준다(생성 권한 없음). 2차 검증이 필요하면 새 에이전트가 아니라 **다른 모델/다른 출처**로 같은 검증자를 재실행.
 3. **평가셋 먼저**: `@seokholeeeeee` 방식으로 **실데이터 없이(가상 입력)** 골든셋을 만들고, 실제 전송·결제 경로와 분리. 통과 기준을 **실행 전에** 문서로 못 박는다.
 4. **판정 3칸 강제**: `통과 / 기각 / 판단 불가`. "일부는 맞고 일부는 다를 수 있습니다" 같은 흐린 답을 금지(판정 불가는 대기 상태로 남긴다).
