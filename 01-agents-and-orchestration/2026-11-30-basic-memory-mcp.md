@@ -180,6 +180,9 @@ tags: [payment]
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [Google Workspace MCP·CLI GA와 AI Tools Addendum — 2027-02-01부터 에이전트는 MCP로](../00-threads-inbox/2026-12-02-google-workspace-mcp-addendum.md) — Gmail·Drive 파생 요약을 장기 기억에 무기한 쌓는 설계에 걸리는 30일 보관·연결 해제 규칙
+- 🤝 이 문서와 함께 쓰기 (0.7): [1인 사업의 'AI 직원' — 규칙 파일 4개와 출력 계약이 검토 시간을 줄인다](../00-threads-inbox/2026-12-02-solo-business-rule-files.md) — '기억하는 곳은 하나'(SSOT)의 구현 형태
+- ↔️ 비교/대안으로 참조함 (0.7): [기억 계층 — 쓰기는 한 곳(SSOT), 읽기는 뷰](../00-threads-inbox/2026-12-02-agent-memory-ssot.md) — '기억은 한 곳(SSOT)' vs '마크다운 폴더를 공용 기억으로' — 메모리 토폴로지 양쪽 안
 - 🤝 이 문서와 함께 쓰기 (0.5): [듀오링고식 SRS 퀴즈·리마인드 패턴 — 542강 AI 과외 커리큘럼에서 '내고·채점하고·다시 꺼내는' 부분만 뽑아 매일 1~2문항 봇으로](2026-11-30-srs-quiz-reminder-pattern.md) — SRS 상태를 '작업 기억'이 아니라 장기 상태로 둘 때의 자리 — 마크다운 1파일 원칙은 같다
 - 🤝 이 문서와 함께 쓰기 (0.5): [클로드 코드 플러그인 34가지 — 설치 명령·저장소·라이선스 한 번에 (learn.bizni.us 원문 수록)](../02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) — Claude-Mem·Graphify와 Basic Memory가 겹치는 '세션 간 기억' 자리를 어디에 둘지
 

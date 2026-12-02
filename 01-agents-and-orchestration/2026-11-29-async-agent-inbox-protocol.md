@@ -216,6 +216,9 @@ control-room/
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🔗 이 문서를 선행 조건으로 참조함 (0.9): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](2026-11-30-agent-architecture-roadmap.md) — Phase 3 협업 창구 규약
+- 🤝 이 문서와 함께 쓰기 (0.7): [기억 계층 — 쓰기는 한 곳(SSOT), 읽기는 뷰](../00-threads-inbox/2026-12-02-agent-memory-ssot.md) — 실행 상태를 한 곳에 직렬화해 넘기는 실제 저장소(agent-inbox)
+- 🤝 이 문서와 함께 쓰기 (0.7): [자동화 병목 — AI를 앞단에 붙이면 병목은 검수자 책상으로 옮겨간다](../00-threads-inbox/2026-12-02-automation-bottleneck-review-queue.md) — 병목 계측(단계별 대기 건수·체류시간)의 실제 저장소가 agent-inbox 폴더 이동 타임스탬프
+- 🤝 이 문서와 함께 쓰기 (0.7): [Claude Code MCP Tasks — 느린 툴은 백그라운드로, 단 '두 번 돌려도 안전'이 전제](../00-threads-inbox/2026-12-02-claude-code-mcp-tasks.md) — 긴 작업의 상태·중지 의미를 대시보드에 노출하는 관제 설계
 - ↔️ 비교/대안으로 참조함 (0.4): [Basic Memory — 마크다운 폴더 하나를 모든 AI의 공용 기억으로 (Claude 아티팩트 세팅 가이드 정리 + 우리 환경 비교)](2026-11-30-basic-memory-mcp.md) — 에이전트끼리 상태를 넘기는 두 방식 — 폴더 이동(우리 쪽) vs MCP 읽기·쓰기(Basic Memory)
 
 <!-- GRAPH_LINKS_END -->

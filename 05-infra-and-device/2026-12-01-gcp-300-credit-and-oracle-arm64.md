@@ -136,4 +136,9 @@ relations:
 - ↔️ 비교/대안 (0.3): [Gemini 4 Neon / Hydrogen — Hermes 두뇌로 쓸 수 있나](../03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md) — AI Studio Gemini API는 $300 대상이 아니다 — 모델 비용은 기존 무료 티어·구독(agy) 경로 유지
 - ↔️ 비교/대안 (0.3): [Hostinger — 오라클 대신 유료 VPS를 살 필요가 있나](2026-11-29-hostinger-vps.md) — 90일 뒤 임시 서버를 무엇으로 이어갈지 — 유료 VPS vs GCP 유료 전환
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [실행 계층 — 두뇌(harness)와 손(sandbox)을 나누고, 자율성은 단계별로 준다](../00-threads-inbox/2026-12-02-agent-runtime-harness-sandbox.md) — 격리 실행 환경을 얹을 ARM64 서버 후보(오라클 A1·GCP)
+- 🤝 이 문서와 함께 쓰기 (0.5): [Google Workspace MCP·CLI GA와 AI Tools Addendum — 2027-02-01부터 에이전트는 MCP로](../00-threads-inbox/2026-12-02-google-workspace-mcp-addendum.md) — 같은 구글 계정 계열의 쿼터·과금 변화를 함께 볼 때
+
 <!-- GRAPH_LINKS_END -->

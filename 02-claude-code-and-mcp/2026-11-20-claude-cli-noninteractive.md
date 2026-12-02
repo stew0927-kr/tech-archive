@@ -45,4 +45,8 @@ relations:
 
 - 🤝 함께 쓰기 (0.5): [herdr · Orca 비교와 1차 전략 — 에이전트용 터미널 작업대 vs 사람용 관제 앱](../01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md) — CLI 세션을 pane에 띄워 병렬로 돌리는 전제
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [Claude Code MCP Tasks — 느린 툴은 백그라운드로, 단 '두 번 돌려도 안전'이 전제](../00-threads-inbox/2026-12-02-claude-code-mcp-tasks.md) — 원샷 `claude -p`는 태스크를 받지 못한다 — 비대화형 실행 형태와 직접 맞물림
+
 <!-- GRAPH_LINKS_END -->

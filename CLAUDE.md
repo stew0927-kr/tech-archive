@@ -1,6 +1,6 @@
 # tech-archive — 에이전트용 읽기 안내
 
-이 저장소는 사용자의 **개인 기술 아카이브**다. 2026-11-11 ~ 2026-12-01 사이에 조사한 AI·에이전트·자동화·인프라 주제를 문서 64개로 정리했고, 각 문서는 "그때 확인한 사실 + 사용자 환경(Hermes·control-room·shorts-pipeline·campo·오라클 서버)에 붙이는 설계"다.
+이 저장소는 사용자의 **개인 기술 아카이브**다. 2026-11-11 ~ 2026-12-02 사이에 조사한 AI·에이전트·자동화·인프라 주제를 문서 77개로 정리했고(그중 13개는 `00-threads-inbox/` **검수 대기**), 각 문서는 "그때 확인한 사실 + 사용자 환경(Hermes·control-room·shorts-pipeline·campo·오라클 서버)에 붙이는 설계"다.
 
 **답을 찾을 때 이 파일을 다 읽지 말고 `README.md`의 [상황별 인덱스] 표에서 1~2개 문서를 고른 뒤, 그 문서의 `**한 줄**`(결론)과 `**읽을 때**`(적용 시점)를 확인하고 `## 에이전트 적용 방안`부터 읽는다.**
 
@@ -35,6 +35,7 @@
 | 태그 검색 | `grep -rl "#Hermes" 0*/` |
 | 개념 검색 | `grep -rn "bounded autonomy" 0*/` |
 | **문서 관계·백링크**(선행·대체·안전장치) | 문서 상단 `relations` · 하단 `GRAPH_LINKS` · 루트 `GRAPH.json` (규칙: `01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md`) |
+| **검수 대기 문서**(Threads 3갈래 리서치 13개) | `00-threads-inbox/2026-12-02-threads-research-overview.md` |
 | 문서 작성 규칙 | `README.md` §문서 형식·§갱신 방법 |
 
 ## 문서를 추가하거나 고칠 때

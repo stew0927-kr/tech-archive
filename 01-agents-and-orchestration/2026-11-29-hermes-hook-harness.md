@@ -40,8 +40,12 @@
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🤝 이 문서와 함께 쓰기 (0.9): [검증 계층 — 만든 자와 검사한 자를 나누고, 루프는 훅으로 닫는다](../00-threads-inbox/2026-12-02-agent-verification-layer.md) — 검증을 '프롬프트'가 아니라 훅(Stop/SubagentStop exit 2)으로 강제하는 구현
 - 🔗 이 문서를 선행 조건으로 참조함 (0.8): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](2026-11-30-agent-architecture-roadmap.md) — Phase 3 강제 계층(훅)의 원문
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [에이전트 거버넌스 — 대장·중단 조건·비용 한도·섀도 탐지](../00-threads-inbox/2026-12-02-agent-governance-registry.md) — 정책 집행은 문서가 아니라 실행 지점(훅)에서 한다
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [Claude Code MCP Tasks — 느린 툴은 백그라운드로, 단 '두 번 돌려도 안전'이 전제](../00-threads-inbox/2026-12-02-claude-code-mcp-tasks.md) — 발행·결제 같은 비가역 툴은 승인 게이트에서 막고, 태스크로 넘기지 않는다
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [Chrome DevTools MCP `--autoConnect` — 평소 로그인된 내 크롬에 클로드 코드를 붙이는 공식 서버, 어디까지 맡겨도 되나](../02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md) — 승인 팝업·탭 범위는 사람 손에 달려 결정적이지 않다 — 무인에서 막아야 하는 것은 프롬프트가 아니라 훅
+- 🤝 이 문서와 함께 쓰기 (0.8): [지시 계층 — 에이전트는 폴더 하나에서 시작하고, 위임은 세 줄에서 갈린다](../00-threads-inbox/2026-12-02-agent-instruction-layer.md) — 파일에 적은 규칙을 훅(exit 2)으로 강제하는 짝
 - 🤝 이 문서와 함께 쓰기 (0.8): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](2026-11-30-claude-7-agent-patterns.md) — 휴먼인더루프를 '프롬프트'가 아니라 코드 훅으로 강제하는 원칙
 - 🤝 이 문서와 함께 쓰기 (0.7): [Hermes에 Claude Code를 OAuth로 붙이기 — 구독 한도로 무거운 작업 위임](2026-11-28-hermes-claude-code-oauth.md) — Hermes에 붙이는 플러그인 계열 — OAuth 위임과 훅 강제를 같이 설계한다
 - 🤝 이 문서와 함께 쓰기 (0.7): [피클·대시보드 비동기 공유 창구와 다중 에이전트 선점(inbox) 프로토콜](2026-11-29-async-agent-inbox-protocol.md) — inbox 판정 결과를 훅이 읽어 중복 실행을 코드로 차단

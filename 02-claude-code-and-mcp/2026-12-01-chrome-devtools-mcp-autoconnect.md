@@ -238,4 +238,8 @@ claude mcp add chrome-devtools --scope user -- npx -y chrome-devtools-mcp@latest
 - ↔️ 비교/대안 (0.6): [Playwright vs Playwriter — 격리 브라우저를 새로 띄울 것인가, 내 크롬 탭에 붙을 것인가](2026-12-01-playwright-vs-playwriter.md) — 브라우저를 에이전트에 붙이는 세 번째 길 — 확장(Playwriter)·CLI attach(Playwright)와 달리 Chrome이 직접 승인 팝업을 띄우고 프로필 전체를 넘긴다
 - ↔️ 비교/대안 (0.4): [n8n Nod — 내 컴퓨터에 자기 컴퓨터와 브라우저를 들고 있는 오픈소스 개인 비서](../01-agents-and-orchestration/2026-12-01-n8n-nod.md) — 브라우저를 내 크롬에 빌려줄지(autoConnect), 에이전트 전용 컨테이너 Chromium을 들려줄지(Nod)의 갈림
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- ↔️ 비교/대안으로 참조함 (0.6): [Vercel agent-browser — 스크린샷 대신 ref 텍스트, 'CLI + 버전 정합 스킬'의 브라우저판](../00-threads-inbox/2026-12-02-agent-browser-cli.md) — 내 로그인 크롬에 붙는 두 방식(CDP 자동 연결) — 보안 경계가 정반대
+
 <!-- GRAPH_LINKS_END -->
