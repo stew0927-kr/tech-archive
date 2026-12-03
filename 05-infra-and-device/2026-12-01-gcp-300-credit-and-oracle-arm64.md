@@ -139,6 +139,7 @@ relations:
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.7): [실행 계층 — 두뇌(harness)와 손(sandbox)을 나누고, 자율성은 단계별로 준다](../00-threads-inbox/2026-12-02-agent-runtime-harness-sandbox.md) — 격리 실행 환경을 얹을 ARM64 서버 후보(오라클 A1·GCP)
+- 🔗 이 문서를 선행 조건으로 참조함 (0.6): [서버·도커·디스크 감시를 2개 컨테이너로 — Beszel](../00-threads-automation-inbox/2026-12-04-beszel-server-monitoring.md) — 오라클 A1(arm64)에 올릴 때 필요한 이미지 아키텍처 확인이 선행
 - 🤝 이 문서와 함께 쓰기 (0.5): [Google Workspace MCP·CLI GA와 AI Tools Addendum — 2027-02-01부터 에이전트는 MCP로](../00-threads-inbox/2026-12-02-google-workspace-mcp-addendum.md) — 같은 구글 계정 계열의 쿼터·과금 변화를 함께 볼 때
 
 <!-- GRAPH_LINKS_END -->

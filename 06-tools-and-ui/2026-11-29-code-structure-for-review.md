@@ -57,6 +57,7 @@ relations:
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.8): [리뷰 용량 — 에이전트 산출량을 사람이 읽을 수 있는 양으로 제한한다](../00-threads-inbox/2026-12-02-agent-code-review-capacity.md) — '나중에 구조를 뜯어볼' 코드 원칙과 리뷰 용량은 같은 목표의 앞뒤
+- 🤝 이 문서와 함께 쓰기 (0.7): [AI가 기존 코드를 덮어쓸 때 — 먼저 읽기·diff만·한 파일 한 기능](../00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md) — 리뷰 가능한 크기로 파일을 쪼개는 원칙 — 덮어쓰기 사고의 구조적 예방
 - 🤝 이 문서와 함께 쓰기 (0.7): [Spotted in Prod에서 고른 캠포 UI 레퍼런스 7개 — 지도 핀·지도↔리스트·사진 앨범·Liquid Glass 탭·온보딩·경로 애니메이션](2026-12-01-spottedinprod-campo-ui-references.md) — 레퍼런스 값을 컴포넌트 상수로 뽑아 상위 모델이 다시 뜯어볼 수 있게 (캠포 앱 코드)
 
 <!-- GRAPH_LINKS_END -->

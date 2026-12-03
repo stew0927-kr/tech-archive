@@ -122,7 +122,9 @@ Cisco + SmartBear의 대규모 사례 연구(**2,500 리뷰 · 320만 줄 · 개
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🤝 이 문서와 함께 쓰기 (0.7): [PR을 머지 전에 막는 Claude Security GitHub Action — fail_on과 필수 상태 검사](../00-threads-automation-inbox/2026-12-04-claude-security-ci-gate.md) — 사람이 다 읽지 못하는 PR을 막는 두 번째 그물 — 리뷰 용량 문제의 자동화된 하한선
 - 🤝 이 문서와 함께 쓰기 (0.7): [agentproof — "증거 없으면 done 없다", 작업 계약서를 쓰는 에이전트 프로토콜](2026-12-02-agentproof-task-contract.md) — 증거(evidence.md)를 사람이 읽는 단위 — 리뷰 용량과 맞물린다
 - 🤝 이 문서와 함께 쓰기 (0.7): [ServerBench — 에이전트가 만든 것을 어떻게 채점할 것인가 (33회 중 22회만 검증 통과)](2026-12-02-serverbench-agent-eval.md) — 채점 기준(acceptance)을 사람이 읽는 단위·리뷰 용량과 맞물린다
+- ↔️ 비교/대안으로 참조함 (0.4): [테스트 통과 ≠ 머지 가능 — 400개 중 172개(43%)와 동결 평가셋](../00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md) — 저 문서는 리뷰 용량(사람이 몇 줄까지 읽나), 이 문서는 기계 채점 기준 — 병목의 앞뒤
 
 <!-- GRAPH_LINKS_END -->

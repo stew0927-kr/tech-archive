@@ -57,6 +57,7 @@
 - 🤝 이 문서와 함께 쓰기 (0.7): [Dryforge(드라이포지) — 의도에 묶인 bounded autonomy 하네스, 그리고 훅과의 역할 분리](2026-11-29-dryforge-bounded-autonomy.md) — Dryforge는 마크다운 스킬이라 확률적 — 실제 강제는 훅이 맡는다
 - 🤝 이 문서와 함께 쓰기 (0.7): [n8n Nod — 내 컴퓨터에 자기 컴퓨터와 브라우저를 들고 있는 오픈소스 개인 비서](2026-12-01-n8n-nod.md) — Nod의 서버측 trust check는 훅과 같은 자리 — 다만 모델 판단이라 훅만큼 결정적이지 않다는 대조
 - 🤝 이 문서와 함께 쓰기 (0.7): ["나중에 더 똑똑한 모델이 구조를 뜯어볼" 코드 짜기](../06-tools-and-ui/2026-11-29-code-structure-for-review.md) — 결정론적 강제는 코드로 — 같은 원칙의 실행 사례
+- ↔️ 비교/대안으로 참조함 (0.5): [Claude Code 훅 34개 중 값어치 있는 것만 — PreToolUse 차단·async 로깅](../00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md) — 같은 발상을 다른 런타임(Hermes 플러그인)에서 구현한 문서
 - ↔️ 비교/대안으로 참조함 (0.3): [Claude Code 한도 소진 시 갈아타기 — `claude-code-local`(`keep going`)과 `StopFailure` 훅](../02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md) — 같은 '훅으로 강제' 발상이지만 호스트가 다르다(Claude Code vs Hermes)
 
 <!-- GRAPH_LINKS_END -->

@@ -137,5 +137,6 @@ relations:
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 리서치 인덱스 — 3갈래 13문서 + 추가 4갈래 12문서 (2026-12-02)](2026-12-02-threads-research-overview.md) — ④ 실행 계층 상세
 - 🛡️ 이 문서를 안전장치로 참조함 (0.6): [컴팩션 정책 — 400K 기본값·13K 버퍼, 그리고 "폴딩 > 컴팩션"](2026-12-02-compaction-policy-folding.md) — 무인 실행의 '조용한 실패'를 막는 상한(압축 루프·예산)과 함께 본다
 - 🤝 이 문서와 함께 쓰기 (0.6): [Vercel agent-browser — 스크린샷 대신 ref 텍스트, 'CLI + 버전 정합 스킬'의 브라우저판](2026-12-02-agent-browser-cli.md) — 손(sandbox) 계층의 브라우저 실행 기반 후보
+- ↔️ 비교/대안으로 참조함 (0.5): [평가 대상에게 아무것도 모르게 — 설정·기억·도구를 4겹으로 끊는 격리](../00-threads-automation-inbox/2026-12-04-eval-context-isolation.md) — 도커·Dev Container 격리 대신 설정 폴더·플래그만으로 기억 섞임을 끊는 가벼운 경로
 
 <!-- GRAPH_LINKS_END -->

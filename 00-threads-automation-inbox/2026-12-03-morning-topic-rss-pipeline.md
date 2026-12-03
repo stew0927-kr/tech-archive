@@ -108,5 +108,6 @@ relations:
 - 🤝 이 문서와 함께 쓰기 (0.8): [쓰레드 글을 매일 아침 메일로 — RSS.app + n8n 6노드](2026-12-03-threads-rss-mail-digest.md) — 같은 RSS 수집 구조 — 쓰레드 대신 트렌드·뉴스 피드로 바꾼 아침 파이프라인
 - 🤝 이 문서와 함께 쓰기 (0.7): [조용히 비는 큐 — 자동화가 실패를 말하지 않을 때](2026-12-03-silent-queue-deadmans-switch.md) — 0건 수집을 성공으로 끝내지 않는 실제 사례(UA 차단)
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 자동화 인덱스 — 콘텐츠·발행·수집 8건 + AI·브라우저·업무 8건 (2026-12-03)](2026-12-03-threads-automation-overview.md) — API 키 없이 수집하는 최소 구성(실측 포함)
+- 🤝 이 문서와 함께 쓰기 (0.6): [PDF를 RAG용 마크다운·JSON으로 — OpenDataLoader PDF와 Docling](2026-12-04-pdf-parsing-opendataloader-docling.md) — 수집 파이프라인에 'PDF → 표 구조 보존 마크다운' 단계를 붙이는 자리
 
 <!-- GRAPH_LINKS_END -->

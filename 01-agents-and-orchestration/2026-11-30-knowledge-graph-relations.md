@@ -105,8 +105,10 @@ relations:
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🛡️ 이 문서를 안전장치로 참조함 (0.7): [PR마다 HTML·링크 자동 검사 + Ruleset 필수 통과 — 사람 눈을 대신하는 결정론](../00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md) — 이 아카이브는 링크 오타가 곧 그래프 오류 — 상대 링크 검사가 relations 무결성의 안전장치
 - 🤝 이 문서와 함께 쓰기 (0.7): [기억은 무엇을 남길까 — 413개 노트가 배지 1개, 9개가 배지 4개](../00-threads-inbox/2026-12-02-agent-memory-salience.md) — 위키 밀도·상호 링크가 검색 비용을 줄인다 — 토픽 인덱스 운영과 같은 원리
 - 🤝 이 문서와 함께 쓰기 (0.7): [Basic Memory — 마크다운 폴더 하나를 모든 AI의 공용 기억으로 (Claude 아티팩트 세팅 가이드 정리 + 우리 환경 비교)](2026-11-30-basic-memory-mcp.md) — 같은 '문서를 잇는 지식 그래프'지만 이쪽은 가중치·관계 타입이 없는 [[링크]] 수준 — 대체가 아니라 역할 분담
+- 🤝 이 문서와 함께 쓰기 (0.5): [Skills over MCP — 스킬 원본을 n8n 한곳에 두기](../00-threads-automation-inbox/2026-12-04-skills-over-mcp-n8n.md) — '원본이 여러 곳에 복사되면 최신이 갈린다'는 같은 원칙 — 문서는 relations, 스킬은 Hub
 
 <!-- GRAPH_LINKS_END -->
 ```

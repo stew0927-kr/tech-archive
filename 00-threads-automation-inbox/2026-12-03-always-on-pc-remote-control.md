@@ -103,5 +103,7 @@ relations:
 
 - 🔗 이 문서를 선행 조건으로 참조함 (0.8): [Aside — 사내 업무를 브라우저 에이전트로 옮긴 5가지 이유](2026-12-03-aside-browser-agent-adoption.md) — 루틴·원격 실행은 'Aside가 켜진 PC'가 살아 있어야 한다 — 상시 PC가 전제
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 자동화 인덱스 — 콘텐츠·발행·수집 8건 + AI·브라우저·업무 8건 (2026-12-03)](2026-12-03-threads-automation-overview.md) — '폰으로 다 된다'의 전제 — 실행 위치 구분
+- 🤝 이 문서와 함께 쓰기 (0.7): [원격 MCP로 GPU 여러 대에 실험 큐 — CQ](2026-12-04-remote-mcp-gpu-queue.md) — '폰에서 실행'의 두 갈래 — 저 문서는 세션 유지, 이 문서는 실행을 서버에 위임하고 대화는 닫는다
+- ↔️ 비교/대안으로 참조함 (0.5): [기존 웹앱에 MCP 서버를 얹어 Claude에 연결 — stateless·토큰·도구 함정](2026-12-04-webapp-mcp-server-stateless.md) — '폰에서 관제실 조회'의 두 경로 — 상시 PC·유료 vs 공개 HTTPS·무료 커넥터 1개
 
 <!-- GRAPH_LINKS_END -->

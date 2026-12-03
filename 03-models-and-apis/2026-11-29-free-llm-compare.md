@@ -62,5 +62,6 @@ relations:
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [판촉 쇼츠 커스토머 페르소나 검수 — 렌더 전·후 2단계 품질 필터 설계](../04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md) — 무료 티어는 입력이 학습에 쓰일 수 있다 — 남의 상품 영상을 무료 모델에 올리지 않는 안전선
 - 🤝 이 문서와 함께 쓰기 (0.7): [Gemini 4 Neon 대시보드 오케스트레이터 설계 (Orca/agy + Groq 라우터)](../01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) — Groq 라우터 모델의 무료 한도·품질 근거
 - 🛡️ 이 문서를 안전장치로 참조함 (0.5): [CLI-Anything & CLI-Hub — GUI 데스크톱 앱을 에이전트용 CLI로 바꾸는 하네스](../02-claude-code-and-mcp/2026-12-01-cli-anything.md) — /cli-anything 7단계 자동 생성은 토큰 소모가 커서 Claude Pro 한도 관리 필요
+- ↔️ 비교/대안으로 참조함 (0.5): [소형 92.13% vs 대형 90.70% — 모델보다 하네스, 증류보다 라우팅](../00-threads-automation-inbox/2026-12-04-small-model-harness-first.md) — 어떤 모델이 싼가의 비교표 vs '모델보다 하네스를 먼저 손대라'는 우선순위 판단
 
 <!-- GRAPH_LINKS_END -->

@@ -104,4 +104,8 @@ relations:
 - 🛡️ 안전장치 (0.7): [조용히 비는 큐 — 자동화가 실패를 말하지 않을 때](2026-12-03-silent-queue-deadmans-switch.md) — 월간 갱신 데이터라 '최신'으로 오인하면 조용한 실패 — 확인 시점·출처를 남긴다
 - 🤝 함께 쓰기 (0.7): [국토지리정보원 영상지도 API vs 브이월드 — 키 발급과 연동 구조](../05-infra-and-device/2026-11-16-vworld-ngii-api.md) — 같은 국내 공공 API 사용 패턴 — 키 발급·시군구/법정동 코드·응답 파싱
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.5): [PDF를 RAG용 마크다운·JSON으로 — OpenDataLoader PDF와 Docling](2026-12-04-pdf-parsing-opendataloader-docling.md) — '공공 API 먼저, 문서 파싱 다음, 스크래핑 마지막' 순서의 가운데 단계
+
 <!-- GRAPH_LINKS_END -->

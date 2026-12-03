@@ -116,4 +116,8 @@ relations:
 - 🤝 함께 쓰기 (0.7): [headroom — LLM에 보내기 전 긴 로그·JSON을 가역 압축 (Neon $10 API · Hermes 적용)](../01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) — Response Projection·점진적 발견은 출력·스키마 쪽 토큰 절감(입력 압축과 직교)
 - 🤝 함께 쓰기 (0.6): [MCP 4종 조사 — 구글·Composio·Baalda·(미확인)hapoprame](../02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md) — MCP 서버 종류·운영 형태의 기본 분류
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🔗 이 문서를 선행 조건으로 참조함 (0.6): [기존 웹앱에 MCP 서버를 얹어 Claude에 연결 — stateless·토큰·도구 함정](../00-threads-automation-inbox/2026-12-04-webapp-mcp-server-stateless.md) — 툴 표면은 최소로, 기본은 차단 — 노출 도구 수를 정하는 선행 원칙
+
 <!-- GRAPH_LINKS_END -->

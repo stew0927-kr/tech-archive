@@ -112,4 +112,8 @@ claude mcp add --transport http n8n-mcp https://<your-n8n-domain>/mcp-server/htt
 - 🔗 필수 선행 (0.7): [n8n Nod — 내 컴퓨터에 자기 컴퓨터와 브라우저를 들고 있는 오픈소스 개인 비서](../01-agents-and-orchestration/2026-12-01-n8n-nod.md) — n8n을 실행 엔진으로 두는 전제
 - 🤝 함께 쓰기 (0.7): [HyCLI — 웹사이트를 결정론적 CLI·MCP로 바꿔 에이전트에 쥐여주기](2026-12-03-hycli-deterministic-cli-mcp.md) — 둘 다 '에이전트가 도구를 만드는' MCP 표면 — 만든 뒤 사람이 읽는 절차가 필요
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- ↔️ 비교/대안으로 참조함 (0.5): [Skills over MCP — 스킬 원본을 n8n 한곳에 두기](2026-12-04-skills-over-mcp-n8n.md) — n8n을 '워크플로 편집 도구'로 쓰는 안 vs '스킬 배포 채널'로 쓰는 새 기능
+
 <!-- GRAPH_LINKS_END -->

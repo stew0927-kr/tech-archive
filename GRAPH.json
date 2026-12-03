@@ -2,14 +2,14 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 106,
-    "edges": 307,
+    "documents": 123,
+    "edges": 383,
     "not_connected": 1,
     "by_type": {
-      "synergy": 187,
-      "depends_on": 29,
-      "guards": 45,
-      "alternative": 46
+      "synergy": 234,
+      "depends_on": 38,
+      "guards": 54,
+      "alternative": 57
     }
   },
   "types": {
@@ -74,7 +74,7 @@
         "#보안"
       ],
       "out_degree": 4,
-      "in_degree": 2
+      "in_degree": 4
     },
     {
       "id": "00-threads-automation-inbox/2026-12-03-apps-script-price-watch.md",
@@ -129,7 +129,7 @@
         "#개인정보"
       ],
       "out_degree": 3,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
@@ -167,7 +167,7 @@
         "#Univer"
       ],
       "out_degree": 3,
-      "in_degree": 1
+      "in_degree": 3
     },
     {
       "id": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
@@ -205,7 +205,7 @@
         "#실측"
       ],
       "out_degree": 3,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md",
@@ -223,7 +223,7 @@
         "#보안"
       ],
       "out_degree": 4,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "00-threads-automation-inbox/2026-12-03-notion-batch-personal-mail.md",
@@ -259,7 +259,7 @@
         "#브라우저자동화"
       ],
       "out_degree": 4,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
@@ -277,7 +277,7 @@
         "#게이트"
       ],
       "out_degree": 3,
-      "in_degree": 9
+      "in_degree": 12
     },
     {
       "id": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
@@ -315,7 +315,7 @@
         "#검증"
       ],
       "out_degree": 10,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
@@ -353,6 +353,331 @@
       ],
       "out_degree": 4,
       "in_degree": 0
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-beszel-server-monitoring.md",
+      "category": "00-threads-automation-inbox",
+      "title": "서버·도커·디스크 감시를 2개 컨테이너로 — Beszel",
+      "date": "2026-12-04",
+      "summary": "디스크는 **소리 없이 차다가 서버를 먹통으로 만든다** — Beszel은 hub + agent 2개 컨테이너(MIT, agent 이미지 arm64 4.03MB)로 CPU·메모리·디스크·도커 컨테이너·S.M.A.R.T.를 보고 **Shoutrrr URL 한 줄로 20여 종 알림**을 붙인다. S.M.A.R.T.는 `:alpine` 이미지, 호스트 네트워크 통계는 host 모드가 전제",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#모니터링",
+        "#Beszel",
+        "#Docker",
+        "#디스크",
+        "#Shoutrrr",
+        "#오픈소스"
+      ],
+      "out_degree": 4,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md",
+      "category": "00-threads-automation-inbox",
+      "title": "Claude Code 훅 34개 중 값어치 있는 것만 — PreToolUse 차단·async 로깅",
+      "date": "2026-12-04",
+      "summary": "훅 이벤트는 작성 시점 **27개 → 2026-12-04 문서 기준 34개**로 늘었지만 결론은 \"**도구가 자동화를 허락한다고 자동화하지 마라**\" — 값어치 있는 건 **`PreToolUse` 차단(rm·force push·DROP·WHERE 없는 DELETE)**, **`PostToolUse` async 감사 로그**, **`Stop` async 알림** 정도이고, 훅은 ① 유지보수 대상 ② 실패해도 조용함 ③ 매 호출에 지연을 더한다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#ClaudeCodeHooks",
+        "#PreToolUse",
+        "#가드레일",
+        "#async",
+        "#보안",
+        "#하네스"
+      ],
+      "out_degree": 3,
+      "in_degree": 2
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-claude-security-ci-gate.md",
+      "category": "00-threads-automation-inbox",
+      "title": "PR을 머지 전에 막는 Claude Security GitHub Action — fail_on과 필수 상태 검사",
+      "date": "2026-12-04",
+      "summary": "Claude Code 보안 플러그인을 **GitHub Actions 잡**으로 돌려 PR 변경분을 스캔하고 `fail_on` 기준을 넘으면 잡을 실패시켜 머지를 막는다 — 머지를 실제로 막으려면 **Ruleset 필수 상태 검사** 등록이 따로 필요하고, **유료 플랜 또는 API 키가 전제**이며, **공개 저장소에서는 리뷰가 취약점을 공개**할 수 있다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#GitHubActions",
+        "#ClaudeSecurity",
+        "#보안",
+        "#Ruleset",
+        "#PR게이트",
+        "#비용"
+      ],
+      "out_degree": 3,
+      "in_degree": 2
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "category": "00-threads-automation-inbox",
+      "title": "\"이러면 끝\" 한 줄 + 되돌리기 — 감시 노동을 줄이는 두 장치",
+      "date": "2026-12-04",
+      "summary": "에이전트를 못 믿어 들여다보는 건 성격이 아니라 **기준과 롤백의 문제** — \"테스트 다 통과하면 끝\", \"이 폴더만 수정\" 같은 **한 줄**과 **작업 전 커밋**이 감시 노동을 줄인다. 단 체크포인트는 Bash 변경·서브에이전트 편집을 복구하지 못하므로 **git이 1차 롤백**",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#완료조건",
+        "#롤백",
+        "#git",
+        "#StopHook",
+        "#체크포인트",
+        "#에이전트위임"
+      ],
+      "out_degree": 4,
+      "in_degree": 4
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-eval-context-isolation.md",
+      "category": "00-threads-automation-inbox",
+      "title": "평가 대상에게 아무것도 모르게 — 설정·기억·도구를 4겹으로 끊는 격리",
+      "date": "2026-12-04",
+      "summary": "CLI로 바꿔도 데스크톱 앱과 **같은 설정 폴더**를 읽으므로 격리는 저절로 생기지 않는다 — `CLAUDE_CONFIG_DIR` 분리 + `--bare`(auto memory·CLAUDE.md 스킵) + `--tools`/`--disallowedTools` + `--restricted`가 게시글의 4겹을 실제 플래그로 옮긴 형태다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#검증",
+        "#격리",
+        "#ClaudeCode",
+        "#CLAUDE_CONFIG_DIR",
+        "#평가",
+        "#하네스"
+      ],
+      "out_degree": 4,
+      "in_degree": 2
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "category": "00-threads-automation-inbox",
+      "title": "테스트 통과 ≠ 머지 가능 — 400개 중 172개(43%)와 동결 평가셋",
+      "date": "2026-12-04",
+      "summary": "테스트를 통과한 AI 수정 400개 중 **바로 머지 가능한 건 172개(43%)** — 과거 PR로 시험지를 만들어 **채점 전에 얼려야** 하고, 지시문 한 장을 고치는 것만으로 같은 모델이 **23%→49%**까지 오른다. 테스트 통과는 하한선이지 상한선이 아니다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#평가",
+        "#벤치마크",
+        "#코드리뷰",
+        "#merge-ready",
+        "#trustworthy",
+        "#논문"
+      ],
+      "out_degree": 4,
+      "in_degree": 3
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "category": "00-threads-automation-inbox",
+      "title": "자동화를 갈아탄 첫날 — \"끈 것만 있고 켠 게 없었다\"",
+      "date": "2026-12-04",
+      "summary": "자동화 이관의 실패는 \"돌다가 멈춤\"이 아니라 **\"아무것도 시작되지 않음\"** — 끄기 전에 \"내일 새벽엔 누가 하지?\"를 적고, 새 작업의 **첫 실행 시각을 사람이 확인**해야 한다. 실패 알림은 실행이 있어야 울리므로 등록 여부는 그 앞의 별도 층이다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#이관",
+        "#스케줄",
+        "#n8n",
+        "#무음실패",
+        "#Healthchecks",
+        "#운영"
+      ],
+      "out_degree": 4,
+      "in_degree": 2
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
+      "category": "00-threads-automation-inbox",
+      "title": "AI가 기존 코드를 덮어쓸 때 — 먼저 읽기·diff만·한 파일 한 기능",
+      "date": "2026-12-04",
+      "summary": "사고의 원인은 AI가 **파일을 통째로 다시 쓰는 것** — ① 작업 전 커밋으로 되돌릴 지점 ② \"먼저 읽고 바뀔 부분만 diff\" 규칙 ③ 한 파일 한 기능(200줄 내외) ④ 텍스트 입출력은 `encoding=\"utf-8\"` 명시, 네 가지를 같이 걸어야 잡힌다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#코드생성",
+        "#CLAUDE.md",
+        "#GEMINI.md",
+        "#git",
+        "#diff",
+        "#인코딩",
+        "#cp949"
+      ],
+      "out_degree": 4,
+      "in_degree": 2
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-pdf-parsing-opendataloader-docling.md",
+      "category": "00-threads-automation-inbox",
+      "title": "PDF를 RAG용 마크다운·JSON으로 — OpenDataLoader PDF와 Docling",
+      "date": "2026-12-04",
+      "summary": "PDF 파싱은 **글자를 읽는 일(OCR)과 값의 위치를 아는 일(파싱)** 이 다르다 — OpenDataLoader PDF가 자체 벤치 0.907(1위)·0.463초/페이지로 앞서고, 복잡 표·스캔본은 로컬 `docling-fast` 하이브리드로 넘긴다. **Java 11+·Python 3.11+** 필요, **HWP는 아직 미지원**, 0원(Apache-2.0)",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#PDF파싱",
+        "#OpenDataLoader",
+        "#Docling",
+        "#OCR",
+        "#RAG",
+        "#오픈소스"
+      ],
+      "out_degree": 3,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md",
+      "category": "00-threads-automation-inbox",
+      "title": "PR마다 HTML·링크 자동 검사 + Ruleset 필수 통과 — 사람 눈을 대신하는 결정론",
+      "date": "2026-12-04",
+      "summary": "Approve는 사람 눈에 의존하므로 닫는 태그 하나·깨진 링크 하나가 새어 나간다 — `html-validate@11` + `lychee-action@v2 --offline`을 PR마다 돌리고 **Ruleset의 `Require status checks`로 필수**로 걸면, 승인이 있어도 검사가 빨간 동안 `Merging is blocked` 된다. **공개 저장소 러너는 무료**, 비공개 Free는 월 **$12** 포함 컴퓨팅",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#GitHubActions",
+        "#Ruleset",
+        "#lychee",
+        "#html-validate",
+        "#CI",
+        "#링크검사"
+      ],
+      "out_degree": 3,
+      "in_degree": 2
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
+      "category": "00-threads-automation-inbox",
+      "title": "원격 MCP로 GPU 여러 대에 실험 큐 — CQ",
+      "date": "2026-12-04",
+      "summary": "AI 앱 쪽엔 아무것도 설치하지 않고 **원격 MCP 주소 하나**로 여러 대의 GPU를 훑어 빈 GPU를 찾고, 실험을 큐에 넣고, 대화를 닫아도 계속 돌게 한다(CQ) — 대안은 Slurm이지만 작성자는 \"너무 복잡\"하다고 본다. **공개 라이선스 없음·호스팅 엔드포인트 로그인 필요**라 신뢰 검토 전 운영 투입은 금지",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#MCP",
+        "#원격MCP",
+        "#GPU",
+        "#실험큐",
+        "#Slurm",
+        "#오픈소스"
+      ],
+      "out_degree": 4,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-skills-over-mcp-n8n.md",
+      "category": "00-threads-automation-inbox",
+      "title": "Skills over MCP — 스킬 원본을 n8n 한곳에 두기",
+      "date": "2026-12-04",
+      "summary": "n8n이 **2026-12-02** Skills over MCP를 미리보기로 공개 — 스킬을 n8n 한곳에 두고 지원 클라이언트가 MCP 연결로 읽는다. 단 **프리뷰**(운영 의존 비권장), 클라이언트별 자동 로드 편차, **스크립트는 보관만 하고 실행하지 않는다**, Enterprise 미지원",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#n8n",
+        "#MCP",
+        "#Skills",
+        "#SEP-2640",
+        "#프리뷰",
+        "#스킬배포"
+      ],
+      "out_degree": 3,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "category": "00-threads-automation-inbox",
+      "title": "소형 92.13% vs 대형 90.70% — 모델보다 하네스, 증류보다 라우팅",
+      "date": "2026-12-04",
+      "summary": "도메인 특화 978문항에서 소형·대형 차이는 **1.43%p**(92.13 vs 90.70)이고, 소스를 주면 \"유효 응답 정답률\"은 99%대로 오르지만 **전체 정답률은 오히려 떨어진다** — 우선순위는 증류·모델 교체가 아니라 **에이전트 하네스 최적화**, 그다음 소형 1단 + 대형 에스컬레이션",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#로컬LLM",
+        "#모델라우팅",
+        "#하네스",
+        "#FrugalGPT",
+        "#RouteLLM",
+        "#비용"
+      ],
+      "out_degree": 4,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "category": "00-threads-automation-inbox",
+      "title": "자동화 상태를 SQLite 한 파일로 — WAL·Litestream 백업·내구성 워크플로",
+      "date": "2026-12-04",
+      "summary": "\"durable execution이 durable infrastructure를 요구하는 건 아니다 — **오래 남아야 하는 건 컴퓨트가 아니라 워크플로 상태**\" — 상태를 SQLite 한 파일에 트랜잭션으로 남기고 **Litestream이 WAL 변경분을 S3 호환 스토리지로 비동기 복제**한다. 단 **동시 쓰기 1개** 제약과 **비동기 복제 지연**은 그대로이고 Honker는 **알파**",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#SQLite",
+        "#Litestream",
+        "#WAL",
+        "#큐",
+        "#내구성",
+        "#백업"
+      ],
+      "out_degree": 4,
+      "in_degree": 3
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "category": "00-threads-automation-inbox",
+      "title": "쓰레드 자동화 인덱스 — 검증·완료조건 8건 + 개발자 파이프라인 8건 (2026-12-04)",
+      "date": "2026-12-04",
+      "summary": "쓰레드에서 새로 나온 자동화 **16건**을 4섹션 문서로 편입했다 — 관통 결론은 **\"자동화의 값은 '무엇을 자동화했나'가 아니라 '어디서 멈추게 했나'에서 나온다\"**: AI 리뷰는 머지를 막는 상태 검사로, 문서 파싱은 구조를 지키는 파서로, 서버 감시는 디스크가 차기 전 알림으로, 자동화 상태는 SQLite 한 파일로, 화면 검증은 같은 환경의 기준 스크린샷으로, 에이전트는 훅으로, 웹앱은 MCP로",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#리서치",
+        "#인덱스",
+        "#검증",
+        "#CI",
+        "#모니터링",
+        "#MCP",
+        "#무료한도"
+      ],
+      "out_degree": 19,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-visual-regression-playwright.md",
+      "category": "00-threads-automation-inbox",
+      "title": "시각 회귀 테스트 — 화면이 깨졌는지 기계가 본다 (Playwright 기준 스크린샷)",
+      "date": "2026-12-04",
+      "summary": "비교 엔진은 **Playwright 내장 `toHaveScreenshot()`이 무료**고, 기준 스크린샷은 **테스트 옆에 git으로 커밋**한다 — 단 렌더링이 OS·버전·설정·하드웨어·헤드리스 여부에 따라 달라지므로 **기준을 만든 같은 환경**에서 돌려야 하고, SaaS(SmartUI)의 무료 2,000장은 **평생 총량**이며 PR 체크는 유료 항목으로 보인다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#Playwright",
+        "#시각회귀",
+        "#스크린샷",
+        "#SmartUI",
+        "#CI",
+        "#비용"
+      ],
+      "out_degree": 3,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-04-webapp-mcp-server-stateless.md",
+      "category": "00-threads-automation-inbox",
+      "title": "기존 웹앱에 MCP 서버를 얹어 Claude에 연결 — stateless·토큰·도구 함정",
+      "date": "2026-12-04",
+      "summary": "별도 서버를 세우지 않고 기존 웹앱에 `/api/mcp` 한 경로를 더해 Claude 커스텀 커넥터로 붙인다 — `StreamableHTTPServerTransport({ sessionIdGenerator: undefined })`로 **stateless**면 재시작·다중 인스턴스에서 세션이 깨지지 않고, **Bearer 토큰**과 **읽기 전용 도구**가 전제다. Free 플랜은 **커스텀 커넥터 1개**",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#MCP",
+        "#커스텀커넥터",
+        "#TypeScript",
+        "#stateless",
+        "#인증",
+        "#무료한도"
+      ],
+      "out_degree": 3,
+      "in_degree": 2
     },
     {
       "id": "00-threads-inbox/2026-12-02-agent-browser-cli.md",
@@ -393,7 +718,7 @@
         "#에이전트커밋"
       ],
       "out_degree": 4,
-      "in_degree": 2
+      "in_degree": 4
     },
     {
       "id": "00-threads-inbox/2026-12-02-agent-governance-registry.md",
@@ -477,7 +802,7 @@
         "#옵시디언"
       ],
       "out_degree": 4,
-      "in_degree": 5
+      "in_degree": 6
     },
     {
       "id": "00-threads-inbox/2026-12-02-agent-runtime-harness-sandbox.md",
@@ -500,7 +825,7 @@
         "#Threads"
       ],
       "out_degree": 5,
-      "in_degree": 6
+      "in_degree": 7
     },
     {
       "id": "00-threads-inbox/2026-12-02-agent-verification-layer.md",
@@ -522,7 +847,7 @@
         "#Threads"
       ],
       "out_degree": 4,
-      "in_degree": 8
+      "in_degree": 9
     },
     {
       "id": "00-threads-inbox/2026-12-02-agentproof-task-contract.md",
@@ -543,7 +868,7 @@
         "#AGENTS.md"
       ],
       "out_degree": 4,
-      "in_degree": 2
+      "in_degree": 4
     },
     {
       "id": "00-threads-inbox/2026-12-02-automation-bottleneck-review-queue.md",
@@ -647,7 +972,7 @@
         "#CHANGELOG"
       ],
       "out_degree": 5,
-      "in_degree": 0
+      "in_degree": 4
     },
     {
       "id": "00-threads-inbox/2026-12-02-google-workspace-mcp-addendum.md",
@@ -747,7 +1072,7 @@
         "#캐시경계"
       ],
       "out_degree": 5,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "00-threads-inbox/2026-12-02-multi-agent-orchestration-topology.md",
@@ -814,7 +1139,7 @@
         "#CMU"
       ],
       "out_degree": 4,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "00-threads-inbox/2026-12-02-solo-business-rule-files.md",
@@ -855,7 +1180,7 @@
         "#인덱스"
       ],
       "out_degree": 9,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "00-threads-inbox/2026-12-02-uber-mcp-gateway.md",
@@ -876,7 +1201,7 @@
         "#에이전트도구"
       ],
       "out_degree": 4,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "01-agents-and-orchestration/2026-11-27-openjarvis.md",
@@ -1087,7 +1412,7 @@
         "#에이전트안정화"
       ],
       "out_degree": 0,
-      "in_degree": 18
+      "in_degree": 19
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-orca.md",
@@ -1126,7 +1451,7 @@
         "#MCP"
       ],
       "out_degree": 8,
-      "in_degree": 15
+      "in_degree": 18
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
@@ -1213,7 +1538,7 @@
         "#control-room"
       ],
       "out_degree": 3,
-      "in_degree": 2
+      "in_degree": 4
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-srs-quiz-reminder-pattern.md",
@@ -1287,7 +1612,7 @@
         "#설치경로"
       ],
       "out_degree": 1,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-16-agent-instruction-file-limits.md",
@@ -1302,7 +1627,7 @@
         "#팩트체크"
       ],
       "out_degree": 0,
-      "in_degree": 2
+      "in_degree": 4
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-17-codex-guide-and-connectors.md",
@@ -1376,7 +1701,7 @@
         "#설치"
       ],
       "out_degree": 0,
-      "in_degree": 6
+      "in_degree": 7
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-26-design-skills-5.md",
@@ -1571,7 +1896,7 @@
         "#campo"
       ],
       "out_degree": 5,
-      "in_degree": 7
+      "in_degree": 8
     },
     {
       "id": "03-models-and-apis/2026-11-29-free-llm-compare.md",
@@ -1588,7 +1913,7 @@
         "#Hermes"
       ],
       "out_degree": 1,
-      "in_degree": 6
+      "in_degree": 7
     },
     {
       "id": "03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md",
@@ -1777,7 +2102,7 @@
         "#Trina"
       ],
       "out_degree": 1,
-      "in_degree": 3
+      "in_degree": 5
     },
     {
       "id": "05-infra-and-device/2026-11-28-mac-mini.md",
@@ -1868,7 +2193,7 @@
         "#백업"
       ],
       "out_degree": 1,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "05-infra-and-device/2026-11-29-shizuku-autojs6.md",
@@ -1905,7 +2230,7 @@
         "#비용"
       ],
       "out_degree": 6,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
@@ -1935,7 +2260,7 @@
         "#shorts-pipeline"
       ],
       "out_degree": 2,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "06-tools-and-ui/2026-12-01-spottedinprod-agent-workflow.md",
@@ -1974,7 +2299,7 @@
         "#클로드코드"
       ],
       "out_degree": 3,
-      "in_degree": 0
+      "in_degree": 1
     }
   ],
   "edges": [
@@ -2453,6 +2778,538 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "n8n을 개인 기록·비서 계층의 실행 엔진으로 쓰는 관점"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-beszel-server-monitoring.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "관측은 두 층 — Beszel은 '자원', dead man's switch는 '작업 생존'. 둘 다 있어야 '서버는 멀쩡한데 큐가 빈' 상태를 잡는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-beszel-server-monitoring.md",
+      "target": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "서버에 도커를 올린 뒤 바로 붙이는 감시 계층"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-beszel-server-monitoring.md",
+      "target": "05-infra-and-device/2026-11-29-oracle-free-tier-risks.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "무료 티어에서 '모르고 용량이 차는' 사고를 알림으로 막는 안전장치"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-beszel-server-monitoring.md",
+      "target": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "오라클 A1(arm64)에 올릴 때 필요한 이미지 아키텍처 확인이 선행"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md",
+      "target": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "type": "guards",
+      "weight": 0.7,
+      "note": "Stop hook으로 완료를 강제하는 처방의 실행 층 — 단 실패 시 통과 기본값을 검증해야 한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md",
+      "target": "00-threads-inbox/2026-12-02-deterministic-gating-sandbox.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "'결정론적 게이트'를 훅 이벤트·JSON 응답으로 구현하는 실제 레퍼런스"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md",
+      "target": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "같은 발상을 다른 런타임(Hermes 플러그인)에서 구현한 문서"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-claude-security-ci-gate.md",
+      "target": "00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 Ruleset 필수 검사 계열 — 링크·태그는 결정론으로, 취약점 의미 판단은 LLM으로 나눈다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-claude-security-ci-gate.md",
+      "target": "00-threads-inbox/2026-12-02-agent-code-review-capacity.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "사람이 다 읽지 못하는 PR을 막는 두 번째 그물 — 리뷰 용량 문제의 자동화된 하한선"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-claude-security-ci-gate.md",
+      "target": "00-threads-inbox/2026-12-02-deterministic-gating-sandbox.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "LLM 스캔 대신 SQL·rm 같은 위험 명령을 규칙으로 막는 결정론적 게이트와 역할이 다르다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "target": "00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md",
+      "type": "guards",
+      "weight": 0.7,
+      "note": "훅은 실패해도 조용하고 매 호출에 지연을 더한다 — 완료 강제에 쓸 훅을 고르는 기준"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "target": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "'작업 전 커밋'이 롤백 지점을 만들고, diff 규칙이 그 지점을 읽게 만든다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "target": "00-threads-inbox/2026-12-02-agentproof-task-contract.md",
+      "type": "depends_on",
+      "weight": 0.7,
+      "note": "'증거 없으면 done 없다'는 계약이 있어야 done_line이 검사 가능한 문장이 된다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "target": "00-threads-inbox/2026-12-02-deterministic-gating-sandbox.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "완료 조건을 기계적으로 강제하는 Stop hook·권한 deny가 이 문서의 실행 층"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-eval-context-isolation.md",
+      "target": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "동결 평가셋을 돌릴 때 채점자 쪽 context를 끊는 실행 절차가 이 문서"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-eval-context-isolation.md",
+      "target": "00-threads-inbox/2026-12-02-agent-runtime-harness-sandbox.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "도커·Dev Container 격리 대신 설정 폴더·플래그만으로 기억 섞임을 끊는 가벼운 경로"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-eval-context-isolation.md",
+      "target": "00-threads-inbox/2026-12-02-agent-verification-layer.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "maker≠checker의 전제 — 검증자가 작업자의 context를 물려받으면 같은 착각을 검증한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-eval-context-isolation.md",
+      "target": "02-claude-code-and-mcp/2026-11-16-agent-instruction-file-limits.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "상위 디렉터리 CLAUDE.md가 자동 로드되는 성질이 격리를 깨는 경로 — --bare로 차단"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "target": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "'끝'의 기준을 테스트에서 머지 가능·trustworthy로 올리는 근거"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "target": "00-threads-automation-inbox/2026-12-04-eval-context-isolation.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "평가셋을 돌리는 채점자가 작업자의 기억·지시문을 물려받으면 점수가 오염된다 — 격리가 선행 조건"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "target": "00-threads-inbox/2026-12-02-agent-code-review-capacity.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "저 문서는 리뷰 용량(사람이 몇 줄까지 읽나), 이 문서는 기계 채점 기준 — 병목의 앞뒤"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "target": "00-threads-inbox/2026-12-02-serverbench-agent-eval.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "같은 '기준선을 동결하고 품질÷비용으로 본다' 계열 — ServerBench는 지표, 이 문서는 채점 3축"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "alternative",
+      "weight": 0.7,
+      "note": "저 문서는 '돌았는데 0건', 여기는 '스케줄 자체가 없음' — 감시자는 감시 대상의 등록 여부를 모른다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "target": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "job registry(last_success_at·first_run_at)를 파일이 아닌 표로 두면 이관 누락이 조회로 잡힌다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "16건 관통 결론 중 '실패는 없음에서 온다'의 두 번째 층(등록)을 맡는 문서"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "Phase 2 게이트에 '스케줄 존재·enabled 확인'을 넣는 근거"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
+      "target": "00-threads-automation-inbox/2026-12-03-excel-bulk-edit-3step.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "같은 '대량 수정 안전' 문제지만 대상이 데이터가 아니라 코드 생성 에이전트의 편집 범위"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
+      "target": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "type": "guards",
+      "weight": 0.7,
+      "note": "작업 전 커밋이 있어야 diff로 되돌린다 — 되돌리기 지점 없는 규칙은 규칙이 아니다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
+      "target": "02-claude-code-and-mcp/2026-11-16-agent-instruction-file-limits.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "CLAUDE.md/GEMINI.md에 규칙을 고정하는 위치와 길이 한도 — 200줄 권장이 준수율의 전제"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
+      "target": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "리뷰 가능한 크기로 파일을 쪼개는 원칙 — 덮어쓰기 사고의 구조적 예방"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-pdf-parsing-opendataloader-docling.md",
+      "target": "00-threads-automation-inbox/2026-12-03-building-register-api-automation.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "'공공 API 먼저, 문서 파싱 다음, 스크래핑 마지막' 순서의 가운데 단계"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-pdf-parsing-opendataloader-docling.md",
+      "target": "00-threads-automation-inbox/2026-12-03-excel-bulk-edit-3step.md",
+      "type": "guards",
+      "weight": 0.3,
+      "note": "표 데이터를 다룰 때의 공통 함정 — 병합 셀·서식·백업 없이 일괄 수정 금지"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-pdf-parsing-opendataloader-docling.md",
+      "target": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "수집 파이프라인에 'PDF → 표 구조 보존 마크다운' 단계를 붙이는 자리"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md",
+      "target": "00-threads-automation-inbox/2026-12-04-claude-security-ci-gate.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 Ruleset 필수 검사 계열 — 링크·태그는 결정론으로 먼저, LLM 리뷰는 판단이 필요한 곳에"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md",
+      "target": "00-threads-inbox/2026-12-02-deterministic-gating-sandbox.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "LLM 없이 규칙으로 잡을 수 있는 검사를 먼저 CI로 옮기는 원칙"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md",
+      "target": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
+      "type": "guards",
+      "weight": 0.7,
+      "note": "이 아카이브는 링크 오타가 곧 그래프 오류 — 상대 링크 검사가 relations 무결성의 안전장치"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
+      "target": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "'폰에서 실행'의 두 갈래 — 저 문서는 세션 유지, 이 문서는 실행을 서버에 위임하고 대화는 닫는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
+      "target": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "'run → 결과 기록 → 나중에 비교'는 실행 이력 표가 있어야 재현된다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
+      "target": "00-threads-automation-inbox/2026-12-04-webapp-mcp-server-stateless.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "원격으로 실행·파일 쓰기를 노출하는 MCP의 공통 위험 — 읽기 전용·최소 권한·신뢰 검토"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
+      "target": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "정식 스케줄러(Slurm)와 대화형 원격 MCP 중 무엇을 쓸지 — 공정성·회계가 필요하면 Slurm"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-skills-over-mcp-n8n.md",
+      "target": "00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "n8n을 '워크플로 편집 도구'로 쓰는 안 vs '스킬 배포 채널'로 쓰는 새 기능"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-skills-over-mcp-n8n.md",
+      "target": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "'원본이 여러 곳에 복사되면 최신이 갈린다'는 같은 원칙 — 문서는 relations, 스킬은 Hub"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-skills-over-mcp-n8n.md",
+      "target": "02-claude-code-and-mcp/2026-11-15-skills-install-paths.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "스킬을 어디에 두고 누가 읽는가 — 설치 경로의 클라이언트별 중복 문제를 서버 한곳으로 모으는 답"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "target": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "라우팅 임계값은 감이 아니라 동결 평가셋의 정확도·비용으로 정한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "target": "00-threads-inbox/2026-12-02-model-routing-cache-boundary.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "라우팅의 실제 비용은 '스위치 세금'과 캐시 소멸 — 모델 교체 판단에 이 문서의 계측이 붙는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "depends_on",
+      "weight": 0.3,
+      "note": "Phase 3(라우팅·비용)의 순서를 '계측 → 라우팅'으로 유지하는 근거"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "target": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "어떤 모델이 싼가의 비교표 vs '모델보다 하네스를 먼저 손대라'는 우선순위 판단"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "'마지막 성공 시각' 조회가 감시의 입력 — 상태를 어디에 두느냐가 그 조회의 비용을 정한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "target": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "job registry(last_success_at·first_run_at)를 표로 두면 이관 누락·첫 실행 확인이 SQL 한 줄이 된다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "target": "00-threads-inbox/2026-12-02-agent-memory-ssot.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "메모리(무엇을 기억하나)와 작업 상태(어디까지 갔나)는 다른 문제 — 같은 SQLite로 섞지 않는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "target": "00-threads-inbox/2026-12-02-agentproof-task-contract.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "시도·결과·증거를 한 트랜잭션으로 남기는 구조가 '증거 없으면 done 없다'를 DB 수준에서 받쳐준다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "전 회차 16건 인덱스 — 소스·발행·수집 쪽은 그대로 유효하고, 이번 회차는 검증·운영 층을 더한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-beszel-server-monitoring.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "관측 갈래 ① — 자원(디스크·컨테이너)"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "가드레일 갈래 — 훅 34개 중 값어치 있는 것"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-claude-security-ci-gate.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "CI 게이트 갈래 ① — LLM 보안 스캔을 필수 검사로"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "위임 계약 갈래의 정본 — 완료 한 줄 + 롤백 지점"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-eval-context-isolation.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "검증 계층 갈래의 정본 — 심판의 context를 끊는 실행 플래그"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "채점 기준 갈래의 정본 — solved/merge-ready/trustworthy"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "운영 실패 갈래의 정본 — '등록되지 않음'을 소리 내게 만들기"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "코드 생성 안전 갈래 — 읽기·diff·파일 분할·UTF-8"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-pdf-parsing-opendataloader-docling.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "입력 갈래 — PDF 구조 파싱"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "CI 게이트 갈래 ② — 결정론적 링크·태그 검사"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "실행 위임 갈래 — 원격 MCP로 작업기계 큐"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-skills-over-mcp-n8n.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "배포 갈래 — 스킬 원본을 한곳에"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "모델 선택 갈래 — 모델보다 하네스 먼저"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "관측 갈래 ② — 작업 상태와 백업"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-visual-regression-playwright.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "출력 검증 갈래 — 화면 회귀"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-webapp-mcp-server-stateless.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "무료 원격 접근 갈래 — 웹앱에 MCP 얹기"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-inbox/2026-12-02-threads-research-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "에이전트 구조(4계층) 리서치 — 이번 회차의 '검증자 격리·완료 기준'은 그 3계층의 실행판"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "16건을 로드맵 Phase에 붙이는 순서표 — 이번 회차는 Phase 1~4 전반에 걸친다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-visual-regression-playwright.md",
+      "target": "00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "로그인 뒤 화면을 찍으려면 세션을 물려받는 절차가 먼저 — 기준 스크린샷의 전제"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-visual-regression-playwright.md",
+      "target": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "type": "depends_on",
+      "weight": 0.7,
+      "note": "'브라우저 자동화를 어디에 붙일지'의 다음 질문 — 붙인 뒤 화면이 안 깨졌음을 어떻게 증명하나"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-visual-regression-playwright.md",
+      "target": "06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "campo UI 레퍼런스와 실제 화면의 간극을 기계로 비교하는 자리"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-webapp-mcp-server-stateless.md",
+      "target": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "'폰에서 관제실 조회'의 두 경로 — 상시 PC·유료 vs 공개 HTTPS·무료 커넥터 1개"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-webapp-mcp-server-stateless.md",
+      "target": "00-threads-inbox/2026-12-02-uber-mcp-gateway.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "툴 표면은 최소로, 기본은 차단 — 노출 도구 수를 정하는 선행 원칙"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-webapp-mcp-server-stateless.md",
+      "target": "02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "MCP 4종 소개 다음 단계 — 기존 웹앱 서버에 얹는 구현·함정"
     },
     {
       "source": "00-threads-inbox/2026-12-02-agent-browser-cli.md",
@@ -4151,6 +5008,20 @@
       "note": "'폰으로 다 된다'의 전제 — 실행 위치 구분"
     },
     {
+      "source": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "target": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "'폰에서 실행'의 두 갈래 — 저 문서는 세션 유지, 이 문서는 실행을 서버에 위임하고 대화는 닫는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md",
+      "target": "00-threads-automation-inbox/2026-12-04-webapp-mcp-server-stateless.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "'폰에서 관제실 조회'의 두 경로 — 상시 PC·유료 vs 공개 HTTPS·무료 커넥터 1개"
+    },
+    {
       "source": "00-threads-automation-inbox/2026-12-03-apps-script-price-watch.md",
       "target": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
       "type": "alternative",
@@ -4179,6 +5050,13 @@
       "note": "브라우저 계층 자동화의 다른 접근 — 세션을 물려받는 원리는 같다"
     },
     {
+      "source": "00-threads-automation-inbox/2026-12-03-building-register-api-automation.md",
+      "target": "00-threads-automation-inbox/2026-12-04-pdf-parsing-opendataloader-docling.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "'공공 API 먼저, 문서 파싱 다음, 스크래핑 마지막' 순서의 가운데 단계"
+    },
+    {
       "source": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
       "target": "00-threads-automation-inbox/2026-12-03-apps-script-price-watch.md",
       "type": "alternative",
@@ -4205,6 +5083,20 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "같은 스프레드시트 자동화 계열 — 쓰기 전 백업·단계별 재조회 원칙을 공유"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-excel-bulk-edit-3step.md",
+      "target": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "같은 '대량 수정 안전' 문제지만 대상이 데이터가 아니라 코드 생성 에이전트의 편집 범위"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-excel-bulk-edit-3step.md",
+      "target": "00-threads-automation-inbox/2026-12-04-pdf-parsing-opendataloader-docling.md",
+      "type": "guards",
+      "weight": 0.3,
+      "note": "표 데이터를 다룰 때의 공통 함정 — 병합 셀·서식·백업 없이 일괄 수정 금지"
     },
     {
       "source": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
@@ -4249,6 +5141,20 @@
       "note": "같은 RSS 수집 구조 — 쓰레드 대신 트렌드·뉴스 피드로 바꾼 아침 파이프라인"
     },
     {
+      "source": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "target": "00-threads-automation-inbox/2026-12-04-pdf-parsing-opendataloader-docling.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "수집 파이프라인에 'PDF → 표 구조 보존 마크다운' 단계를 붙이는 자리"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md",
+      "target": "00-threads-automation-inbox/2026-12-04-skills-over-mcp-n8n.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "n8n을 '워크플로 편집 도구'로 쓰는 안 vs '스킬 배포 채널'로 쓰는 새 기능"
+    },
+    {
       "source": "00-threads-automation-inbox/2026-12-03-notion-batch-personal-mail.md",
       "target": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
       "type": "synergy",
@@ -4268,6 +5174,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "브라우저 자동화가 실제로 멈추는 지점(로그인·세션)"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-playwright-login-session-handoff.md",
+      "target": "00-threads-automation-inbox/2026-12-04-visual-regression-playwright.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "로그인 뒤 화면을 찍으려면 세션을 물려받는 절차가 먼저 — 기준 스크린샷의 전제"
     },
     {
       "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
@@ -4333,6 +5246,27 @@
       "note": "매일 도는 작업이 조용히 멈추지 않게 마지막 성공 시각을 감시"
     },
     {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-automation-inbox/2026-12-04-beszel-server-monitoring.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "관측은 두 층 — Beszel은 '자원', dead man's switch는 '작업 생존'. 둘 다 있어야 '서버는 멀쩡한데 큐가 빈' 상태를 잡는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "type": "alternative",
+      "weight": 0.7,
+      "note": "저 문서는 '돌았는데 0건', 여기는 '스케줄 자체가 없음' — 감시자는 감시 대상의 등록 여부를 모른다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "'마지막 성공 시각' 조회가 감시의 입력 — 상태를 어디에 두느냐가 그 조회의 비용을 정한다"
+    },
+    {
       "source": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
       "target": "00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md",
       "type": "synergy",
@@ -4352,6 +5286,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "발행 갈래의 정본(쓰레드 공식 API)"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "전 회차 16건 인덱스 — 소스·발행·수집 쪽은 그대로 유효하고, 이번 회차는 검증·운영 층을 더한다"
     },
     {
       "source": "00-threads-automation-inbox/2026-12-03-threads-rss-mail-digest.md",
@@ -4375,11 +5316,242 @@
       "note": "같은 n8n 6~8노드 패턴 — 소스만 메일·일정·커밋으로 바뀐다"
     },
     {
+      "source": "00-threads-automation-inbox/2026-12-04-beszel-server-monitoring.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "관측 갈래 ① — 자원(디스크·컨테이너)"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md",
+      "target": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "type": "guards",
+      "weight": 0.7,
+      "note": "훅은 실패해도 조용하고 매 호출에 지연을 더한다 — 완료 강제에 쓸 훅을 고르는 기준"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "가드레일 갈래 — 훅 34개 중 값어치 있는 것"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-claude-security-ci-gate.md",
+      "target": "00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 Ruleset 필수 검사 계열 — 링크·태그는 결정론으로 먼저, LLM 리뷰는 판단이 필요한 곳에"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-claude-security-ci-gate.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "CI 게이트 갈래 ① — LLM 보안 스캔을 필수 검사로"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "target": "00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md",
+      "type": "guards",
+      "weight": 0.7,
+      "note": "Stop hook으로 완료를 강제하는 처방의 실행 층 — 단 실패 시 통과 기본값을 검증해야 한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "target": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "'끝'의 기준을 테스트에서 머지 가능·trustworthy로 올리는 근거"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "target": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
+      "type": "guards",
+      "weight": 0.7,
+      "note": "작업 전 커밋이 있어야 diff로 되돌린다 — 되돌리기 지점 없는 규칙은 규칙이 아니다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "위임 계약 갈래의 정본 — 완료 한 줄 + 롤백 지점"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-eval-context-isolation.md",
+      "target": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "평가셋을 돌리는 채점자가 작업자의 기억·지시문을 물려받으면 점수가 오염된다 — 격리가 선행 조건"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-eval-context-isolation.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "검증 계층 갈래의 정본 — 심판의 context를 끊는 실행 플래그"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "target": "00-threads-automation-inbox/2026-12-04-eval-context-isolation.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "동결 평가셋을 돌릴 때 채점자 쪽 context를 끊는 실행 절차가 이 문서"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "target": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "라우팅 임계값은 감이 아니라 동결 평가셋의 정확도·비용으로 정한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "채점 기준 갈래의 정본 — solved/merge-ready/trustworthy"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "target": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "job registry(last_success_at·first_run_at)를 표로 두면 이관 누락·첫 실행 확인이 SQL 한 줄이 된다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "운영 실패 갈래의 정본 — '등록되지 않음'을 소리 내게 만들기"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
+      "target": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "'작업 전 커밋'이 롤백 지점을 만들고, diff 규칙이 그 지점을 읽게 만든다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "코드 생성 안전 갈래 — 읽기·diff·파일 분할·UTF-8"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-pdf-parsing-opendataloader-docling.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "입력 갈래 — PDF 구조 파싱"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md",
+      "target": "00-threads-automation-inbox/2026-12-04-claude-security-ci-gate.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "같은 Ruleset 필수 검사 계열 — 링크·태그는 결정론으로, 취약점 의미 판단은 LLM으로 나눈다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "CI 게이트 갈래 ② — 결정론적 링크·태그 검사"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "실행 위임 갈래 — 원격 MCP로 작업기계 큐"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-skills-over-mcp-n8n.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "배포 갈래 — 스킬 원본을 한곳에"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "모델 선택 갈래 — 모델보다 하네스 먼저"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "target": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "job registry(last_success_at·first_run_at)를 파일이 아닌 표로 두면 이관 누락이 조회로 잡힌다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "target": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "'run → 결과 기록 → 나중에 비교'는 실행 이력 표가 있어야 재현된다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "관측 갈래 ② — 작업 상태와 백업"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "16건 관통 결론 중 '실패는 없음에서 온다'의 두 번째 층(등록)을 맡는 문서"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-visual-regression-playwright.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "출력 검증 갈래 — 화면 회귀"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-webapp-mcp-server-stateless.md",
+      "target": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "원격으로 실행·파일 쓰기를 노출하는 MCP의 공통 위험 — 읽기 전용·최소 권한·신뢰 검토"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-webapp-mcp-server-stateless.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "무료 원격 접근 갈래 — 웹앱에 MCP 얹기"
+    },
+    {
       "source": "00-threads-inbox/2026-12-02-agent-browser-cli.md",
       "target": "00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md",
       "type": "synergy",
       "weight": 0.7,
       "note": "같은 '브라우저 대신 CLI' 계열 — agent-browser는 범용 CLI, HyCLI는 사이트별 생성기"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-agent-code-review-capacity.md",
+      "target": "00-threads-automation-inbox/2026-12-04-claude-security-ci-gate.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "사람이 다 읽지 못하는 PR을 막는 두 번째 그물 — 리뷰 용량 문제의 자동화된 하한선"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-agent-code-review-capacity.md",
+      "target": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "저 문서는 리뷰 용량(사람이 몇 줄까지 읽나), 이 문서는 기계 채점 기준 — 병목의 앞뒤"
     },
     {
       "source": "00-threads-inbox/2026-12-02-agent-code-review-capacity.md",
@@ -4432,6 +5604,13 @@
     },
     {
       "source": "00-threads-inbox/2026-12-02-agent-memory-ssot.md",
+      "target": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "메모리(무엇을 기억하나)와 작업 상태(어디까지 갔나)는 다른 문제 — 같은 SQLite로 섞지 않는다"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-agent-memory-ssot.md",
       "target": "00-threads-inbox/2026-12-02-agent-memory-salience.md",
       "type": "synergy",
       "weight": 0.9,
@@ -4474,6 +5653,13 @@
     },
     {
       "source": "00-threads-inbox/2026-12-02-agent-runtime-harness-sandbox.md",
+      "target": "00-threads-automation-inbox/2026-12-04-eval-context-isolation.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "도커·Dev Container 격리 대신 설정 폴더·플래그만으로 기억 섞임을 끊는 가벼운 경로"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-agent-runtime-harness-sandbox.md",
       "target": "00-threads-inbox/2026-12-02-agent-browser-cli.md",
       "type": "synergy",
       "weight": 0.6,
@@ -4513,6 +5699,13 @@
       "type": "synergy",
       "weight": 0.8,
       "note": "만든 자와 검사한 자를 나누는 검증 계층 — 여기는 '검사할 것이 왔는가'를 감시"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-agent-verification-layer.md",
+      "target": "00-threads-automation-inbox/2026-12-04-eval-context-isolation.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "maker≠checker의 전제 — 검증자가 작업자의 context를 물려받으면 같은 착각을 검증한다"
     },
     {
       "source": "00-threads-inbox/2026-12-02-agent-verification-layer.md",
@@ -4562,6 +5755,20 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "③ 검증 계층 상세"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-agentproof-task-contract.md",
+      "target": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "type": "depends_on",
+      "weight": 0.7,
+      "note": "'증거 없으면 done 없다'는 계약이 있어야 done_line이 검사 가능한 문장이 된다"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-agentproof-task-contract.md",
+      "target": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "시도·결과·증거를 한 트랜잭션으로 남기는 구조가 '증거 없으면 done 없다'를 DB 수준에서 받쳐준다"
     },
     {
       "source": "00-threads-inbox/2026-12-02-agentproof-task-contract.md",
@@ -4620,6 +5827,34 @@
       "note": "팬아웃·평가가 늘면 검수 대기열이 병목이 된다 — 처리량 상한과 함께 본다"
     },
     {
+      "source": "00-threads-inbox/2026-12-02-deterministic-gating-sandbox.md",
+      "target": "00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "'결정론적 게이트'를 훅 이벤트·JSON 응답으로 구현하는 실제 레퍼런스"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-deterministic-gating-sandbox.md",
+      "target": "00-threads-automation-inbox/2026-12-04-claude-security-ci-gate.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "LLM 스캔 대신 SQL·rm 같은 위험 명령을 규칙으로 막는 결정론적 게이트와 역할이 다르다"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-deterministic-gating-sandbox.md",
+      "target": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "완료 조건을 기계적으로 강제하는 Stop hook·권한 deny가 이 문서의 실행 층"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-deterministic-gating-sandbox.md",
+      "target": "00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "LLM 없이 규칙으로 잡을 수 있는 검사를 먼저 CI로 옮기는 원칙"
+    },
+    {
       "source": "00-threads-inbox/2026-12-02-google-workspace-mcp-addendum.md",
       "target": "00-threads-inbox/2026-12-02-knowledge-layers-learning-word.md",
       "type": "guards",
@@ -4663,6 +5898,13 @@
     },
     {
       "source": "00-threads-inbox/2026-12-02-model-routing-cache-boundary.md",
+      "target": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "라우팅의 실제 비용은 '스위치 세금'과 캐시 소멸 — 모델 교체 판단에 이 문서의 계측이 붙는다"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-model-routing-cache-boundary.md",
       "target": "00-threads-inbox/2026-12-02-multi-agent-orchestration-topology.md",
       "type": "synergy",
       "weight": 0.7,
@@ -4698,6 +5940,13 @@
     },
     {
       "source": "00-threads-inbox/2026-12-02-serverbench-agent-eval.md",
+      "target": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "같은 '기준선을 동결하고 품질÷비용으로 본다' 계열 — ServerBench는 지표, 이 문서는 채점 3축"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-serverbench-agent-eval.md",
       "target": "00-threads-inbox/2026-12-02-agent-code-review-capacity.md",
       "type": "synergy",
       "weight": 0.7,
@@ -4709,6 +5958,20 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "앞선 25문서 리서치 인덱스 — 에이전트 구조 쪽, 여기는 실행·발행 쪽"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-threads-research-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "에이전트 구조(4계층) 리서치 — 이번 회차의 '검증자 격리·완료 기준'은 그 3계층의 실행판"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-uber-mcp-gateway.md",
+      "target": "00-threads-automation-inbox/2026-12-04-webapp-mcp-server-stateless.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "툴 표면은 최소로, 기본은 차단 — 노출 도구 수를 정하는 선행 원칙"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-27-openjarvis.md",
@@ -5013,6 +6276,13 @@
     },
     {
       "source": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
+      "target": "00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "같은 발상을 다른 런타임(Hermes 플러그인)에서 구현한 문서"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
       "target": "00-threads-inbox/2026-12-02-agent-governance-registry.md",
       "type": "guards",
       "weight": 0.8,
@@ -5178,6 +6448,27 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "에이전트가 무엇을 했는지 남기는 계측 — Phase 0의 실행 증거"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "Phase 2 게이트에 '스케줄 존재·enabled 확인'을 넣는 근거"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "type": "depends_on",
+      "weight": 0.3,
+      "note": "Phase 3(라우팅·비용)의 순서를 '계측 → 라우팅'으로 유지하는 근거"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "16건을 로드맵 Phase에 붙이는 순서표 — 이번 회차는 Phase 1~4 전반에 걸친다"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
@@ -5433,6 +6724,20 @@
     },
     {
       "source": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
+      "target": "00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md",
+      "type": "guards",
+      "weight": 0.7,
+      "note": "이 아카이브는 링크 오타가 곧 그래프 오류 — 상대 링크 검사가 relations 무결성의 안전장치"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
+      "target": "00-threads-automation-inbox/2026-12-04-skills-over-mcp-n8n.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "'원본이 여러 곳에 복사되면 최신이 갈린다'는 같은 원칙 — 문서는 relations, 스킬은 Hub"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
       "target": "00-threads-inbox/2026-12-02-agent-memory-salience.md",
       "type": "synergy",
       "weight": 0.7,
@@ -5496,6 +6801,13 @@
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-15-skills-install-paths.md",
+      "target": "00-threads-automation-inbox/2026-12-04-skills-over-mcp-n8n.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "스킬을 어디에 두고 누가 읽는가 — 설치 경로의 클라이언트별 중복 문제를 서버 한곳으로 모으는 답"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-15-skills-install-paths.md",
       "target": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
       "type": "synergy",
       "weight": 0.6,
@@ -5514,6 +6826,20 @@
       "type": "alternative",
       "weight": 0.5,
       "note": "플러그인 설치 vs ~/.claude/skills 직접 복사 — 이름 앞에 묶음 이름이 붙는 차이"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-16-agent-instruction-file-limits.md",
+      "target": "00-threads-automation-inbox/2026-12-04-eval-context-isolation.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "상위 디렉터리 CLAUDE.md가 자동 로드되는 성질이 격리를 깨는 경로 — --bare로 차단"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-16-agent-instruction-file-limits.md",
+      "target": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "CLAUDE.md/GEMINI.md에 규칙을 고정하는 위치와 길이 한도 — 200줄 권장이 준수율의 전제"
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-16-agent-instruction-file-limits.md",
@@ -5563,6 +6889,13 @@
       "type": "alternative",
       "weight": 0.4,
       "note": "같은 클로드 코드 영상 경로 — HyperFrames는 화면 합성, Earshot은 소리 판단"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md",
+      "target": "00-threads-automation-inbox/2026-12-04-webapp-mcp-server-stateless.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "MCP 4종 소개 다음 단계 — 기존 웹앱 서버에 얹는 구현·함정"
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-25-mcp-4kinds.md",
@@ -5797,6 +7130,13 @@
     },
     {
       "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
+      "target": "00-threads-automation-inbox/2026-12-04-visual-regression-playwright.md",
+      "type": "depends_on",
+      "weight": 0.7,
+      "note": "'브라우저 자동화를 어디에 붙일지'의 다음 질문 — 붙인 뒤 화면이 안 깨졌음을 어떻게 증명하나"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md",
       "target": "00-threads-inbox/2026-12-02-agent-browser-cli.md",
       "type": "alternative",
       "weight": 0.8,
@@ -5829,6 +7169,13 @@
       "type": "synergy",
       "weight": 0.8,
       "note": "Playwright/Playwriter로 로그인 없이 클립 목록·태그·mp4 URL을 수집하는 구조"
+    },
+    {
+      "source": "03-models-and-apis/2026-11-29-free-llm-compare.md",
+      "target": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "어떤 모델이 싼가의 비교표 vs '모델보다 하네스를 먼저 손대라'는 우선순위 판단"
     },
     {
       "source": "03-models-and-apis/2026-11-29-free-llm-compare.md",
@@ -6098,6 +7445,20 @@
     },
     {
       "source": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",
+      "target": "00-threads-automation-inbox/2026-12-04-beszel-server-monitoring.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "서버에 도커를 올린 뒤 바로 붙이는 감시 계층"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",
+      "target": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "정식 스케줄러(Slurm)와 대화형 원격 MCP 중 무엇을 쓸지 — 공정성·회계가 필요하면 Slurm"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-27-linux-server-docker-trina.md",
       "target": "05-infra-and-device/2026-11-26-cloudflare-pages-upload.md",
       "type": "alternative",
       "weight": 0.3,
@@ -6175,6 +7536,13 @@
     },
     {
       "source": "05-infra-and-device/2026-11-29-oracle-free-tier-risks.md",
+      "target": "00-threads-automation-inbox/2026-12-04-beszel-server-monitoring.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "무료 티어에서 '모르고 용량이 차는' 사고를 알림으로 막는 안전장치"
+    },
+    {
+      "source": "05-infra-and-device/2026-11-29-oracle-free-tier-risks.md",
       "target": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
       "type": "synergy",
       "weight": 0.7,
@@ -6200,6 +7568,13 @@
       "type": "guards",
       "weight": 0.8,
       "note": "폰 화면 자동화가 약관상 어디까지 위험한지 먼저 확인하는 안전장치"
+    },
+    {
+      "source": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "target": "00-threads-automation-inbox/2026-12-04-beszel-server-monitoring.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "오라클 A1(arm64)에 올릴 때 필요한 이미지 아키텍처 확인이 선행"
     },
     {
       "source": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
@@ -6259,6 +7634,13 @@
     },
     {
       "source": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",
+      "target": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "리뷰 가능한 크기로 파일을 쪼개는 원칙 — 덮어쓰기 사고의 구조적 예방"
+    },
+    {
+      "source": "06-tools-and-ui/2026-11-29-code-structure-for-review.md",
       "target": "00-threads-inbox/2026-12-02-agent-code-review-capacity.md",
       "type": "synergy",
       "weight": 0.8,
@@ -6277,6 +7659,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "같은 사이트에서 클립을 모으는 절차·함정은 그 문서, 고른 결과가 이 문서"
+    },
+    {
+      "source": "06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md",
+      "target": "00-threads-automation-inbox/2026-12-04-visual-regression-playwright.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "campo UI 레퍼런스와 실제 화면의 간극을 기계로 비교하는 자리"
     }
   ]
 }

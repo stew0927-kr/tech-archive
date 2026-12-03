@@ -101,5 +101,7 @@ relations:
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.7): [구글시트 + Apps Script로 하루 1회 가격 추적, 목표가에 메일](2026-12-03-apps-script-price-watch.md) — 같은 스프레드시트 자동화 계열 — 쓰기 전 백업·단계별 재조회 원칙을 공유
+- ↔️ 비교/대안으로 참조함 (0.4): [AI가 기존 코드를 덮어쓸 때 — 먼저 읽기·diff만·한 파일 한 기능](2026-12-04-overwrite-guard-read-diff.md) — 같은 '대량 수정 안전' 문제지만 대상이 데이터가 아니라 코드 생성 에이전트의 편집 범위
+- 🛡️ 이 문서를 안전장치로 참조함 (0.3): [PDF를 RAG용 마크다운·JSON으로 — OpenDataLoader PDF와 Docling](2026-12-04-pdf-parsing-opendataloader-docling.md) — 표 데이터를 다룰 때의 공통 함정 — 병합 셀·서식·백업 없이 일괄 수정 금지
 
 <!-- GRAPH_LINKS_END -->

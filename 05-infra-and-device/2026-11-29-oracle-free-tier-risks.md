@@ -51,5 +51,6 @@ relations:
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.7): [GCP $300 환영 크레딧 90일 활용 가이드 — 서울 리전 비용 계산과 오라클 ARM64 A1 비교](2026-12-01-gcp-300-credit-and-oracle-arm64.md) — 90일 만료 대비는 '서버는 사라질 수 있다' 전제(외부 백업·bootstrap)를 그대로 공유
+- 🛡️ 이 문서를 안전장치로 참조함 (0.6): [서버·도커·디스크 감시를 2개 컨테이너로 — Beszel](../00-threads-automation-inbox/2026-12-04-beszel-server-monitoring.md) — 무료 티어에서 '모르고 용량이 차는' 사고를 알림으로 막는 안전장치
 
 <!-- GRAPH_LINKS_END -->

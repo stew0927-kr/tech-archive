@@ -131,6 +131,7 @@ https://www.threads.com/@omarsar0/post/DfXLMP5m34- — 같은 날 3개 글이 �
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🤝 이 문서와 함께 쓰기 (0.8): [테스트 통과 ≠ 머지 가능 — 400개 중 172개(43%)와 동결 평가셋](../00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md) — 같은 '기준선을 동결하고 품질÷비용으로 본다' 계열 — ServerBench는 지표, 이 문서는 채점 3축
 - 🤝 이 문서와 함께 쓰기 (0.7): [리뷰 용량 — 에이전트 산출량을 사람이 읽을 수 있는 양으로 제한한다](2026-12-02-agent-code-review-capacity.md) — '무엇을 한 단위로 채점하나'를 사람 리뷰 단위와 맞춘다
 
 <!-- GRAPH_LINKS_END -->

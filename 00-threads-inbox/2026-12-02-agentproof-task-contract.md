@@ -151,7 +151,9 @@ Request → Task contract(goal·scope·tier·rollback)
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🔗 이 문서를 선행 조건으로 참조함 (0.7): ["이러면 끝" 한 줄 + 되돌리기 — 감시 노동을 줄이는 두 장치](../00-threads-automation-inbox/2026-12-04-done-line-rollback.md) — '증거 없으면 done 없다'는 계약이 있어야 done_line이 검사 가능한 문장이 된다
 - 🤝 이 문서와 함께 쓰기 (0.7): [리뷰 용량 — 에이전트 산출량을 사람이 읽을 수 있는 양으로 제한한다](2026-12-02-agent-code-review-capacity.md) — 계약·증거 파일과 승인 스탬프를 같은 자리에 둔다
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 리서치 인덱스 — 3갈래 13문서 + 추가 4갈래 12문서 (2026-12-02)](2026-12-02-threads-research-overview.md) — '증거 없으면 done 없다' — 작업 계약·위험등급의 실행 형식
+- 🤝 이 문서와 함께 쓰기 (0.5): [자동화 상태를 SQLite 한 파일로 — WAL·Litestream 백업·내구성 워크플로](../00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md) — 시도·결과·증거를 한 트랜잭션으로 남기는 구조가 '증거 없으면 done 없다'를 DB 수준에서 받쳐준다
 
 <!-- GRAPH_LINKS_END -->
