@@ -225,6 +225,7 @@ relations:
 - 🤝 이 문서와 함께 쓰기 (0.8): [하네스 해부학 — 7개 하위시스템·18개 권고, 그리고 멈춤의 설계](../00-threads-inbox/2026-12-02-harness-anatomy-recommendations.md) — 로드맵 Phase 위에 '부품 목록'을 얹는 지도 — 감사 체크리스트
 - 🤝 이 문서와 함께 쓰기 (0.8): [쓰레드 리서치 인덱스 — 3갈래 13문서 + 추가 4갈래 12문서 (2026-12-02)](../00-threads-inbox/2026-12-02-threads-research-overview.md) — 4계층을 로드맵 Phase 0~4 중 어디에 붙이는지 정하는 순서표
 - 🤝 이 문서와 함께 쓰기 (0.7): [퇴근 일지 자동 작성 — 메일·일정·커밋을 하루 한 장으로](../00-threads-automation-inbox/2026-12-03-worklog-mail-calendar-commit.md) — 에이전트가 무엇을 했는지 남기는 계측 — Phase 0의 실행 증거
+- 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 자동화 인덱스 — 토큰·메모리·개발 루프·수집·무인 운영 26건 (2026-12-05)](../00-threads-automation-inbox/2026-12-05-threads-automation-overview.md) — 26건을 Phase에 붙이는 순서표 — 이번 회차는 Phase 1~4 전반에 걸친다
 - 🤝 이 문서와 함께 쓰기 (0.7): [하네스는 사서 쓴다 — pstack의 실체와 '검증 스킬만 먼저 이식' 규칙](../00-threads-inbox/2026-12-02-harness-adoption-pstack.md) — 도입 시점을 로드맵 Phase와 맞추는 순서표
 - 🤝 이 문서와 함께 쓰기 (0.7): [Basic Memory — 마크다운 폴더 하나를 모든 AI의 공용 기억으로 (Claude 아티팩트 세팅 가이드 정리 + 우리 환경 비교)](2026-11-30-basic-memory-mcp.md) — Phase 2~3에서 모델을 갈아탈 때 세션 맥락을 넘기는 자리에 이 MCP를 놓을 수 있는지
 - 🤝 이 문서와 함께 쓰기 (0.7): [headroom — LLM에 보내기 전 긴 로그·JSON을 가역 압축 (Neon $10 API · Hermes 적용)](2026-11-30-headroom-token-compression.md) — Phase 2(control-room 라우터)에서 압축 단계를 끼우는 위치

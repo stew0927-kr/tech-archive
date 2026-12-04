@@ -116,5 +116,6 @@ jobs:
 
 - 🤝 이 문서와 함께 쓰기 (0.7): [PR을 머지 전에 막는 Claude Security GitHub Action — fail_on과 필수 상태 검사](2026-12-04-claude-security-ci-gate.md) — 같은 Ruleset 필수 검사 계열 — 링크·태그는 결정론으로, 취약점 의미 판단은 LLM으로 나눈다
 - 🤝 이 문서와 함께 쓰기 (0.6): [쓰레드 자동화 인덱스 — 검증·완료조건 8건 + 개발자 파이프라인 8건 (2026-12-04)](2026-12-04-threads-automation-overview.md) — CI 게이트 갈래 ② — 결정론적 링크·태그 검사
+- 🤝 이 문서와 함께 쓰기 (0.5): [open-code-review — 결정론 파이프라인 + LLM 리뷰, 토큰 1/9에 정밀도 우선](2026-12-05-open-code-review-hybrid.md) — 결정론으로 잡을 수 있는 것은 LLM에 맡기지 않는다는 같은 원칙
 
 <!-- GRAPH_LINKS_END -->

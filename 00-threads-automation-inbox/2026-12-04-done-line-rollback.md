@@ -115,9 +115,12 @@ relations:
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🔗 이 문서를 선행 조건으로 참조함 (0.7): [ExecCritic — 테스트를 쓰는 자와 고치는 자를 분리한다](2026-12-05-execcritic-test-freeze.md) — '끝'의 기준이 있어야 그 기준을 동결할 수 있다
 - 🛡️ 이 문서를 안전장치로 참조함 (0.7): [Claude Code 훅 34개 중 값어치 있는 것만 — PreToolUse 차단·async 로깅](2026-12-04-claude-code-hooks-selective.md) — Stop hook으로 완료를 강제하는 처방의 실행 층 — 단 실패 시 통과 기본값을 검증해야 한다
 - 🛡️ 이 문서를 안전장치로 참조함 (0.7): [AI가 기존 코드를 덮어쓸 때 — 먼저 읽기·diff만·한 파일 한 기능](2026-12-04-overwrite-guard-read-diff.md) — 작업 전 커밋이 있어야 diff로 되돌린다 — 되돌리기 지점 없는 규칙은 규칙이 아니다
 - 🤝 이 문서와 함께 쓰기 (0.7): [테스트 통과 ≠ 머지 가능 — 400개 중 172개(43%)와 동결 평가셋](2026-12-04-merge-ready-eval-set.md) — '끝'의 기준을 테스트에서 머지 가능·trustworthy로 올리는 근거
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 자동화 인덱스 — 검증·완료조건 8건 + 개발자 파이프라인 8건 (2026-12-04)](2026-12-04-threads-automation-overview.md) — 위임 계약 갈래의 정본 — 완료 한 줄 + 롤백 지점
+- 🛡️ 이 문서를 안전장치로 참조함 (0.6): [Structured Outputs는 **형식만** 보장한다 — 값은 두 번째 검사로](2026-12-05-structured-output-value-check.md) — evidence 계약(명령·출력 해시)도 스키마 통과만으로 done이 되지 않게 하는 같은 자리
+- 🛡️ 이 문서를 안전장치로 참조함 (0.5): [SpecCompact — 요약 슬롯을 병렬로 초안하고 타깃 모델이 줄 단위로 검증하는 세션 압축](2026-12-05-spec-compaction-slots.md) — NEXT 슬롯은 검증 가능한 한 수여야 한다 — 완료 기준과 같은 문법
 
 <!-- GRAPH_LINKS_END -->

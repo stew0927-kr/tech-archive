@@ -238,6 +238,7 @@ Claude Code **Code Mode** 문서(https://code.claude.com/docs/en/code-mode):
 
 - 🤝 이 문서와 함께 쓰기 (0.8): [Claude Code 훅 34개 중 값어치 있는 것만 — PreToolUse 차단·async 로깅](../00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md) — '결정론적 게이트'를 훅 이벤트·JSON 응답으로 구현하는 실제 레퍼런스
 - 🤝 이 문서와 함께 쓰기 (0.7): ["이러면 끝" 한 줄 + 되돌리기 — 감시 노동을 줄이는 두 장치](../00-threads-automation-inbox/2026-12-04-done-line-rollback.md) — 완료 조건을 기계적으로 강제하는 Stop hook·권한 deny가 이 문서의 실행 층
+- 🤝 이 문서와 함께 쓰기 (0.7): [도구 호출은 실행 전에 "사용자가 시킨 일인가"를 묻는다 — Gemini Semantic governance policies](../00-threads-automation-inbox/2026-12-05-semantic-governance-tool-gate.md) — 실행 직전 게이트라는 발상이 같다 — 이 문서는 그 게이트가 무엇을 판정하는지를 벤치마크로 보여준다
 - 🤝 이 문서와 함께 쓰기 (0.5): [PR마다 HTML·링크 자동 검사 + Ruleset 필수 통과 — 사람 눈을 대신하는 결정론](../00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md) — LLM 없이 규칙으로 잡을 수 있는 검사를 먼저 CI로 옮기는 원칙
 - ↔️ 비교/대안으로 참조함 (0.5): [PR을 머지 전에 막는 Claude Security GitHub Action — fail_on과 필수 상태 검사](../00-threads-automation-inbox/2026-12-04-claude-security-ci-gate.md) — LLM 스캔 대신 SQL·rm 같은 위험 명령을 규칙으로 막는 결정론적 게이트와 역할이 다르다
 

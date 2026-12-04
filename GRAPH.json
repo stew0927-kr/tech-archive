@@ -2,14 +2,14 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 123,
-    "edges": 383,
+    "documents": 150,
+    "edges": 473,
     "not_connected": 1,
     "by_type": {
-      "synergy": 234,
-      "depends_on": 38,
-      "guards": 54,
-      "alternative": 57
+      "synergy": 279,
+      "depends_on": 50,
+      "guards": 70,
+      "alternative": 74
     }
   },
   "types": {
@@ -148,7 +148,7 @@
         "#LLM"
       ],
       "out_degree": 3,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "00-threads-automation-inbox/2026-12-03-excel-bulk-edit-3step.md",
@@ -205,7 +205,7 @@
         "#실측"
       ],
       "out_degree": 3,
-      "in_degree": 4
+      "in_degree": 5
     },
     {
       "id": "00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md",
@@ -277,7 +277,7 @@
         "#게이트"
       ],
       "out_degree": 3,
-      "in_degree": 12
+      "in_degree": 14
     },
     {
       "id": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
@@ -371,7 +371,7 @@
         "#오픈소스"
       ],
       "out_degree": 4,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md",
@@ -409,7 +409,7 @@
         "#비용"
       ],
       "out_degree": 3,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
@@ -428,7 +428,7 @@
         "#에이전트위임"
       ],
       "out_degree": 4,
-      "in_degree": 4
+      "in_degree": 7
     },
     {
       "id": "00-threads-automation-inbox/2026-12-04-eval-context-isolation.md",
@@ -466,7 +466,7 @@
         "#논문"
       ],
       "out_degree": 4,
-      "in_degree": 3
+      "in_degree": 6
     },
     {
       "id": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
@@ -485,7 +485,7 @@
         "#운영"
       ],
       "out_degree": 4,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
@@ -505,7 +505,7 @@
         "#cp949"
       ],
       "out_degree": 4,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "00-threads-automation-inbox/2026-12-04-pdf-parsing-opendataloader-docling.md",
@@ -524,7 +524,7 @@
         "#오픈소스"
       ],
       "out_degree": 3,
-      "in_degree": 1
+      "in_degree": 3
     },
     {
       "id": "00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md",
@@ -543,7 +543,7 @@
         "#링크검사"
       ],
       "out_degree": 3,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
@@ -562,7 +562,7 @@
         "#오픈소스"
       ],
       "out_degree": 4,
-      "in_degree": 1
+      "in_degree": 3
     },
     {
       "id": "00-threads-automation-inbox/2026-12-04-skills-over-mcp-n8n.md",
@@ -600,7 +600,7 @@
         "#비용"
       ],
       "out_degree": 4,
-      "in_degree": 1
+      "in_degree": 5
     },
     {
       "id": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
@@ -619,7 +619,7 @@
         "#백업"
       ],
       "out_degree": 4,
-      "in_degree": 3
+      "in_degree": 5
     },
     {
       "id": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
@@ -639,7 +639,7 @@
         "#무료한도"
       ],
       "out_degree": 19,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "00-threads-automation-inbox/2026-12-04-visual-regression-playwright.md",
@@ -677,7 +677,494 @@
         "#무료한도"
       ],
       "out_degree": 3,
+      "in_degree": 3
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-agent-memory-funes.md",
+      "category": "00-threads-automation-inbox",
+      "title": "funes — 여러 코딩 에이전트가 같은 로컬 메모리를 읽고 쓰는 단일 바이너리",
+      "date": "2026-12-05",
+      "summary": "funes는 Claude Code·Codex·pi·Hermes가 **같은 로컬 메모리**를 읽고 쓰게 하는 단일 바이너리다 — 인제스트에 LLM을 쓰지 않고(결정론) 원문 구절과 출처를 그대로 돌려준다. 자체 평가는 hit@5 39/100이라 **한 번의 recall로 정답을 기대하면 안 된다**",
+      "tags": [
+        "#Threads",
+        "#에이전트메모리",
+        "#funes",
+        "#하이브리드검색",
+        "#BM25",
+        "#리랭킹",
+        "#원문보존"
+      ],
+      "out_degree": 3,
+      "in_degree": 3
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-circuit-breaker-bulkhead.md",
+      "category": "00-threads-automation-inbox",
+      "title": "오류를 안 내고 멈춘 외부 API가 30분 뒤 전체를 죽인다 — 타임아웃·서킷 브레이커·벌크헤드",
+      "date": "2026-12-05",
+      "summary": "실패는 \"오류\"가 아니라 **\"느리고 영영 끝나지 않는\"** 형태로 와서 스레드·커넥션·ephemeral port를 붙잡고 서버를 소진한다 — 모든 원격 호출에 **연결·요청 타임아웃**을 걸고, **느린 호출 비율**까지 보는 서킷 브레이커(CLOSED/OPEN/HALF_OPEN)를 두고, 부가 호출은 **벌크헤드**로 격리한다. cron으로 프로세스가 새로 뜨는 구조에서는 **상태를 SQLite에** 둬야 의미가 있다",
+      "tags": [
+        "#Threads",
+        "#타임아웃",
+        "#서킷브레이커",
+        "#벌크헤드",
+        "#resilience4j",
+        "#무인운영",
+        "#표준라이브러리"
+      ],
+      "out_degree": 3,
       "in_degree": 2
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-codebase-memory-graph-mcp.md",
+      "category": "00-threads-automation-inbox",
+      "title": "codebase-memory-mcp — 저장소를 지식그래프로 색인해 MCP로 질의, 토큰 10배 절감(논문 기준)",
+      "date": "2026-12-05",
+      "summary": "저장소를 **영속 지식그래프**(함수·클래스·호출 체인)로 한 번 색인하고 에이전트가 grep 대신 MCP로 질의하면, 논문 기준 **질문당 토큰 약 1,000 vs 10,000(10배)·도구 호출 2.3 vs 4.8**에 품질은 탐색 에이전트의 90% — 대신 **매크로 많은 C(0.58 vs 1.00)** 와 전체 소스가 필요한 질문에서는 진다",
+      "tags": [
+        "#Threads",
+        "#코드그래프",
+        "#MCP",
+        "#tree-sitter",
+        "#토큰절감",
+        "#논문",
+        "#로컬도구"
+      ],
+      "out_degree": 3,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-codegraph-ast-index.md",
+      "category": "00-threads-automation-inbox",
+      "title": "CodeGraph — grep 대신 AST 지식그래프 한 번, 파일 탐색 호출 88% 감소",
+      "date": "2026-12-05",
+      "summary": "에이전트가 파일을 52번 열어 헤매던 질문을 미리 만든 코드 그래프에 **한 번** 물어 끝낸다 — 2026-08 재측정(7저장소·Opus 4.8)에서 **툴 호출 88%↓·53% 빠름·토큰 62%↓·파일 읽기 0회**, 대신 **응답이 남기는 검색 context는 약 80% 더 많다**. `cycles`·`affected`는 그대로 리팩토링 가드 CLI가 된다",
+      "tags": [
+        "#Threads",
+        "#코드그래프",
+        "#AST",
+        "#tree-sitter",
+        "#MCP",
+        "#리팩토링가드",
+        "#CodeGraph"
+      ],
+      "out_degree": 4,
+      "in_degree": 2
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-context-compression-llmlingua.md",
+      "category": "00-threads-automation-inbox",
+      "title": "압축은 \"검색된 문맥\"만 — LLMLingua의 3,000→600과 그 대가",
+      "date": "2026-12-05",
+      "summary": "RAG 프롬프트는 `시스템 500 + 검색문맥 3,000 + 질문 100`으로 쪼개지고 **압축 가능한 것은 가운데뿐** — LLMLingua로 3,000→약 600, 전체 3,600→1,200(67% 감소), 하루 1만 질의면 2,400만 토큰. 다만 이것은 **손실 압축**이고 압축기 실행 비용이 매 요청마다 붙는다",
+      "tags": [
+        "#Threads",
+        "#컨텍스트압축",
+        "#LLMLingua",
+        "#RAG",
+        "#토큰절감",
+        "#A/B평가"
+      ],
+      "out_degree": 3,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-contextual-retrieval-chunking.md",
+      "category": "00-threads-automation-inbox",
+      "title": "Anthropic Contextual Retrieval — 청크마다 50~100토큰 문맥, 그리고 문맥 BM25",
+      "date": "2026-12-05",
+      "summary": "검색 실패의 대부분은 **문맥 없는 청크**에서 온다 — 청크마다 50~100토큰짜리 \"이 청크가 문서 어디에 있는지\" 설명을 **앞에 붙여** 임베딩과 BM25 색인을 둘 다 만들면 검색 실패가 **49% 감소**, 리랭킹을 더하면 **67% 감소**. 요약을 붙이는 방식은 효과가 거의 없었다",
+      "tags": [
+        "#Threads",
+        "#RAG",
+        "#ContextualRetrieval",
+        "#BM25",
+        "#리랭킹",
+        "#청킹",
+        "#Anthropic"
+      ],
+      "out_degree": 4,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-execcritic-test-freeze.md",
+      "category": "00-threads-automation-inbox",
+      "title": "ExecCritic — 테스트를 쓰는 자와 고치는 자를 분리한다",
+      "date": "2026-12-05",
+      "summary": "같은 흐름이 패치와 테스트를 함께 쓰면 **틀린 이해를 둘이 공유**해 스스로를 통과시킨다 — 테스트 번들을 **버그 상태에서 깨끗하게 실패할 때만** 얼려 두고, 수정 에이전트는 그 테스트를 못 고치게 한다. 학습 조합은 61.2%→72.6%(+11.4p), 다만 **약한 테스트는 해롭다**(Qwen 테스트 고정 시 61.2%→57.3%)",
+      "tags": [
+        "#Threads",
+        "#논문",
+        "#테스트동결",
+        "#권한분리",
+        "#fail-closed",
+        "#SWE-bench",
+        "#에이전트검증"
+      ],
+      "out_degree": 3,
+      "in_degree": 4
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-gguf-target-size-budget.md",
+      "category": "00-threads-automation-inbox",
+      "title": "양자화는 \"파일 크기 예산\"으로 — `--target-size`·`--target-bpw` (llama.cpp b12669)",
+      "date": "2026-12-05",
+      "summary": "llama.cpp b12669가 **\"이 크기의 파일을 만들어라\"(`--target-size`)** / **\"평균 N비트로 맞춰라\"(`--target-bpw`)** 를 추가했다 — 238개 비교에서 195승·26무·16패(93%), 그러나 **파일 크기는 런타임 메모리가 아니다**(KV 캐시·컴퓨트 버퍼·OS가 더 든다)",
+      "tags": [
+        "#Threads",
+        "#양자화",
+        "#llama.cpp",
+        "#GGUF",
+        "#VRAM",
+        "#imatrix",
+        "#로컬LLM"
+      ],
+      "out_degree": 3,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-git-worktree-parallel-agents.md",
+      "category": "00-threads-automation-inbox",
+      "title": "dmux — tmux 패널마다 git worktree 하나, 에이전트 11종을 병렬로",
+      "date": "2026-12-05",
+      "summary": "같은 저장소에서 에이전트 여러 개를 돌릴 때 **작업 복사본을 쪼개** 서로의 편집이 덮이지 않게 한다 — 패널 하나 = worktree 하나 = 브랜치 하나, 끝나면 `m`으로 머지. 다만 **worktree는 샌드박스가 아니다**(파일 체크아웃만 분리, 프로세스·네트워크·비밀키는 공유)",
+      "tags": [
+        "#Threads",
+        "#git",
+        "#worktree",
+        "#병렬에이전트",
+        "#tmux",
+        "#격리",
+        "#dmux"
+      ],
+      "out_degree": 3,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-hierarchical-memory-l0-l3.md",
+      "category": "00-threads-automation-inbox",
+      "title": "계층형 메모리 L0→L3 + BM25·벡터·RRF — TencentDB Agent Memory",
+      "date": "2026-12-05",
+      "summary": "대화(L0) → 원자 사실(L1) → 시나리오(L2) → 페르소나(L3)로 쌓고, 평소엔 L2/L3로 맥락을 부트스트랩하다 구체적 사실이 필요할 때 **BM25+벡터를 RRF(k=60)로 융합해 L1/L0로 폴백**한다 — 결과는 **항목 수·문자 예산·타임아웃 3중 상한**으로 자른다. 다만 이건 라이브러리가 아니라 **팀용 서버 스택**이다",
+      "tags": [
+        "#Threads",
+        "#에이전트메모리",
+        "#계층메모리",
+        "#RRF",
+        "#BM25",
+        "#TencentDB",
+        "#팀메모리"
+      ],
+      "out_degree": 3,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-jina-reader-webfetch.md",
+      "category": "00-threads-automation-inbox",
+      "title": "`r.jina.ai/` 한 줄 — 웹을 LLM용 마크다운으로, 요율과 robots를 설계에 넣는다",
+      "date": "2026-12-05",
+      "summary": "스크래퍼를 새로 짜는 대신 **URL 앞에 접두사 하나**를 붙여 \"본문만 있는 마크다운\"을 받는다 — 다만 키 없이 **20 RPM·평균 7.9초**이고, **robots.txt 준수는 자동이 아니며**(`X-Robots-Txt`를 켜야 한다) URL이 남의 서버로 나간다",
+      "tags": [
+        "#Threads",
+        "#웹수집",
+        "#JinaReader",
+        "#마크다운",
+        "#robots",
+        "#요율",
+        "#표준라이브러리"
+      ],
+      "out_degree": 3,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-langfuse-otlp-tracing.md",
+      "category": "00-threads-automation-inbox",
+      "title": "\"돌았나\"가 아니라 \"무엇을 했나\" — Langfuse v4를 OTLP로 받아 에이전트 트레이스 남기기",
+      "date": "2026-12-05",
+      "summary": "\"돌았나\"만 보면 조용한 실패가 남는다 — 남겨야 하는 것은 **프롬프트·도구 호출·비용·지연의 트레이스**다. Langfuse v4는 **OTLP/JSON(HTTP, gRPC 미지원)** 으로 받으므로 전송은 표준 라이브러리로 되지만, 서버는 **Postgres+ClickHouse+Redis+S3**가 한 세트라 소형 VM에는 무겁다",
+      "tags": [
+        "#Threads",
+        "#관측성",
+        "#Langfuse",
+        "#OTLP",
+        "#트레이스",
+        "#프롬프트로깅",
+        "#ClickHouse"
+      ],
+      "out_degree": 3,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-litellm-budget-gate.md",
+      "category": "00-threads-automation-inbox",
+      "title": "LiteLLM 예산·레이트리밋 — 호출 **전에** 막는다, 그리고 60줄 장부로 축소하기",
+      "date": "2026-12-05",
+      "summary": "예산 가드의 값은 \"다 쓴 뒤 알림\"이 아니라 **\"쓰기 전에 거절\"** 에서 나온다 — LiteLLM은 앱과 모델 사이 프록시에서 가상 키·스코프별 `max_budget`으로 그 지점을 옮겼고, 초과 시 **422 `budget_exceeded`** 를 돌려준다. 다만 **DB 없는 배포에서는 아무것도 막지 못하고**(fail-open), 개인 프로젝트에는 같은 규칙을 **SQLite 장부 60줄**로 두는 게 낫다",
+      "tags": [
+        "#Threads",
+        "#LiteLLM",
+        "#예산가드",
+        "#가상키",
+        "#레이트리밋",
+        "#과금",
+        "#stdlib"
+      ],
+      "out_degree": 4,
+      "in_degree": 3
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-llama-bench-param-sweep.md",
+      "category": "00-threads-automation-inbox",
+      "title": "로컬 추론은 그리드로 재고 고정한다 — llama-bench 파라미터 스윕",
+      "date": "2026-12-05",
+      "summary": "\"최대 속도\"는 감으로 고르는 게 아니라 **파라미터 스윕 그리드를 만들어 재고** flash attention·양자화 KV 캐시·컨텍스트 깊이·MoE 오프로드를 조합해 **한 조합으로 고정**한다 — llama-bench가 조합(카르테시안 곱)과 JSON 출력을 이미 제공하므로 우리가 만들 것은 얇은 오케스트레이터다",
+      "tags": [
+        "#Threads",
+        "#로컬LLM",
+        "#llama.cpp",
+        "#llama-bench",
+        "#튜닝",
+        "#측정",
+        "#Windows"
+      ],
+      "out_degree": 3,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "category": "00-threads-automation-inbox",
+      "title": "RAG in a Trenchcoat(Bridge) — \"복잡한 메모리 장치가 값을 못 한다\"는 반증 실험",
+      "date": "2026-12-05",
+      "summary": "의도적으로 최소한 메모리(**블록별 관찰 노트 체인 + BM25·코사인 하이브리드 + 연대순 2단 렌더**, 그래프 DB 없음)가 LongMemEval-S·BEAM에서 상위 메모리 시스템과 **동등**, EverMemBench에서 최고 베이스라인을 **5.7~6.3점** 앞섰다 — 질의당 5~7K 토큰·모델 호출 1회. 단 **검색형 벤치마크 한정**이고, 규칙 적용 같은 행동 과제는 구조별로 승패가 갈린다",
+      "tags": [
+        "#Threads",
+        "#논문",
+        "#에이전트메모리",
+        "#LongMemEval",
+        "#BM25",
+        "#RRF",
+        "#최소구현"
+      ],
+      "out_degree": 3,
+      "in_degree": 5
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-open-code-review-hybrid.md",
+      "category": "00-threads-automation-inbox",
+      "title": "open-code-review — 결정론 파이프라인 + LLM 리뷰, 토큰 1/9에 정밀도 우선",
+      "date": "2026-12-05",
+      "summary": "리뷰에서 **틀리면 안 되는 단계**(파일 선택·번들·규칙 매칭·코멘트 위치)는 코드가 고정하고 LLM은 판단만 한다 — Claude Code 대비 **토큰 1/9**에 정밀도·F1은 더 높지만 **재현율은 일부러 낮췄다**. 보안 게이트처럼 놓치면 안 되는 용도에는 단독으로 부적합",
+      "tags": [
+        "#Threads",
+        "#코드리뷰",
+        "#알리바바",
+        "#결정론파이프라인",
+        "#토큰절감",
+        "#정밀도",
+        "#CI"
+      ],
+      "out_degree": 3,
+      "in_degree": 0
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-pdd-kit-mutation-proof.md",
+      "category": "00-threads-automation-inbox",
+      "title": "PDD Kit — 코드 리뷰를 '의도 리뷰'로, 조항마다 변이를 심어 증명을 시험한다",
+      "date": "2026-12-05",
+      "summary": "\"이 코드가 맞나\"를 사람이 다 읽는 대신 **\"우리가 의도한 게 이게 맞나\"**를 확인하고 나머지는 Verus 증명에 맡긴다 — 핵심은 **조항마다 일부러 버그를 심어**(변이 검사) 검증기가 거부하는지 보는 것: 거부하지 않으면 그 조항은 **아무것도 제약하지 않는다**. Rust+Verus 전용이라 직접 적용은 불가, **패턴만** 가져온다",
+      "tags": [
+        "#Threads",
+        "#형식검증",
+        "#PDDKit",
+        "#Verus",
+        "#변이검사",
+        "#의도아티팩트",
+        "#Rust"
+      ],
+      "out_degree": 3,
+      "in_degree": 2
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-prompt-cache-prewarm.md",
+      "category": "00-threads-automation-inbox",
+      "title": "캐시는 \"따뜻하게 유지\"할 수 있다 — prewarm과 TTL 갱신의 경제학",
+      "date": "2026-12-05",
+      "summary": "모델별 5분/1시간 캐시는 **작업이 길어지면 만료**된다 — 캐시를 \"사용\"하면 **무료로 연장**되므로, 다음 요청이 올 것이 확실한 구간에서만 한 번씩 워밍하면 손익분기(20k 접두사·워밍 12회 ≈ 미스 1회)가 맞는다. 상시 루프는 과금 위험",
+      "tags": [
+        "#Threads",
+        "#프롬프트캐시",
+        "#TTL",
+        "#prewarm",
+        "#비용계산",
+        "#토큰절감",
+        "#에이전트운영"
+      ],
+      "out_degree": 3,
+      "in_degree": 2
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "category": "00-threads-automation-inbox",
+      "title": "프롬프트 캐시는 \"접두사 계약\" — 도구 순서를 고정하고 변경은 뒤에 붙인다",
+      "date": "2026-12-05",
+      "summary": "에이전트 비용의 절반은 \"무엇을 보내느냐\"가 아니라 **\"앞부분이 지난번과 같은가\"**에서 갈린다 — 도구 나열 순서를 고정하고, 설정 변경은 중간 삽입이 아니라 **뒤에 추가**하고, 날짜·세션 ID는 맨 뒤로 보낸다. 개선 여부는 `cached_tokens / input_tokens`를 매 호출 기록해야 보인다",
+      "tags": [
+        "#Threads",
+        "#프롬프트캐시",
+        "#토큰절감",
+        "#접두사",
+        "#OpenAI",
+        "#Anthropic",
+        "#CI린트"
+      ],
+      "out_degree": 4,
+      "in_degree": 4
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-scrapling-adaptive-selectors.md",
+      "category": "00-threads-automation-inbox",
+      "title": "Scrapling — 사이트가 바뀌어도 요소를 다시 찾는다, 다만 \"복구\"만 가져온다",
+      "date": "2026-12-05",
+      "summary": "크롤러의 유지비는 \"긁기\"가 아니라 **사이트 개편 때 셀렉터를 다시 맞추는 일**에서 나온다 — Scrapling은 **유사도 기반 요소 재탐색**으로 그 부분을 줄인다. 다만 적응형 매칭은 휴리스틱이라 **엉뚱한 값을 조용히 긁을 수 있고**, 차단 우회(Cloudflare·Akamai)는 우리 경계 밖이다",
+      "tags": [
+        "#Threads",
+        "#웹스크래핑",
+        "#Scrapling",
+        "#셀렉터드리프트",
+        "#robots",
+        "#자동화경계",
+        "#파이썬"
+      ],
+      "out_degree": 3,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-semantic-cache-guards.md",
+      "category": "00-threads-automation-inbox",
+      "title": "의미 캐시는 \"정답률\"로 재라 — 610히트 중 39건 오답과 부정 반전 74/75",
+      "date": "2026-12-05",
+      "summary": "캐시 히트율이 높아도 **틀린 답을 자신 있게** 돌려줄 수 있다 — 유사도 0.80에서 610히트 중 39건(6.4%) 오답, 부정 반전 75쌍 중 74쌍 오매칭, `$250`과 `$2,500`을 96.2% 유사도로 혼동. 임계값을 올리는 대신 **값·부정·테넌트·신선도 4개 규칙 가드**를 앞단에 둔다",
+      "tags": [
+        "#Threads",
+        "#의미캐시",
+        "#오답률",
+        "#임베딩",
+        "#가드",
+        "#토큰절감",
+        "#Actian"
+      ],
+      "out_degree": 3,
+      "in_degree": 2
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-semantic-governance-tool-gate.md",
+      "category": "00-threads-automation-inbox",
+      "title": "도구 호출은 실행 전에 \"사용자가 시킨 일인가\"를 묻는다 — Gemini Semantic governance policies",
+      "date": "2026-12-05",
+      "summary": "에이전트가 **제안한 도구 호출을 실행 전에** 자연어 정책·사용자 의도로 검사하면 AgentDojo에서 공격 성공률이 **48.7%→0.9%**, 정상 유틸리티 비용은 **2.6%p**였다. 다만 이 기능은 **무료가 아니고 스트리밍 미지원**이라 개인 에이전트에는 **4가지 원리만** 옮긴다: 신뢰 경계·실행 직전 게이트·거부 시 턴 종료·판정 로그",
+      "tags": [
+        "#Threads",
+        "#프롬프트인젝션",
+        "#도구호출가드",
+        "#AgentDojo",
+        "#Gemini",
+        "#신뢰경계",
+        "#승인"
+      ],
+      "out_degree": 3,
+      "in_degree": 0
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-spec-compaction-slots.md",
+      "category": "00-threads-automation-inbox",
+      "title": "SpecCompact — 요약 슬롯을 병렬로 초안하고 타깃 모델이 줄 단위로 검증하는 세션 압축",
+      "date": "2026-12-05",
+      "summary": "압축 템플릿을 **6개 슬롯(GOAL·CONSTRAINTS·PROGRESS·DECISIONS·OPEN·NEXT)** 으로 나누면 슬롯끼리 독립이라 **병렬 초안**이 가능하고, 타깃 모델이 **줄 단위로 \"역사에 근거하는가\"** 만 검증하면 된다 — 논문은 2.04~5.63배(사용자 연구 중앙값 8.68배) 가속을 보고했다. 개인 프로젝트에서 가져올 것은 **가속이 아니라 슬롯 스키마와 근거 검증 루프**",
+      "tags": [
+        "#Threads",
+        "#논문",
+        "#세션압축",
+        "#SpecCompact",
+        "#슬롯",
+        "#근거검증",
+        "#에이전트운영"
+      ],
+      "out_degree": 3,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-sse-stream-cancel.md",
+      "category": "00-threads-automation-inbox",
+      "title": "스트리밍은 UI가 아니라 전송 계약 — Stop을 눌러도 백엔드는 계속 돈다",
+      "date": "2026-12-05",
+      "summary": "스트리밍의 실패는 \"느리다\"가 아니라 **① 청크 경계에서 조용히 잘린다 ② 화면을 닫아도 토큰이 계속 생성된다** 두 가지다 — 둘 다 전송 계층의 규칙으로 막는다: **미완성 꼬리를 보존**(`buf = parts.pop()`)하고, 클라이언트 이탈을 **업스트림 호출까지 전파**한다",
+      "tags": [
+        "#Threads",
+        "#SSE",
+        "#스트리밍",
+        "#취소전파",
+        "#부분JSON",
+        "#백엔드낭비",
+        "#표준라이브러리"
+      ],
+      "out_degree": 3,
+      "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "category": "00-threads-automation-inbox",
+      "title": "Structured Outputs는 **형식만** 보장한다 — 값은 두 번째 검사로",
+      "date": "2026-12-05",
+      "summary": "스키마 강제는 **모양**만 맞춘다 — 값이 원문과 맞는지는 아무도 보장하지 않는다. 두 회사 문서 모두 \"값은 애플리케이션에서 검증하라\"고 명시하며, Gemini는 `minLength`·`maxLength` 같은 제약을 **에러 없이 조용히 제거**한다. 자동 등록 조건은 `형식 통과 AND 원문 대조 통과`",
+      "tags": [
+        "#Threads",
+        "#StructuredOutputs",
+        "#JSONSchema",
+        "#검증",
+        "#Decimal",
+        "#Gemini",
+        "#OpenAI"
+      ],
+      "out_degree": 3,
+      "in_degree": 5
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-threads-automation-overview.md",
+      "category": "00-threads-automation-inbox",
+      "title": "쓰레드 자동화 인덱스 — 토큰·메모리·개발 루프·수집·무인 운영 26건 (2026-12-05)",
+      "date": "2026-12-05",
+      "summary": "쓰레드에서 새로 나온 자동화 **26건**(원자료 27건 중 같은 게시글 1건 통합)을 4섹션 문서로 편입했다 — 관통 결론은 **\"아끼는 지점을 먼저 정하고, 실패는 예외가 아니라 '없음'에서 온다고 가정하며, 결정론으로 잡을 수 있는 것은 LLM에 맡기지 않는다\"**: 토큰은 재사용·압축·로컬로 나눠 아끼고, 기억은 원문과 출처를 지키는 최소 구조에서 시작하고, 리뷰·테스트는 권한을 나누고, 가드는 비싼 단계 앞에 둔다",
+      "tags": [
+        "#Threads",
+        "#자동화",
+        "#리서치",
+        "#인덱스",
+        "#토큰절감",
+        "#에이전트메모리",
+        "#코드리뷰",
+        "#무인운영",
+        "#표준라이브러리"
+      ],
+      "out_degree": 7,
+      "in_degree": 0
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "category": "00-threads-automation-inbox",
+      "title": "사람이 없을 때 멈춘 자동화를 스스로 잇는 3가지 — 워치독·저널 재개·승인 대기 상한",
+      "date": "2026-12-05",
+      "summary": "무인 운영이 멈추는 방식은 셋이다 — ① 외부 조건이 예정보다 일찍 풀려도 **잠든 채 남는다** ② 재시작하면 **완료분을 다시 실행**해 메일·결제가 두 번 나간다 ③ 승인 UI에서 **무한 대기**한다. 처방도 셋: **조건 재확인 워치독**, **run journal에서 완료분 건너뛰기**, **대기 상한 후 보류 표시**",
+      "tags": [
+        "#Threads",
+        "#무인운영",
+        "#runjournal",
+        "#워치독",
+        "#승인대기",
+        "#멱등",
+        "#ClaudeCode"
+      ],
+      "out_degree": 4,
+      "in_degree": 4
     },
     {
       "id": "00-threads-inbox/2026-12-02-agent-browser-cli.md",
@@ -760,7 +1247,7 @@
         "#평가"
       ],
       "out_degree": 4,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "00-threads-inbox/2026-12-02-agent-memory-salience.md",
@@ -781,7 +1268,7 @@
         "#USER.md"
       ],
       "out_degree": 5,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "00-threads-inbox/2026-12-02-agent-memory-ssot.md",
@@ -931,7 +1418,7 @@
         "#헤드리스"
       ],
       "out_degree": 4,
-      "in_degree": 0
+      "in_degree": 2
     },
     {
       "id": "00-threads-inbox/2026-12-02-decision-review-anti-sycophancy.md",
@@ -972,7 +1459,7 @@
         "#CHANGELOG"
       ],
       "out_degree": 5,
-      "in_degree": 4
+      "in_degree": 5
     },
     {
       "id": "00-threads-inbox/2026-12-02-google-workspace-mcp-addendum.md",
@@ -1072,7 +1559,7 @@
         "#캐시경계"
       ],
       "out_degree": 5,
-      "in_degree": 3
+      "in_degree": 5
     },
     {
       "id": "00-threads-inbox/2026-12-02-multi-agent-orchestration-topology.md",
@@ -1099,7 +1586,7 @@
         "#글로벌리서치"
       ],
       "out_degree": 8,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "00-threads-inbox/2026-12-02-sales-cs-human-touch.md",
@@ -1451,7 +1938,7 @@
         "#MCP"
       ],
       "out_degree": 8,
-      "in_degree": 18
+      "in_degree": 19
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
@@ -1471,7 +1958,7 @@
         "#로컬"
       ],
       "out_degree": 5,
-      "in_degree": 7
+      "in_degree": 9
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md",
@@ -1518,7 +2005,7 @@
         "#포니테일"
       ],
       "out_degree": 4,
-      "in_degree": 6
+      "in_degree": 7
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md",
@@ -2230,7 +2717,7 @@
         "#비용"
       ],
       "out_degree": 6,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "06-tools-and-ui/2026-11-13-toss-automation-policy.md",
@@ -3310,6 +3797,636 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "MCP 4종 소개 다음 단계 — 기존 웹앱 서버에 얹는 구현·함정"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-agent-memory-funes.md",
+      "target": "00-threads-automation-inbox/2026-12-05-contextual-retrieval-chunking.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "청크 앞에 문맥을 붙이는 규칙은 인제스트 단계에서 재사용할 수 있다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-agent-memory-funes.md",
+      "target": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "같은 결론(원문 보존 + 하이브리드 검색 + 출처). Bridge가 최소 구현, funes는 제품 구현이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-agent-memory-funes.md",
+      "target": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "마크다운 기반 공용 기억과 세션 트레이스 기반 기억 — 저장 단위가 다르다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-circuit-breaker-bulkhead.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "'돌았나'를 보는 장치가 먼저 있고, 이 문서는 '멈춘 외부 호출'을 끊는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-circuit-breaker-bulkhead.md",
+      "target": "00-threads-automation-inbox/2026-12-05-litellm-budget-gate.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "지출 상한과 실패 상한 — 같은 사고(무한 루프·재시도 폭주)를 다른 층에서 막는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-circuit-breaker-bulkhead.md",
+      "target": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "열린 서킷은 그 실행을 '부분 실패'로 끝내고 다음 실행에서 재개한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-codebase-memory-graph-mcp.md",
+      "target": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
+      "type": "guards",
+      "weight": 0.4,
+      "note": "MCP 도구를 붙일 때 권한·도구 노출 범위를 함께 정해야 한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-codebase-memory-graph-mcp.md",
+      "target": "00-threads-automation-inbox/2026-12-05-codegraph-ast-index.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "같은 발상(구조를 미리 인덱싱해 탐색을 없앤다)의 다른 구현 — 언어 범위와 수치 판본이 다르다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-codebase-memory-graph-mcp.md",
+      "target": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "type": "depends_on",
+      "weight": 0.4,
+      "note": "'관계를 미리 계산해 두고 질의한다'는 공통 원리"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-codegraph-ast-index.md",
+      "target": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "'영향 범위'를 증거로 쓰면 증거 없는 done을 줄인다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-codegraph-ast-index.md",
+      "target": "00-threads-automation-inbox/2026-12-05-codebase-memory-graph-mcp.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "같은 발상의 다른 구현 — 이쪽은 TSX 동적 디스패치 합성과 CLI 가드(cycles/affected)가 강점"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-codegraph-ast-index.md",
+      "target": "00-threads-automation-inbox/2026-12-05-git-worktree-parallel-agents.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "탐색 비용을 줄이는 것과 편집 충돌을 줄이는 것은 다른 축이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-codegraph-ast-index.md",
+      "target": "00-threads-automation-inbox/2026-12-05-pdd-kit-mutation-proof.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "리팩토링은 배선을 바꾼다 — 호출 경로 계약을 그래프로 확인하는 쪽이 함수 단위 테스트보다 넓다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-context-compression-llmlingua.md",
+      "target": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "압축은 접두사 변경이라 캐시와 상충한다 — 압축할 곳(검색 문맥)과 캐시할 곳(시스템·도구)을 나눈다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-context-compression-llmlingua.md",
+      "target": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "압축이 수치·고유명사를 뭉개므로 값 대조가 뒷단에 있어야 한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-context-compression-llmlingua.md",
+      "target": "01-agents-and-orchestration/2026-11-30-headroom-token-compression.md",
+      "type": "alternative",
+      "weight": 0.7,
+      "note": "headroom은 가역 압축 프록시, LLMLingua는 손실(추출식) 압축 — 되돌릴 수 있느냐가 갈린다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-contextual-retrieval-chunking.md",
+      "target": "00-threads-automation-inbox/2026-12-04-pdf-parsing-opendataloader-docling.md",
+      "type": "depends_on",
+      "weight": 0.5,
+      "note": "문맥을 붙이려면 청크가 '문서 구조'를 갖고 있어야 한다 — 파서가 앞단이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-contextual-retrieval-chunking.md",
+      "target": "00-threads-automation-inbox/2026-12-05-agent-memory-funes.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "청크 앞에 '이 청크가 무엇인지'를 붙이는 인제스트 규칙이 공통이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-contextual-retrieval-chunking.md",
+      "target": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "하이브리드(BM25+벡터)+리랭킹이 기본값이라는 결론이 같다 — 이 문서는 그중 인덱싱 쪽"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-contextual-retrieval-chunking.md",
+      "target": "00-threads-inbox/2026-12-02-agent-memory-salience.md",
+      "type": "guards",
+      "weight": 0.4,
+      "note": "무엇을 기억할지 고르는 규칙과 무엇을 색인할지 고르는 규칙은 다르다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-execcritic-test-freeze.md",
+      "target": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "type": "depends_on",
+      "weight": 0.7,
+      "note": "'끝'의 기준이 있어야 그 기준을 동결할 수 있다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-execcritic-test-freeze.md",
+      "target": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "무엇으로 채점하나(그 문서) + 누가 테스트를 못 고치나(이 문서)가 짝이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-execcritic-test-freeze.md",
+      "target": "00-threads-automation-inbox/2026-12-05-pdd-kit-mutation-proof.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "테스트가 실제로 무엇을 지키는지는 조항별 변이로 확인한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-gguf-target-size-budget.md",
+      "target": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "모델을 바꾸는 대신 같은 모델을 VRAM 예산에 맞춰 굽는 선택지"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-gguf-target-size-budget.md",
+      "target": "00-threads-automation-inbox/2026-12-05-llama-bench-param-sweep.md",
+      "type": "depends_on",
+      "weight": 0.7,
+      "note": "목표 크기를 정하려면 이 기계에서 KV 캐시·컴퓨트 버퍼가 얼마를 먹는지 먼저 재야 한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-gguf-target-size-budget.md",
+      "target": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "type": "guards",
+      "weight": 0.4,
+      "note": "'파일 크기 ≠ 런타임 메모리' — 크레딧 계산에도 같은 함정이 있다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-git-worktree-parallel-agents.md",
+      "target": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
+      "type": "alternative",
+      "weight": 0.6,
+      "note": "규칙으로 덮어쓰기를 막는 것과 작업 트리를 아예 쪼개는 것 — 후자는 구조적 해결"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-git-worktree-parallel-agents.md",
+      "target": "00-threads-automation-inbox/2026-12-05-execcritic-test-freeze.md",
+      "type": "guards",
+      "weight": 0.4,
+      "note": "병렬 작업이 늘면 '누가 테스트를 고쳤나'를 더 강하게 막아야 한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-git-worktree-parallel-agents.md",
+      "target": "00-threads-inbox/2026-12-02-multi-agent-orchestration-topology.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "worktree+PR 패턴이 그 문서의 실행 수단이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-hierarchical-memory-l0-l3.md",
+      "target": "00-threads-automation-inbox/2026-12-05-agent-memory-funes.md",
+      "type": "alternative",
+      "weight": 0.6,
+      "note": "단일 바이너리(개인·로컬) vs 3서비스 팀 스택 — 설치 무게가 다르다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-hierarchical-memory-l0-l3.md",
+      "target": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "L0 원문 유지·RRF(k=60)·3중 상한은 Bridge와 같은 결론의 팀용 구현이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-hierarchical-memory-l0-l3.md",
+      "target": "00-threads-automation-inbox/2026-12-05-spec-compaction-slots.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "L2 '시나리오' 블록은 세션 압축의 슬롯과 같은 발상(작업 맥락 복원)"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-jina-reader-webfetch.md",
+      "target": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "1차 수집(RSS)이 있고 그 다음 'RSS에 없는 원문 페이지'를 맡기는 2차 경로다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-jina-reader-webfetch.md",
+      "target": "00-threads-automation-inbox/2026-12-04-pdf-parsing-opendataloader-docling.md",
+      "type": "alternative",
+      "weight": 0.6,
+      "note": "PDF는 로컬 파서, HTML은 원격 리더 — 입력 종류로 나누는 게 합리적"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-jina-reader-webfetch.md",
+      "target": "00-threads-automation-inbox/2026-12-05-scrapling-adaptive-selectors.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "임의 HTML 한 장을 읽는 경로(Reader)와 깨진 셀렉터를 다시 찾는 경로(Scrapling)는 보완 관계"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-langfuse-otlp-tracing.md",
+      "target": "00-threads-automation-inbox/2026-12-04-beszel-server-monitoring.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Beszel은 호스트 자원, 이 문서는 에이전트 실행 내부(프롬프트·도구·비용) — 관측 대상이 다르다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-langfuse-otlp-tracing.md",
+      "target": "00-threads-automation-inbox/2026-12-05-litellm-budget-gate.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "비용은 장부에서 막고, 트레이스에서 설명한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-langfuse-otlp-tracing.md",
+      "target": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "저널이 '어디까지 했나'를, 트레이스가 '무엇을 했나'를 남긴다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-litellm-budget-gate.md",
+      "target": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "'어느 모델을 쓸까'(라우팅)와 '몇 달러까지 쓸까'(상한)는 다른 결정이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-litellm-budget-gate.md",
+      "target": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "장부를 SQLite 한 파일(WAL)로 두는 이유가 같다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-litellm-budget-gate.md",
+      "target": "00-threads-automation-inbox/2026-12-05-circuit-breaker-bulkhead.md",
+      "type": "guards",
+      "weight": 0.7,
+      "note": "무한 루프·연속 실패를 막는 서킷과 '지출 상한'은 다른 층에서 같은 사고를 막는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-litellm-budget-gate.md",
+      "target": "00-threads-automation-inbox/2026-12-05-prompt-cache-prewarm.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "워밍은 돈을 쓰는 도구다 — 지출 상한이 함께 있어야 조용한 과금을 막는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-llama-bench-param-sweep.md",
+      "target": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "여러 기계에 작업을 큐잉하는 것과 한 기계의 플래그 조합을 찾는 것은 다른 문제다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-llama-bench-param-sweep.md",
+      "target": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "모델 선택·하네스 최적화의 로컬판 — 측정 없이 체감으로 고르지 않는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-llama-bench-param-sweep.md",
+      "target": "00-threads-automation-inbox/2026-12-05-gguf-target-size-budget.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "스윕은 '어떤 조합이 빠른가', target-size는 '얼마 크기로 구울까' — 측정과 배포가 짝이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "target": "00-threads-automation-inbox/2026-12-05-agent-memory-funes.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "원문 보존·출처·하이브리드 검색이라는 결론이 같다 — Bridge는 그 최소 구현이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "target": "00-threads-automation-inbox/2026-12-05-hierarchical-memory-l0-l3.md",
+      "type": "alternative",
+      "weight": 0.7,
+      "note": "그래프 DB·supersession·4계층 없이도 표준 벤치마크에서 동등하다는 반증"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "target": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "노트 체인은 마크다운 링크 구조와 개념이 겹친다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-open-code-review-hybrid.md",
+      "target": "00-threads-automation-inbox/2026-12-04-claude-security-ci-gate.md",
+      "type": "alternative",
+      "weight": 0.7,
+      "note": "보안 단일 게이트 vs 범용 리뷰 엔진 — 이쪽은 재현율을 일부러 버렸다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-open-code-review-hybrid.md",
+      "target": "00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "결정론으로 잡을 수 있는 것은 LLM에 맡기지 않는다는 같은 원칙"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-open-code-review-hybrid.md",
+      "target": "00-threads-automation-inbox/2026-12-05-execcritic-test-freeze.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "리뷰(무엇이 문제인가)와 검증(테스트로 증명)이 짝을 이룬다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-pdd-kit-mutation-proof.md",
+      "target": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "type": "guards",
+      "weight": 0.5,
+      "note": "'테스트 통과'와 '수학적 보장'을 같은 초록불로 보여주지 않는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-pdd-kit-mutation-proof.md",
+      "target": "00-threads-automation-inbox/2026-12-05-codegraph-ast-index.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "리팩토링은 배선을 바꾼다 — 호출 경로 계약은 그래프로, 조항 준수는 변이로"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-pdd-kit-mutation-proof.md",
+      "target": "00-threads-automation-inbox/2026-12-05-execcritic-test-freeze.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "동결된 테스트가 있어야 '변이를 잡는가'를 물을 수 있다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-prompt-cache-prewarm.md",
+      "target": "00-threads-automation-inbox/2026-12-05-litellm-budget-gate.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "워밍은 돈을 쓰는 도구다 — 예산 상한과 킬 스위치가 함께 있어야 한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-prompt-cache-prewarm.md",
+      "target": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "워밍은 접두사가 완전히 같을 때만 의미가 있다 — 조립 규율이 전제 조건"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-prompt-cache-prewarm.md",
+      "target": "00-threads-inbox/2026-12-02-model-routing-cache-boundary.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "모델을 바꾸면 캐시 키가 달라져 워밍이 낭비된다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "target": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "모델을 바꾸는 라우팅보다 요청 조립을 고치는 쪽이 먼저다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "target": "00-threads-automation-inbox/2026-12-05-prompt-cache-prewarm.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "TTL 워밍은 접두사가 완전히 같을 때만 이득 — 이 문서의 규율이 그 전제다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "target": "00-threads-automation-inbox/2026-12-05-semantic-cache-guards.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "접두사 캐시(입력 재처리)와 의미 캐시(응답 재사용)는 다른 층이다 — '캐시'로 뭉뚱그리면 가드가 엉뚱한 곳에 붙는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "target": "00-threads-inbox/2026-12-02-model-routing-cache-boundary.md",
+      "type": "alternative",
+      "weight": 0.7,
+      "note": "세션 중 모델 스위치도 같은 손실(캐시 소멸)을 만든다 — 원인도 처방도 다르다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-scrapling-adaptive-selectors.md",
+      "target": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
+      "type": "alternative",
+      "weight": 0.7,
+      "note": "변경을 '알려주는' 도구 vs 바뀐 페이지에서 값을 '다시 찾는' 도구 — 경쟁이 아니라 보완"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-scrapling-adaptive-selectors.md",
+      "target": "00-threads-automation-inbox/2026-12-05-jina-reader-webfetch.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "임의 HTML 한 장은 Reader, 반복 수집·구조 변경 대응은 파서 쪽"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-scrapling-adaptive-selectors.md",
+      "target": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "적응형 매칭은 엉뚱한 값을 조용히 긁는다 — 값 검증이 뒤에 있어야 한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-semantic-cache-guards.md",
+      "target": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "접두사 캐시는 '같은 요청', 의미 캐시는 '비슷한 질문' — 후자만 값·부정 가드가 필요하다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-semantic-cache-guards.md",
+      "target": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "값 대조를 별도 함수로 빼는 원리가 같다 — 숫자·날짜 정확 일치 검사"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-semantic-cache-guards.md",
+      "target": "00-threads-inbox/2026-12-02-compaction-policy-folding.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "둘 다 토큰을 아끼지만 이 문서는 '틀린 답을 재사용하는 실패 모드'를 다룬다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-semantic-governance-tool-gate.md",
+      "target": "00-threads-automation-inbox/2026-12-05-langfuse-otlp-tracing.md",
+      "type": "guards",
+      "weight": 0.5,
+      "note": "판정 로그가 있어야 오탐률을 계산할 수 있다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-semantic-governance-tool-gate.md",
+      "target": "00-threads-inbox/2026-12-02-agent-instruction-layer.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "지시 계층(프롬프트 규칙)과 실행 계층 게이트 — 프롬프트만으로는 강제되지 않는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-semantic-governance-tool-gate.md",
+      "target": "00-threads-inbox/2026-12-02-deterministic-gating-sandbox.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "실행 직전 게이트라는 발상이 같다 — 이 문서는 그 게이트가 무엇을 판정하는지를 벤치마크로 보여준다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-spec-compaction-slots.md",
+      "target": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "type": "guards",
+      "weight": 0.5,
+      "note": "NEXT 슬롯은 검증 가능한 한 수여야 한다 — 완료 기준과 같은 문법"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-spec-compaction-slots.md",
+      "target": "00-threads-automation-inbox/2026-12-05-context-compression-llmlingua.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "문맥을 '보내기 전에' 줄이는 압축과 대화를 '요약해 대체하는' 압축은 다른 층"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-spec-compaction-slots.md",
+      "target": "00-threads-inbox/2026-12-02-compaction-policy-folding.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "언제 압축할지(정책)는 그 문서, 무엇을 남길지(슬롯)는 이 문서"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-sse-stream-cancel.md",
+      "target": "00-threads-automation-inbox/2026-12-04-webapp-mcp-server-stateless.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "세션 없는 서버 설계와 '끊김을 정상 상태로 다루기'는 다른 층"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-sse-stream-cancel.md",
+      "target": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "부분 JSON은 '아직 검증할 수 없는 상태' — 저장 시점을 완료로 미룬다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-sse-stream-cancel.md",
+      "target": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "중단된 실행의 부분 결과 보존은 저널 재개와 같은 자리"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "target": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "evidence 계약(명령·출력 해시)도 스키마 통과만으로 done이 되지 않게 하는 같은 자리"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "target": "00-threads-automation-inbox/2026-12-05-semantic-cache-guards.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "값·숫자 정확 일치 검사라는 같은 원리를 캐시에 적용한 쪽"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "target": "00-threads-automation-inbox/2026-12-05-sse-stream-cancel.md",
+      "type": "depends_on",
+      "weight": 0.5,
+      "note": "스트리밍 중에는 스키마 검증이 불가능하다 — 저장 시점을 완료로 미루는 규칙이 필요"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "12-04의 '어디서 멈추게 했나'(검증·CI·관측)를 전제로, 이번 회차는 토큰·기억·수집·무인 복구 층을 더한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-05-execcritic-test-freeze.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "개발 루프 갈래의 정본 — 테스트를 쓰는 자와 고치는 자의 분리"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "기억 갈래의 정본 — 최소 메모리가 표준 벤치마크에서 동등하다는 반증"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "토큰 갈래의 정본 — 접두사 계약과 계측"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "수집 갈래의 정본 — 형식 통과와 값 대조의 분리"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "무인 운영 갈래의 정본 — '끝났나 + 어디까지 했나'"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-threads-automation-overview.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "26건을 Phase에 붙이는 순서표 — 이번 회차는 Phase 1~4 전반에 걸친다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "저쪽은 '돌았나', 이 문서는 '끝났나 + 어디까지 했나'"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "target": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "스케줄이 등록됐다는 전제 위에서, 이 문서는 조건 대기·재시작에서 깨지는 실패를 다룬다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "target": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "저널을 파일로 둘지 SQLite로 둘지 — 재개 절차가 저장 형식을 고른다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "target": "00-threads-automation-inbox/2026-12-05-circuit-breaker-bulkhead.md",
+      "type": "guards",
+      "weight": 0.5,
+      "note": "외부 호출이 멈춘 채 끝나지 않는 것도 같은 '끝났나' 문제다"
     },
     {
       "source": "00-threads-inbox/2026-12-02-agent-browser-cli.md",
@@ -5078,6 +6195,13 @@
       "note": "RSS가 없는 페이지는 변경 감지 도구가 대안"
     },
     {
+      "source": "00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md",
+      "target": "00-threads-automation-inbox/2026-12-05-scrapling-adaptive-selectors.md",
+      "type": "alternative",
+      "weight": 0.7,
+      "note": "변경을 '알려주는' 도구 vs 바뀐 페이지에서 값을 '다시 찾는' 도구 — 경쟁이 아니라 보완"
+    },
+    {
       "source": "00-threads-automation-inbox/2026-12-03-excel-bulk-edit-3step.md",
       "target": "00-threads-automation-inbox/2026-12-03-apps-script-price-watch.md",
       "type": "synergy",
@@ -5146,6 +6270,13 @@
       "type": "synergy",
       "weight": 0.6,
       "note": "수집 파이프라인에 'PDF → 표 구조 보존 마크다운' 단계를 붙이는 자리"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-morning-topic-rss-pipeline.md",
+      "target": "00-threads-automation-inbox/2026-12-05-jina-reader-webfetch.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "1차 수집(RSS)이 있고 그 다음 'RSS에 없는 원문 페이지'를 맡기는 2차 경로다"
     },
     {
       "source": "00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md",
@@ -5267,6 +6398,20 @@
       "note": "'마지막 성공 시각' 조회가 감시의 입력 — 상태를 어디에 두느냐가 그 조회의 비용을 정한다"
     },
     {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-automation-inbox/2026-12-05-circuit-breaker-bulkhead.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "'돌았나'를 보는 장치가 먼저 있고, 이 문서는 '멈춘 외부 호출'을 끊는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
+      "target": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "저쪽은 '돌았나', 이 문서는 '끝났나 + 어디까지 했나'"
+    },
+    {
       "source": "00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md",
       "target": "00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md",
       "type": "synergy",
@@ -5323,6 +6468,13 @@
       "note": "관측 갈래 ① — 자원(디스크·컨테이너)"
     },
     {
+      "source": "00-threads-automation-inbox/2026-12-04-beszel-server-monitoring.md",
+      "target": "00-threads-automation-inbox/2026-12-05-langfuse-otlp-tracing.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "Beszel은 호스트 자원, 이 문서는 에이전트 실행 내부(프롬프트·도구·비용) — 관측 대상이 다르다"
+    },
+    {
       "source": "00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md",
       "target": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
       "type": "guards",
@@ -5351,6 +6503,13 @@
       "note": "CI 게이트 갈래 ① — LLM 보안 스캔을 필수 검사로"
     },
     {
+      "source": "00-threads-automation-inbox/2026-12-04-claude-security-ci-gate.md",
+      "target": "00-threads-automation-inbox/2026-12-05-open-code-review-hybrid.md",
+      "type": "alternative",
+      "weight": 0.7,
+      "note": "보안 단일 게이트 vs 범용 리뷰 엔진 — 이쪽은 재현율을 일부러 버렸다"
+    },
+    {
       "source": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
       "target": "00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md",
       "type": "guards",
@@ -5377,6 +6536,27 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "위임 계약 갈래의 정본 — 완료 한 줄 + 롤백 지점"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "target": "00-threads-automation-inbox/2026-12-05-execcritic-test-freeze.md",
+      "type": "depends_on",
+      "weight": 0.7,
+      "note": "'끝'의 기준이 있어야 그 기준을 동결할 수 있다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "target": "00-threads-automation-inbox/2026-12-05-spec-compaction-slots.md",
+      "type": "guards",
+      "weight": 0.5,
+      "note": "NEXT 슬롯은 검증 가능한 한 수여야 한다 — 완료 기준과 같은 문법"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "target": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "evidence 계약(명령·출력 해시)도 스키마 통과만으로 done이 되지 않게 하는 같은 자리"
     },
     {
       "source": "00-threads-automation-inbox/2026-12-04-eval-context-isolation.md",
@@ -5414,6 +6594,27 @@
       "note": "채점 기준 갈래의 정본 — solved/merge-ready/trustworthy"
     },
     {
+      "source": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "target": "00-threads-automation-inbox/2026-12-05-codegraph-ast-index.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "'영향 범위'를 증거로 쓰면 증거 없는 done을 줄인다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "target": "00-threads-automation-inbox/2026-12-05-execcritic-test-freeze.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "무엇으로 채점하나(그 문서) + 누가 테스트를 못 고치나(이 문서)가 짝이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-merge-ready-eval-set.md",
+      "target": "00-threads-automation-inbox/2026-12-05-pdd-kit-mutation-proof.md",
+      "type": "guards",
+      "weight": 0.5,
+      "note": "'테스트 통과'와 '수학적 보장'을 같은 초록불로 보여주지 않는다"
+    },
+    {
       "source": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
       "target": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
       "type": "synergy",
@@ -5426,6 +6627,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "운영 실패 갈래의 정본 — '등록되지 않음'을 소리 내게 만들기"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "target": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "스케줄이 등록됐다는 전제 위에서, 이 문서는 조건 대기·재시작에서 깨지는 실패를 다룬다"
     },
     {
       "source": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
@@ -5442,11 +6650,32 @@
       "note": "코드 생성 안전 갈래 — 읽기·diff·파일 분할·UTF-8"
     },
     {
+      "source": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
+      "target": "00-threads-automation-inbox/2026-12-05-git-worktree-parallel-agents.md",
+      "type": "alternative",
+      "weight": 0.6,
+      "note": "규칙으로 덮어쓰기를 막는 것과 작업 트리를 아예 쪼개는 것 — 후자는 구조적 해결"
+    },
+    {
       "source": "00-threads-automation-inbox/2026-12-04-pdf-parsing-opendataloader-docling.md",
       "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
       "type": "synergy",
       "weight": 0.6,
       "note": "입력 갈래 — PDF 구조 파싱"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-pdf-parsing-opendataloader-docling.md",
+      "target": "00-threads-automation-inbox/2026-12-05-contextual-retrieval-chunking.md",
+      "type": "depends_on",
+      "weight": 0.5,
+      "note": "문맥을 붙이려면 청크가 '문서 구조'를 갖고 있어야 한다 — 파서가 앞단이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-pdf-parsing-opendataloader-docling.md",
+      "target": "00-threads-automation-inbox/2026-12-05-jina-reader-webfetch.md",
+      "type": "alternative",
+      "weight": 0.6,
+      "note": "PDF는 로컬 파서, HTML은 원격 리더 — 입력 종류로 나누는 게 합리적"
     },
     {
       "source": "00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md",
@@ -5463,11 +6692,32 @@
       "note": "CI 게이트 갈래 ② — 결정론적 링크·태그 검사"
     },
     {
+      "source": "00-threads-automation-inbox/2026-12-04-pr-link-html-ci-gate.md",
+      "target": "00-threads-automation-inbox/2026-12-05-open-code-review-hybrid.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "결정론으로 잡을 수 있는 것은 LLM에 맡기지 않는다는 같은 원칙"
+    },
+    {
       "source": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
       "target": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
       "type": "synergy",
       "weight": 0.5,
       "note": "실행 위임 갈래 — 원격 MCP로 작업기계 큐"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
+      "target": "00-threads-automation-inbox/2026-12-05-codebase-memory-graph-mcp.md",
+      "type": "guards",
+      "weight": 0.4,
+      "note": "MCP 도구를 붙일 때 권한·도구 노출 범위를 함께 정해야 한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md",
+      "target": "00-threads-automation-inbox/2026-12-05-llama-bench-param-sweep.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "여러 기계에 작업을 큐잉하는 것과 한 기계의 플래그 조합을 찾는 것은 다른 문제다"
     },
     {
       "source": "00-threads-automation-inbox/2026-12-04-skills-over-mcp-n8n.md",
@@ -5482,6 +6732,34 @@
       "type": "synergy",
       "weight": 0.6,
       "note": "모델 선택 갈래 — 모델보다 하네스 먼저"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "target": "00-threads-automation-inbox/2026-12-05-gguf-target-size-budget.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "모델을 바꾸는 대신 같은 모델을 VRAM 예산에 맞춰 굽는 선택지"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "target": "00-threads-automation-inbox/2026-12-05-litellm-budget-gate.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "'어느 모델을 쓸까'(라우팅)와 '몇 달러까지 쓸까'(상한)는 다른 결정이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "target": "00-threads-automation-inbox/2026-12-05-llama-bench-param-sweep.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "모델 선택·하네스 최적화의 로컬판 — 측정 없이 체감으로 고르지 않는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-small-model-harness-first.md",
+      "target": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "모델을 바꾸는 라우팅보다 요청 조립을 고치는 쪽이 먼저다"
     },
     {
       "source": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
@@ -5505,11 +6783,32 @@
       "note": "관측 갈래 ② — 작업 상태와 백업"
     },
     {
+      "source": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "target": "00-threads-automation-inbox/2026-12-05-litellm-budget-gate.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "장부를 SQLite 한 파일(WAL)로 두는 이유가 같다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md",
+      "target": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "저널을 파일로 둘지 SQLite로 둘지 — 재개 절차가 저장 형식을 고른다"
+    },
+    {
       "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
       "target": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
       "type": "synergy",
       "weight": 0.7,
       "note": "16건 관통 결론 중 '실패는 없음에서 온다'의 두 번째 층(등록)을 맡는 문서"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-threads-automation-overview.md",
+      "target": "00-threads-automation-inbox/2026-12-05-threads-automation-overview.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "12-04의 '어디서 멈추게 했나'(검증·CI·관측)를 전제로, 이번 회차는 토큰·기억·수집·무인 복구 층을 더한다"
     },
     {
       "source": "00-threads-automation-inbox/2026-12-04-visual-regression-playwright.md",
@@ -5531,6 +6830,363 @@
       "type": "synergy",
       "weight": 0.6,
       "note": "무료 원격 접근 갈래 — 웹앱에 MCP 얹기"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-webapp-mcp-server-stateless.md",
+      "target": "00-threads-automation-inbox/2026-12-05-sse-stream-cancel.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "세션 없는 서버 설계와 '끊김을 정상 상태로 다루기'는 다른 층"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-agent-memory-funes.md",
+      "target": "00-threads-automation-inbox/2026-12-05-contextual-retrieval-chunking.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "청크 앞에 '이 청크가 무엇인지'를 붙이는 인제스트 규칙이 공통이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-agent-memory-funes.md",
+      "target": "00-threads-automation-inbox/2026-12-05-hierarchical-memory-l0-l3.md",
+      "type": "alternative",
+      "weight": 0.6,
+      "note": "단일 바이너리(개인·로컬) vs 3서비스 팀 스택 — 설치 무게가 다르다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-agent-memory-funes.md",
+      "target": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "원문 보존·출처·하이브리드 검색이라는 결론이 같다 — Bridge는 그 최소 구현이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-circuit-breaker-bulkhead.md",
+      "target": "00-threads-automation-inbox/2026-12-05-litellm-budget-gate.md",
+      "type": "guards",
+      "weight": 0.7,
+      "note": "무한 루프·연속 실패를 막는 서킷과 '지출 상한'은 다른 층에서 같은 사고를 막는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-circuit-breaker-bulkhead.md",
+      "target": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "type": "guards",
+      "weight": 0.5,
+      "note": "외부 호출이 멈춘 채 끝나지 않는 것도 같은 '끝났나' 문제다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-codebase-memory-graph-mcp.md",
+      "target": "00-threads-automation-inbox/2026-12-05-codegraph-ast-index.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "같은 발상의 다른 구현 — 이쪽은 TSX 동적 디스패치 합성과 CLI 가드(cycles/affected)가 강점"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-codegraph-ast-index.md",
+      "target": "00-threads-automation-inbox/2026-12-05-codebase-memory-graph-mcp.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "같은 발상(구조를 미리 인덱싱해 탐색을 없앤다)의 다른 구현 — 언어 범위와 수치 판본이 다르다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-codegraph-ast-index.md",
+      "target": "00-threads-automation-inbox/2026-12-05-pdd-kit-mutation-proof.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "리팩토링은 배선을 바꾼다 — 호출 경로 계약은 그래프로, 조항 준수는 변이로"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-context-compression-llmlingua.md",
+      "target": "00-threads-automation-inbox/2026-12-05-spec-compaction-slots.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "문맥을 '보내기 전에' 줄이는 압축과 대화를 '요약해 대체하는' 압축은 다른 층"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-contextual-retrieval-chunking.md",
+      "target": "00-threads-automation-inbox/2026-12-05-agent-memory-funes.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "청크 앞에 문맥을 붙이는 규칙은 인제스트 단계에서 재사용할 수 있다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-execcritic-test-freeze.md",
+      "target": "00-threads-automation-inbox/2026-12-05-git-worktree-parallel-agents.md",
+      "type": "guards",
+      "weight": 0.4,
+      "note": "병렬 작업이 늘면 '누가 테스트를 고쳤나'를 더 강하게 막아야 한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-execcritic-test-freeze.md",
+      "target": "00-threads-automation-inbox/2026-12-05-open-code-review-hybrid.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "리뷰(무엇이 문제인가)와 검증(테스트로 증명)이 짝을 이룬다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-execcritic-test-freeze.md",
+      "target": "00-threads-automation-inbox/2026-12-05-pdd-kit-mutation-proof.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "동결된 테스트가 있어야 '변이를 잡는가'를 물을 수 있다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-execcritic-test-freeze.md",
+      "target": "00-threads-automation-inbox/2026-12-05-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "개발 루프 갈래의 정본 — 테스트를 쓰는 자와 고치는 자의 분리"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-gguf-target-size-budget.md",
+      "target": "00-threads-automation-inbox/2026-12-05-llama-bench-param-sweep.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "스윕은 '어떤 조합이 빠른가', target-size는 '얼마 크기로 구울까' — 측정과 배포가 짝이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-git-worktree-parallel-agents.md",
+      "target": "00-threads-automation-inbox/2026-12-05-codegraph-ast-index.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "탐색 비용을 줄이는 것과 편집 충돌을 줄이는 것은 다른 축이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-hierarchical-memory-l0-l3.md",
+      "target": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "type": "alternative",
+      "weight": 0.7,
+      "note": "그래프 DB·supersession·4계층 없이도 표준 벤치마크에서 동등하다는 반증"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-jina-reader-webfetch.md",
+      "target": "00-threads-automation-inbox/2026-12-05-scrapling-adaptive-selectors.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "임의 HTML 한 장은 Reader, 반복 수집·구조 변경 대응은 파서 쪽"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-langfuse-otlp-tracing.md",
+      "target": "00-threads-automation-inbox/2026-12-05-semantic-governance-tool-gate.md",
+      "type": "guards",
+      "weight": 0.5,
+      "note": "판정 로그가 있어야 오탐률을 계산할 수 있다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-litellm-budget-gate.md",
+      "target": "00-threads-automation-inbox/2026-12-05-circuit-breaker-bulkhead.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "지출 상한과 실패 상한 — 같은 사고(무한 루프·재시도 폭주)를 다른 층에서 막는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-litellm-budget-gate.md",
+      "target": "00-threads-automation-inbox/2026-12-05-langfuse-otlp-tracing.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "비용은 장부에서 막고, 트레이스에서 설명한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-litellm-budget-gate.md",
+      "target": "00-threads-automation-inbox/2026-12-05-prompt-cache-prewarm.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "워밍은 돈을 쓰는 도구다 — 예산 상한과 킬 스위치가 함께 있어야 한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-llama-bench-param-sweep.md",
+      "target": "00-threads-automation-inbox/2026-12-05-gguf-target-size-budget.md",
+      "type": "depends_on",
+      "weight": 0.7,
+      "note": "목표 크기를 정하려면 이 기계에서 KV 캐시·컴퓨트 버퍼가 얼마를 먹는지 먼저 재야 한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "target": "00-threads-automation-inbox/2026-12-05-agent-memory-funes.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "같은 결론(원문 보존 + 하이브리드 검색 + 출처). Bridge가 최소 구현, funes는 제품 구현이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "target": "00-threads-automation-inbox/2026-12-05-codebase-memory-graph-mcp.md",
+      "type": "depends_on",
+      "weight": 0.4,
+      "note": "'관계를 미리 계산해 두고 질의한다'는 공통 원리"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "target": "00-threads-automation-inbox/2026-12-05-contextual-retrieval-chunking.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "하이브리드(BM25+벡터)+리랭킹이 기본값이라는 결론이 같다 — 이 문서는 그중 인덱싱 쪽"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "target": "00-threads-automation-inbox/2026-12-05-hierarchical-memory-l0-l3.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "L0 원문 유지·RRF(k=60)·3중 상한은 Bridge와 같은 결론의 팀용 구현이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "target": "00-threads-automation-inbox/2026-12-05-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "기억 갈래의 정본 — 최소 메모리가 표준 벤치마크에서 동등하다는 반증"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-pdd-kit-mutation-proof.md",
+      "target": "00-threads-automation-inbox/2026-12-05-codegraph-ast-index.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "리팩토링은 배선을 바꾼다 — 호출 경로 계약을 그래프로 확인하는 쪽이 함수 단위 테스트보다 넓다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-pdd-kit-mutation-proof.md",
+      "target": "00-threads-automation-inbox/2026-12-05-execcritic-test-freeze.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "테스트가 실제로 무엇을 지키는지는 조항별 변이로 확인한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-prompt-cache-prewarm.md",
+      "target": "00-threads-automation-inbox/2026-12-05-litellm-budget-gate.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "워밍은 돈을 쓰는 도구다 — 지출 상한이 함께 있어야 조용한 과금을 막는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-prompt-cache-prewarm.md",
+      "target": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "TTL 워밍은 접두사가 완전히 같을 때만 이득 — 이 문서의 규율이 그 전제다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "target": "00-threads-automation-inbox/2026-12-05-context-compression-llmlingua.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "압축은 접두사 변경이라 캐시와 상충한다 — 압축할 곳(검색 문맥)과 캐시할 곳(시스템·도구)을 나눈다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "target": "00-threads-automation-inbox/2026-12-05-prompt-cache-prewarm.md",
+      "type": "depends_on",
+      "weight": 0.8,
+      "note": "워밍은 접두사가 완전히 같을 때만 의미가 있다 — 조립 규율이 전제 조건"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "target": "00-threads-automation-inbox/2026-12-05-semantic-cache-guards.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "접두사 캐시는 '같은 요청', 의미 캐시는 '비슷한 질문' — 후자만 값·부정 가드가 필요하다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "target": "00-threads-automation-inbox/2026-12-05-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "토큰 갈래의 정본 — 접두사 계약과 계측"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-scrapling-adaptive-selectors.md",
+      "target": "00-threads-automation-inbox/2026-12-05-jina-reader-webfetch.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "임의 HTML 한 장을 읽는 경로(Reader)와 깨진 셀렉터를 다시 찾는 경로(Scrapling)는 보완 관계"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-semantic-cache-guards.md",
+      "target": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "접두사 캐시(입력 재처리)와 의미 캐시(응답 재사용)는 다른 층이다 — '캐시'로 뭉뚱그리면 가드가 엉뚱한 곳에 붙는다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-semantic-cache-guards.md",
+      "target": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "값·숫자 정확 일치 검사라는 같은 원리를 캐시에 적용한 쪽"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-spec-compaction-slots.md",
+      "target": "00-threads-automation-inbox/2026-12-05-hierarchical-memory-l0-l3.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "L2 '시나리오' 블록은 세션 압축의 슬롯과 같은 발상(작업 맥락 복원)"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-sse-stream-cancel.md",
+      "target": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "type": "depends_on",
+      "weight": 0.5,
+      "note": "스트리밍 중에는 스키마 검증이 불가능하다 — 저장 시점을 완료로 미루는 규칙이 필요"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "target": "00-threads-automation-inbox/2026-12-05-context-compression-llmlingua.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "압축이 수치·고유명사를 뭉개므로 값 대조가 뒷단에 있어야 한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "target": "00-threads-automation-inbox/2026-12-05-scrapling-adaptive-selectors.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "적응형 매칭은 엉뚱한 값을 조용히 긁는다 — 값 검증이 뒤에 있어야 한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "target": "00-threads-automation-inbox/2026-12-05-semantic-cache-guards.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "값 대조를 별도 함수로 빼는 원리가 같다 — 숫자·날짜 정확 일치 검사"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "target": "00-threads-automation-inbox/2026-12-05-sse-stream-cancel.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "부분 JSON은 '아직 검증할 수 없는 상태' — 저장 시점을 완료로 미룬다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-structured-output-value-check.md",
+      "target": "00-threads-automation-inbox/2026-12-05-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "수집 갈래의 정본 — 형식 통과와 값 대조의 분리"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "target": "00-threads-automation-inbox/2026-12-05-circuit-breaker-bulkhead.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "열린 서킷은 그 실행을 '부분 실패'로 끝내고 다음 실행에서 재개한다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "target": "00-threads-automation-inbox/2026-12-05-langfuse-otlp-tracing.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "저널이 '어디까지 했나'를, 트레이스가 '무엇을 했나'를 남긴다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "target": "00-threads-automation-inbox/2026-12-05-sse-stream-cancel.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "중단된 실행의 부분 결과 보존은 저널 재개와 같은 자리"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "target": "00-threads-automation-inbox/2026-12-05-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "무인 운영 갈래의 정본 — '끝났나 + 어디까지 했나'"
     },
     {
       "source": "00-threads-inbox/2026-12-02-agent-browser-cli.md",
@@ -5576,6 +7232,13 @@
     },
     {
       "source": "00-threads-inbox/2026-12-02-agent-instruction-layer.md",
+      "target": "00-threads-automation-inbox/2026-12-05-semantic-governance-tool-gate.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "지시 계층(프롬프트 규칙)과 실행 계층 게이트 — 프롬프트만으로는 강제되지 않는다"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-agent-instruction-layer.md",
       "target": "00-threads-inbox/2026-12-02-harness-anatomy-recommendations.md",
       "type": "synergy",
       "weight": 0.7,
@@ -5594,6 +7257,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "① 지시 계층 상세"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-agent-memory-salience.md",
+      "target": "00-threads-automation-inbox/2026-12-05-contextual-retrieval-chunking.md",
+      "type": "guards",
+      "weight": 0.4,
+      "note": "무엇을 기억할지 고르는 규칙과 무엇을 색인할지 고르는 규칙은 다르다"
     },
     {
       "source": "00-threads-inbox/2026-12-02-agent-memory-salience.md",
@@ -5827,6 +7497,20 @@
       "note": "팬아웃·평가가 늘면 검수 대기열이 병목이 된다 — 처리량 상한과 함께 본다"
     },
     {
+      "source": "00-threads-inbox/2026-12-02-compaction-policy-folding.md",
+      "target": "00-threads-automation-inbox/2026-12-05-semantic-cache-guards.md",
+      "type": "alternative",
+      "weight": 0.4,
+      "note": "둘 다 토큰을 아끼지만 이 문서는 '틀린 답을 재사용하는 실패 모드'를 다룬다"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-compaction-policy-folding.md",
+      "target": "00-threads-automation-inbox/2026-12-05-spec-compaction-slots.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "언제 압축할지(정책)는 그 문서, 무엇을 남길지(슬롯)는 이 문서"
+    },
+    {
       "source": "00-threads-inbox/2026-12-02-deterministic-gating-sandbox.md",
       "target": "00-threads-automation-inbox/2026-12-04-claude-code-hooks-selective.md",
       "type": "synergy",
@@ -5853,6 +7537,13 @@
       "type": "synergy",
       "weight": 0.5,
       "note": "LLM 없이 규칙으로 잡을 수 있는 검사를 먼저 CI로 옮기는 원칙"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-deterministic-gating-sandbox.md",
+      "target": "00-threads-automation-inbox/2026-12-05-semantic-governance-tool-gate.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "실행 직전 게이트라는 발상이 같다 — 이 문서는 그 게이트가 무엇을 판정하는지를 벤치마크로 보여준다"
     },
     {
       "source": "00-threads-inbox/2026-12-02-google-workspace-mcp-addendum.md",
@@ -5905,6 +7596,20 @@
     },
     {
       "source": "00-threads-inbox/2026-12-02-model-routing-cache-boundary.md",
+      "target": "00-threads-automation-inbox/2026-12-05-prompt-cache-prewarm.md",
+      "type": "guards",
+      "weight": 0.6,
+      "note": "모델을 바꾸면 캐시 키가 달라져 워밍이 낭비된다"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-model-routing-cache-boundary.md",
+      "target": "00-threads-automation-inbox/2026-12-05-prompt-prefix-cache-contract.md",
+      "type": "alternative",
+      "weight": 0.7,
+      "note": "세션 중 모델 스위치도 같은 손실(캐시 소멸)을 만든다 — 원인도 처방도 다르다"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-model-routing-cache-boundary.md",
       "target": "00-threads-inbox/2026-12-02-multi-agent-orchestration-topology.md",
       "type": "synergy",
       "weight": 0.7,
@@ -5916,6 +7621,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "모델 분업·라우팅의 비용 근거(캐시 경계·스위치 세금)"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-multi-agent-orchestration-topology.md",
+      "target": "00-threads-automation-inbox/2026-12-05-git-worktree-parallel-agents.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "worktree+PR 패턴이 그 문서의 실행 수단이다"
     },
     {
       "source": "00-threads-inbox/2026-12-02-multi-agent-orchestration-topology.md",
@@ -6472,6 +8184,13 @@
     },
     {
       "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "00-threads-automation-inbox/2026-12-05-threads-automation-overview.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "26건을 Phase에 붙이는 순서표 — 이번 회차는 Phase 1~4 전반에 걸친다"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
       "target": "00-threads-inbox/2026-12-02-agent-instruction-layer.md",
       "type": "depends_on",
       "weight": 0.9,
@@ -6560,6 +8279,20 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "Phase 0(오라클 A1 미확보)의 임시 서버로 Compute Engine을 쓰는 선택지"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "target": "00-threads-automation-inbox/2026-12-05-agent-memory-funes.md",
+      "type": "alternative",
+      "weight": 0.5,
+      "note": "마크다운 기반 공용 기억과 세션 트레이스 기반 기억 — 저장 단위가 다르다"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
+      "target": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "노트 체인은 마크다운 링크 구조와 개념이 겹친다"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
@@ -6679,6 +8412,13 @@
       "type": "synergy",
       "weight": 0.6,
       "note": "푸시→답변→채점→다음 만기는 '순차 + 휴먼인더루프' 패턴의 가장 작은 실물"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-headroom-token-compression.md",
+      "target": "00-threads-automation-inbox/2026-12-05-context-compression-llmlingua.md",
+      "type": "alternative",
+      "weight": 0.7,
+      "note": "headroom은 가역 압축 프록시, LLMLingua는 손실(추출식) 압축 — 되돌릴 수 있느냐가 갈린다"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-30-headroom-token-compression.md",
@@ -7575,6 +9315,13 @@
       "type": "depends_on",
       "weight": 0.6,
       "note": "오라클 A1(arm64)에 올릴 때 필요한 이미지 아키텍처 확인이 선행"
+    },
+    {
+      "source": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
+      "target": "00-threads-automation-inbox/2026-12-05-gguf-target-size-budget.md",
+      "type": "guards",
+      "weight": 0.4,
+      "note": "'파일 크기 ≠ 런타임 메모리' — 크레딧 계산에도 같은 함정이 있다"
     },
     {
       "source": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",

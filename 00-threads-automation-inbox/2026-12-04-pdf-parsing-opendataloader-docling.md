@@ -114,5 +114,7 @@ opendataloader-pdf --hybrid docling-fast --hybrid-mode full file1.pdf folder/
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.6): [쓰레드 자동화 인덱스 — 검증·완료조건 8건 + 개발자 파이프라인 8건 (2026-12-04)](2026-12-04-threads-automation-overview.md) — 입력 갈래 — PDF 구조 파싱
+- ↔️ 비교/대안으로 참조함 (0.6): [`r.jina.ai/` 한 줄 — 웹을 LLM용 마크다운으로, 요율과 robots를 설계에 넣는다](2026-12-05-jina-reader-webfetch.md) — PDF는 로컬 파서, HTML은 원격 리더 — 입력 종류로 나누는 게 합리적
+- 🔗 이 문서를 선행 조건으로 참조함 (0.5): [Anthropic Contextual Retrieval — 청크마다 50~100토큰 문맥, 그리고 문맥 BM25](2026-12-05-contextual-retrieval-chunking.md) — 문맥을 붙이려면 청크가 '문서 구조'를 갖고 있어야 한다 — 파서가 앞단이다
 
 <!-- GRAPH_LINKS_END -->

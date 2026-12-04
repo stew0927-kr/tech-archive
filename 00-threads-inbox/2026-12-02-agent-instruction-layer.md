@@ -143,5 +143,6 @@ Anthropic 「Effective context engineering for AI agents」: 컨텍스트가 길
 - 🤝 이 문서와 함께 쓰기 (0.7): [하네스 해부학 — 7개 하위시스템·18개 권고, 그리고 멈춤의 설계](2026-12-02-harness-anatomy-recommendations.md) — 지시 계층은 '규칙·문서' 부품 — 하네스 7개 중 루프·컨텍스트와 맞물린다
 - 🤝 이 문서와 함께 쓰기 (0.7): [1인 사업의 'AI 직원' — 규칙 파일 4개와 출력 계약이 검토 시간을 줄인다](2026-12-02-solo-business-rule-files.md) — 위임 3줄·동일 작업 2회 테스트의 원형은 그 문서에 있다
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 리서치 인덱스 — 3갈래 13문서 + 추가 4갈래 12문서 (2026-12-02)](2026-12-02-threads-research-overview.md) — ① 지시 계층 상세
+- ↔️ 비교/대안으로 참조함 (0.5): [도구 호출은 실행 전에 "사용자가 시킨 일인가"를 묻는다 — Gemini Semantic governance policies](../00-threads-automation-inbox/2026-12-05-semantic-governance-tool-gate.md) — 지시 계층(프롬프트 규칙)과 실행 계층 게이트 — 프롬프트만으로는 강제되지 않는다
 
 <!-- GRAPH_LINKS_END -->

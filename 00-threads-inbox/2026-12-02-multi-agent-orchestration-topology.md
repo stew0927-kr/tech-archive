@@ -368,5 +368,6 @@ resume_from: step=tts_sync, output_ref=state/scene-07/tts.json
 
 - 🤝 이 문서와 함께 쓰기 (0.7): [모델 라우팅과 캐시 경계 — 모델을 바꾸지 말고 세션을 나눈다, 그리고 '스위치 세금'](2026-12-02-model-routing-cache-boundary.md) — 라우팅·팬아웃에서 '세션 안 스위치 금지'를 공유 규칙으로 쓴다
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 리서치 인덱스 — 3갈래 13문서 + 추가 4갈래 12문서 (2026-12-02)](2026-12-02-threads-research-overview.md) — 여러 에이전트를 실제로 굴릴 때의 토폴로지·재개·프로토콜
+- 🤝 이 문서와 함께 쓰기 (0.6): [dmux — tmux 패널마다 git worktree 하나, 에이전트 11종을 병렬로](../00-threads-automation-inbox/2026-12-05-git-worktree-parallel-agents.md) — worktree+PR 패턴이 그 문서의 실행 수단이다
 
 <!-- GRAPH_LINKS_END -->

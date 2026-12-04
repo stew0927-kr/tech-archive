@@ -115,5 +115,6 @@ relations:
 
 - 🤝 이 문서와 함께 쓰기 (0.7): [자동화 상태를 SQLite 한 파일로 — WAL·Litestream 백업·내구성 워크플로](2026-12-04-sqlite-durable-workflow-state.md) — job registry(last_success_at·first_run_at)를 표로 두면 이관 누락·첫 실행 확인이 SQL 한 줄이 된다
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 자동화 인덱스 — 검증·완료조건 8건 + 개발자 파이프라인 8건 (2026-12-04)](2026-12-04-threads-automation-overview.md) — 운영 실패 갈래의 정본 — '등록되지 않음'을 소리 내게 만들기
+- 🔗 이 문서를 선행 조건으로 참조함 (0.6): [사람이 없을 때 멈춘 자동화를 스스로 잇는 3가지 — 워치독·저널 재개·승인 대기 상한](2026-12-05-unattended-run-journal.md) — 스케줄이 등록됐다는 전제 위에서, 이 문서는 조건 대기·재시작에서 깨지는 실패를 다룬다
 
 <!-- GRAPH_LINKS_END -->

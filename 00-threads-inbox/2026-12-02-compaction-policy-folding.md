@@ -145,4 +145,9 @@ relations:
 - 🛡️ 안전장치 (0.6): [실행 계층 — 두뇌(harness)와 손(sandbox)을 나누고, 자율성은 단계별로 준다](2026-12-02-agent-runtime-harness-sandbox.md) — 무인 실행의 '조용한 실패'를 막는 상한(압축 루프·예산)과 함께 본다
 - 🤝 함께 쓰기 (0.6): [headroom — LLM에 보내기 전 긴 로그·JSON을 가역 압축 (Neon $10 API · Hermes 적용)](../01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) — 보내기 전 압축(headroom)과 실행 중 압축(compaction)은 다른 층
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [SpecCompact — 요약 슬롯을 병렬로 초안하고 타깃 모델이 줄 단위로 검증하는 세션 압축](../00-threads-automation-inbox/2026-12-05-spec-compaction-slots.md) — 언제 압축할지(정책)는 그 문서, 무엇을 남길지(슬롯)는 이 문서
+- ↔️ 비교/대안으로 참조함 (0.4): [의미 캐시는 "정답률"로 재라 — 610히트 중 39건 오답과 부정 반전 74/75](../00-threads-automation-inbox/2026-12-05-semantic-cache-guards.md) — 둘 다 토큰을 아끼지만 이 문서는 '틀린 답을 재사용하는 실패 모드'를 다룬다
+
 <!-- GRAPH_LINKS_END -->
