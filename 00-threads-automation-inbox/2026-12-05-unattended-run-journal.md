@@ -59,6 +59,11 @@ relations:
 2. Claude Code 내부 구현은 **changelog 문장 수준까지만** 확인. `CLAUDE_CODE_RETRY_WATCHDOG`의 정확한 동작·기본값은 **미확인**.
 3. 이 항목은 "도구 소식"이지 검증된 패턴의 벤치마크가 아니다. 아래 적용은 changelog가 보여준 설계를 일반화한 것이다.
 
+### 구현 현황 및 후속 보완 메모 (2026-12-05)
+
+- `stew0927-kr/agent-toolkit`의 `run-journal`은 이미 `intent --external-key` 예약과 중단 시 `exit 14 (UNCERTAIN, 자동 재실행 차단)`까지 구현돼 있다.
+- 향후 외부 서비스 연동 시 ① `Idempotency-Key`를 지원하는 결제·메일 API에는 `external_key`를 그대로 헤더/파라미터로 넘기고, ② Gmail SMTP·카페 글쓰기처럼 미지원인 곳은 `exit 14` 발생 시 보낸 편지함/목록을 먼저 조회해 실제 반영 여부를 확인하는 **선조회 훅(verify-hook)**을 붙이면 완전해진다.
+
 ## 에이전트 적용 방안
 
 **(A) run journal — JSONL 한 파일로 충분**
