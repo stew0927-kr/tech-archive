@@ -101,6 +101,7 @@ relations:
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🤝 이 문서와 함께 쓰기 (0.7): [LLM Wiki를 DynamoDB에 올리는 이유와 테이블 설계 — 여러 에이전트가 같은 지식을 동시에 쓸 때](2026-12-05-llm-wiki-on-dynamodb.md) — 기억을 계층으로 나누는 것과, 그 계층을 어디에 저장하느냐는 별개 문제 — 이 문서는 저장소 쪽
 - ↔️ 비교/대안으로 참조함 (0.7): [RAG in a Trenchcoat(Bridge) — "복잡한 메모리 장치가 값을 못 한다"는 반증 실험](2026-12-05-minimal-memory-bridge.md) — 그래프 DB·supersession·4계층 없이도 표준 벤치마크에서 동등하다는 반증
 
 <!-- GRAPH_LINKS_END -->

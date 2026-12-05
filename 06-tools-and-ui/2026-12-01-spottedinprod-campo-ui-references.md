@@ -179,6 +179,7 @@ relations:
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🤝 이 문서와 함께 쓰기 (0.8): [AI가 "사용자"가 되어 UX를 재는 방식 — 페르소나 에이전트 시뮬레이션](../00-threads-automation-inbox/2026-12-05-ai-ux-simulation-agents.md) — 저쪽은 '다른 앱은 어떻게 생겼나'(레이아웃 레퍼런스), 이 문서는 '내 앱에서 길을 잃나'(행동 측정)
 - 🤝 이 문서와 함께 쓰기 (0.5): [시각 회귀 테스트 — 화면이 깨졌는지 기계가 본다 (Playwright 기준 스크린샷)](../00-threads-automation-inbox/2026-12-04-visual-regression-playwright.md) — campo UI 레퍼런스와 실제 화면의 간극을 기계로 비교하는 자리
 
 <!-- GRAPH_LINKS_END -->

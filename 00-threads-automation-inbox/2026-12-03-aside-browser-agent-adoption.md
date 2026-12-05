@@ -112,5 +112,6 @@ relations:
 
 - 🤝 이 문서와 함께 쓰기 (0.8): [상시 가동 PC + 원격 조종 — "폰으로 다 된다"의 실제 조건](2026-12-03-always-on-pc-remote-control.md) — Aside 루틴도 '켜진 PC'가 전제 — 같은 상시 가동 조건을 공유
 - 🤝 이 문서와 함께 쓰기 (0.7): [Playwright가 로그인에서 막힐 때 — 우회가 아니라 세션을 물려받기](2026-12-03-playwright-login-session-handoff.md) — 브라우저 계층 자동화의 다른 접근 — 세션을 물려받는 원리는 같다
+- 🔗 이 문서를 선행 조건으로 참조함 (0.6): [AI가 "사용자"가 되어 UX를 재는 방식 — 페르소나 에이전트 시뮬레이션](2026-12-05-ai-ux-simulation-agents.md) — 브라우저를 에이전트가 조작하는 전제(격리 세션·headless)가 같다
 
 <!-- GRAPH_LINKS_END -->

@@ -2,13 +2,13 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 150,
-    "edges": 473,
+    "documents": 152,
+    "edges": 480,
     "not_connected": 1,
     "by_type": {
-      "synergy": 279,
-      "depends_on": 50,
-      "guards": 70,
+      "synergy": 282,
+      "depends_on": 52,
+      "guards": 72,
       "alternative": 74
     }
   },
@@ -110,7 +110,7 @@
         "#권한설계"
       ],
       "out_degree": 4,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "00-threads-automation-inbox/2026-12-03-building-register-api-automation.md",
@@ -698,6 +698,23 @@
       "in_degree": 3
     },
     {
+      "id": "00-threads-automation-inbox/2026-12-05-ai-ux-simulation-agents.md",
+      "category": "00-threads-automation-inbox",
+      "title": "AI가 \"사용자\"가 되어 UX를 재는 방식 — 페르소나 에이전트 시뮬레이션",
+      "date": "2026-12-05",
+      "summary": "LLM 에이전트를 **페르소나 사용자**로 실제 브라우저에 풀어 과제를 시키고, **도달 여부·행동 수·멈칫한 지점**을 모아 UX 문제를 뽑는 방식. 디자인을 예쁘게 만드는 게 아니라 **\"찾을 수 있나 / 어디서 길을 잃나 / 몇 번 눌러야 하나\"**를 잰다",
+      "tags": [
+        "#Threads",
+        "#UX",
+        "#퍼소나에이전트",
+        "#사용성시뮬레이션",
+        "#campo",
+        "#Playwright"
+      ],
+      "out_degree": 4,
+      "in_degree": 0
+    },
+    {
       "id": "00-threads-automation-inbox/2026-12-05-circuit-breaker-bulkhead.md",
       "category": "00-threads-automation-inbox",
       "title": "오류를 안 내고 멈춘 외부 API가 30분 뒤 전체를 죽인다 — 타임아웃·서킷 브레이커·벌크헤드",
@@ -838,7 +855,7 @@
         "#dmux"
       ],
       "out_degree": 3,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "00-threads-automation-inbox/2026-12-05-hierarchical-memory-l0-l3.md",
@@ -856,7 +873,7 @@
         "#팀메모리"
       ],
       "out_degree": 3,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "00-threads-automation-inbox/2026-12-05-jina-reader-webfetch.md",
@@ -929,6 +946,23 @@
       ],
       "out_degree": 3,
       "in_degree": 1
+    },
+    {
+      "id": "00-threads-automation-inbox/2026-12-05-llm-wiki-on-dynamodb.md",
+      "category": "00-threads-automation-inbox",
+      "title": "LLM Wiki를 DynamoDB에 올리는 이유와 테이블 설계 — 여러 에이전트가 같은 지식을 동시에 쓸 때",
+      "date": "2026-12-05",
+      "summary": "마크다운 위키는 혼자 쓸 땐 최고지만 **봇 여러 대가 동시에 읽고·쓰고·링크를 따라갈 때** 동시성 제어와 검색에서 발목이 잡힌다 → DynamoDB(관리형 NoSQL)로 옮겨 **문서=아이템, 링크=인접 리스트, 태그=GSI**로 두는 설계",
+      "tags": [
+        "#Threads",
+        "#DynamoDB",
+        "#LLMWiki",
+        "#지식그래프",
+        "#멀티에이전트",
+        "#techarchive"
+      ],
+      "out_degree": 3,
+      "in_degree": 0
     },
     {
       "id": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
@@ -1164,7 +1198,7 @@
         "#ClaudeCode"
       ],
       "out_degree": 4,
-      "in_degree": 4
+      "in_degree": 5
     },
     {
       "id": "00-threads-inbox/2026-12-02-agent-browser-cli.md",
@@ -1520,7 +1554,7 @@
         "#oh-my-hermes"
       ],
       "out_degree": 5,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "00-threads-inbox/2026-12-02-knowledge-layers-learning-word.md",
@@ -2203,7 +2237,7 @@
         "#설치"
       ],
       "out_degree": 0,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-27-claude-code-mods-4.md",
@@ -2786,7 +2820,7 @@
         "#클로드코드"
       ],
       "out_degree": 3,
-      "in_degree": 1
+      "in_degree": 2
     }
   ],
   "edges": [
@@ -3820,6 +3854,34 @@
       "note": "마크다운 기반 공용 기억과 세션 트레이스 기반 기억 — 저장 단위가 다르다"
     },
     {
+      "source": "00-threads-automation-inbox/2026-12-05-ai-ux-simulation-agents.md",
+      "target": "00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "브라우저를 에이전트가 조작하는 전제(격리 세션·headless)가 같다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-ai-ux-simulation-agents.md",
+      "target": "00-threads-inbox/2026-12-02-harness-anatomy-recommendations.md",
+      "type": "guards",
+      "weight": 0.5,
+      "note": "시뮬레이션도 하네스다 — 고정 뷰포트·재현 가능 실행·결과 아티팩트 규칙을 따른다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-ai-ux-simulation-agents.md",
+      "target": "02-claude-code-and-mcp/2026-11-26-design-skills-5.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "디자인 스킬이 '어떻게 고칠까'를 담당하면, 시뮬레이션이 '무엇을 고칠지'를 준다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-ai-ux-simulation-agents.md",
+      "target": "06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "저쪽은 '다른 앱은 어떻게 생겼나'(레이아웃 레퍼런스), 이 문서는 '내 앱에서 길을 잃나'(행동 측정)"
+    },
+    {
       "source": "00-threads-automation-inbox/2026-12-05-circuit-breaker-bulkhead.md",
       "target": "00-threads-automation-inbox/2026-12-03-silent-queue-deadmans-switch.md",
       "type": "depends_on",
@@ -4112,6 +4174,27 @@
       "type": "synergy",
       "weight": 0.8,
       "note": "스윕은 '어떤 조합이 빠른가', target-size는 '얼마 크기로 구울까' — 측정과 배포가 짝이다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-llm-wiki-on-dynamodb.md",
+      "target": "00-threads-automation-inbox/2026-12-05-git-worktree-parallel-agents.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "에이전트를 병렬로 늘리는 순간 '같은 파일 동시 수정'이 문제가 된다 — 그 대안이 DB"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-llm-wiki-on-dynamodb.md",
+      "target": "00-threads-automation-inbox/2026-12-05-hierarchical-memory-l0-l3.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "기억을 계층으로 나누는 것과, 그 계층을 어디에 저장하느냐는 별개 문제 — 이 문서는 저장소 쪽"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-llm-wiki-on-dynamodb.md",
+      "target": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "type": "guards",
+      "weight": 0.5,
+      "note": "DB로 옮겨도 '쓰기 도중 죽었을 때'는 남는다 — 멱등·예약 기록 규칙은 그대로 필요"
     },
     {
       "source": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
@@ -6167,6 +6250,13 @@
       "note": "브라우저 계층 자동화의 다른 접근 — 세션을 물려받는 원리는 같다"
     },
     {
+      "source": "00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md",
+      "target": "00-threads-automation-inbox/2026-12-05-ai-ux-simulation-agents.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "브라우저를 에이전트가 조작하는 전제(격리 세션·headless)가 같다"
+    },
+    {
       "source": "00-threads-automation-inbox/2026-12-03-building-register-api-automation.md",
       "target": "00-threads-automation-inbox/2026-12-04-pdf-parsing-opendataloader-docling.md",
       "type": "synergy",
@@ -6951,6 +7041,20 @@
       "note": "탐색 비용을 줄이는 것과 편집 충돌을 줄이는 것은 다른 축이다"
     },
     {
+      "source": "00-threads-automation-inbox/2026-12-05-git-worktree-parallel-agents.md",
+      "target": "00-threads-automation-inbox/2026-12-05-llm-wiki-on-dynamodb.md",
+      "type": "depends_on",
+      "weight": 0.6,
+      "note": "에이전트를 병렬로 늘리는 순간 '같은 파일 동시 수정'이 문제가 된다 — 그 대안이 DB"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-hierarchical-memory-l0-l3.md",
+      "target": "00-threads-automation-inbox/2026-12-05-llm-wiki-on-dynamodb.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "기억을 계층으로 나누는 것과, 그 계층을 어디에 저장하느냐는 별개 문제 — 이 문서는 저장소 쪽"
+    },
+    {
       "source": "00-threads-automation-inbox/2026-12-05-hierarchical-memory-l0-l3.md",
       "target": "00-threads-automation-inbox/2026-12-05-minimal-memory-bridge.md",
       "type": "alternative",
@@ -7173,6 +7277,13 @@
       "type": "depends_on",
       "weight": 0.6,
       "note": "저널이 '어디까지 했나'를, 트레이스가 '무엇을 했나'를 남긴다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
+      "target": "00-threads-automation-inbox/2026-12-05-llm-wiki-on-dynamodb.md",
+      "type": "guards",
+      "weight": 0.5,
+      "note": "DB로 옮겨도 '쓰기 도중 죽었을 때'는 남는다 — 멱등·예약 기록 규칙은 그대로 필요"
     },
     {
       "source": "00-threads-automation-inbox/2026-12-05-unattended-run-journal.md",
@@ -7558,6 +7669,13 @@
       "type": "synergy",
       "weight": 0.8,
       "note": "이 지도 위에서 '직접 만들 부품'과 '사서 쓸 완제품'을 가른다"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-harness-anatomy-recommendations.md",
+      "target": "00-threads-automation-inbox/2026-12-05-ai-ux-simulation-agents.md",
+      "type": "guards",
+      "weight": 0.5,
+      "note": "시뮬레이션도 하네스다 — 고정 뷰포트·재현 가능 실행·결과 아티팩트 규칙을 따른다"
     },
     {
       "source": "00-threads-inbox/2026-12-02-harness-anatomy-recommendations.md",
@@ -8681,6 +8799,13 @@
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-26-design-skills-5.md",
+      "target": "00-threads-automation-inbox/2026-12-05-ai-ux-simulation-agents.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "디자인 스킬이 '어떻게 고칠까'를 담당하면, 시뮬레이션이 '무엇을 고칠지'를 준다"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-26-design-skills-5.md",
       "target": "02-claude-code-and-mcp/2026-11-15-skills-install-paths.md",
       "type": "synergy",
       "weight": 0.7,
@@ -9413,6 +9538,13 @@
       "type": "synergy",
       "weight": 0.5,
       "note": "campo UI 레퍼런스와 실제 화면의 간극을 기계로 비교하는 자리"
+    },
+    {
+      "source": "06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md",
+      "target": "00-threads-automation-inbox/2026-12-05-ai-ux-simulation-agents.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "저쪽은 '다른 앱은 어떻게 생겼나'(레이아웃 레퍼런스), 이 문서는 '내 앱에서 길을 잃나'(행동 측정)"
     }
   ]
 }
