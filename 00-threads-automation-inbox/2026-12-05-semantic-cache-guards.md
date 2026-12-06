@@ -3,7 +3,7 @@
 <!-- relations
 relations:
   - type: synergy
-    target: 2026-12-05-prompt-prefix-cache-contract.md
+    target: 2026-12-05-prompt-cache-operations.md
     weight: 0.7
     note: 접두사 캐시는 '같은 요청', 의미 캐시는 '비슷한 질문' — 후자만 값·부정 가드가 필요하다
   - type: alternative
@@ -101,7 +101,7 @@ def may_reuse(q, cached, *, same_tenant, source_version_ok):
 
 - 원문 — https://www.threads.com/@alwayspriyesh/post/Df1rXrWDTXZ · https://www.threads.com/@alwayspriyesh/post/Df1rXsxDUXN
 - 1차 실험 — https://www.actian.com/blog/developer/stop-trusting-your-cache-hit-rate-7-tests-show-why/
-- 이 아카이브의 연결 문서 — [prompt-prefix-cache-contract](2026-12-05-prompt-prefix-cache-contract.md) · [structured-output-value-check](2026-12-05-structured-output-value-check.md)
+- 이 아카이브의 연결 문서 — [prompt-cache-operations](2026-12-05-prompt-cache-operations.md) · [structured-output-value-check](2026-12-05-structured-output-value-check.md)
 
 <!-- GRAPH_LINKS_START -->
 ## 🔗 문서 관계 (자동 생성)
@@ -110,13 +110,13 @@ def may_reuse(q, cached, *, same_tenant, source_version_ok):
 
 **이 문서를 읽을 때 함께 볼 문서**
 
-- 🤝 함께 쓰기 (0.7): [프롬프트 캐시는 "접두사 계약" — 도구 순서를 고정하고 변경은 뒤에 붙인다](2026-12-05-prompt-prefix-cache-contract.md) — 접두사 캐시는 '같은 요청', 의미 캐시는 '비슷한 질문' — 후자만 값·부정 가드가 필요하다
+- 🤝 함께 쓰기 (0.7): [프롬프트 캐시 운영 — 접두사 계약(조립)과 TTL 워밍(유지)의 경제학](2026-12-05-prompt-cache-operations.md) — 접두사 캐시는 '같은 요청', 의미 캐시는 '비슷한 질문' — 후자만 값·부정 가드가 필요하다
 - 🤝 함께 쓰기 (0.6): [Structured Outputs는 **형식만** 보장한다 — 값은 두 번째 검사로](2026-12-05-structured-output-value-check.md) — 값 대조를 별도 함수로 빼는 원리가 같다 — 숫자·날짜 정확 일치 검사
 - ↔️ 비교/대안 (0.4): [컴팩션 정책 — 400K 기본값·13K 버퍼, 그리고 "폴딩 > 컴팩션"](../00-threads-inbox/2026-12-02-compaction-policy-folding.md) — 둘 다 토큰을 아끼지만 이 문서는 '틀린 답을 재사용하는 실패 모드'를 다룬다
 
 **이 문서를 참조하는 문서 (역참조)**
 
-- 🤝 이 문서와 함께 쓰기 (0.6): [프롬프트 캐시는 "접두사 계약" — 도구 순서를 고정하고 변경은 뒤에 붙인다](2026-12-05-prompt-prefix-cache-contract.md) — 접두사 캐시(입력 재처리)와 의미 캐시(응답 재사용)는 다른 층이다 — '캐시'로 뭉뚱그리면 가드가 엉뚱한 곳에 붙는다
+- 🤝 이 문서와 함께 쓰기 (0.6): [프롬프트 캐시 운영 — 접두사 계약(조립)과 TTL 워밍(유지)의 경제학](2026-12-05-prompt-cache-operations.md) — 접두사 캐시(입력 재처리)와 의미 캐시(응답 재사용)는 다른 층이다 — '캐시'로 뭉뚱그리면 가드가 엉뚱한 곳에 붙는다
 - 🤝 이 문서와 함께 쓰기 (0.6): [Structured Outputs는 **형식만** 보장한다 — 값은 두 번째 검사로](2026-12-05-structured-output-value-check.md) — 값·숫자 정확 일치 검사라는 같은 원리를 캐시에 적용한 쪽
 
 <!-- GRAPH_LINKS_END -->

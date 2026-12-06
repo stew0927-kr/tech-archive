@@ -3,7 +3,7 @@
 <!-- relations
 relations:
   - type: guards
-    target: 2026-12-03-silent-queue-deadmans-switch.md
+    target: 2026-12-05-unattended-run-recovery.md
     weight: 0.8
     note: 단계별 재조회·입출구 대조가 없으면 '고쳤다'는 로그만 남고 값은 틀린다
   - type: synergy
@@ -85,7 +85,7 @@ relations:
 - openpyxl 수식 캐시·`None` 이슈 — https://stackoverflow.com/questions/36116162/python-openpyxl-data-only-true-returning-none
 - Univer 라이선스·요금 — https://univer.ai/pricing/ · https://github.com/dream-num/univer/
 - 원문 — https://www.threads.com/@metaovis/post/DgceA9Agbfa · https://www.threads.com/@metaovis/post/Dgbjsl_jrxK
-- 이 아카이브의 연결 문서 — [조용한 실패](2026-12-03-silent-queue-deadmans-switch.md) · [Apps Script 가격 추적](2026-12-03-apps-script-price-watch.md)
+- 이 아카이브의 연결 문서 — [무인 운영 — 조용한 0건·중복 실행](2026-12-05-unattended-run-recovery.md) · [Apps Script 가격 추적](2026-12-03-apps-script-price-watch.md)
 
 <!-- GRAPH_LINKS_START -->
 ## 🔗 문서 관계 (자동 생성)
@@ -94,7 +94,7 @@ relations:
 
 **이 문서를 읽을 때 함께 볼 문서**
 
-- 🛡️ 안전장치 (0.8): [조용히 비는 큐 — 자동화가 실패를 말하지 않을 때](2026-12-03-silent-queue-deadmans-switch.md) — 단계별 재조회·입출구 대조가 없으면 '고쳤다'는 로그만 남고 값은 틀린다
+- 🛡️ 안전장치 (0.8): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — 단계별 재조회·입출구 대조가 없으면 '고쳤다'는 로그만 남고 값은 틀린다
 - 🤝 함께 쓰기 (0.7): [구글시트 + Apps Script로 하루 1회 가격 추적, 목표가에 메일](2026-12-03-apps-script-price-watch.md) — 같은 스프레드시트 자동화 — 읽기·쓰기의 안전 규칙을 공유
 - 🤝 함께 쓰기 (0.7): [종이인형 신화 쇼츠 — papercraft 엔진과 반자동 파이프라인](../04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) — CSV/엑셀 입출력이 있는 파이프라인 — 쓰기 전 백업·재조회를 공통 함수로
 

@@ -7,7 +7,7 @@ relations:
     weight: 0.6
     note: 부분 JSON은 '아직 검증할 수 없는 상태' — 저장 시점을 완료로 미룬다
   - type: synergy
-    target: 2026-12-05-unattended-run-journal.md
+    target: 2026-12-05-unattended-run-recovery.md
     weight: 0.6
     note: 중단된 실행의 부분 결과 보존은 저널 재개와 같은 자리
   - type: alternative
@@ -118,7 +118,7 @@ def iter_events(url, body: bytes, headers: dict, *, timeout=60):
 - 원문 — https://www.threads.com/@yozum.vibe/post/DYI0HFPEhu7
 - 원출처 — https://dev.to/trimooo/i-built-a-20-kb-react-hook-that-doesnt-care-which-ai-you-use-heres-how-streaming-actually-works-432g
 - Gemini 구조화 출력(partial JSON) — https://ai.google.dev/gemini-api/docs/structured-output
-- 이 아카이브의 연결 문서 — [structured-output-value-check](2026-12-05-structured-output-value-check.md) · [unattended-run-journal](2026-12-05-unattended-run-journal.md)
+- 이 아카이브의 연결 문서 — [structured-output-value-check](2026-12-05-structured-output-value-check.md) · [unattended-run-recovery](2026-12-05-unattended-run-recovery.md)
 
 <!-- GRAPH_LINKS_START -->
 ## 🔗 문서 관계 (자동 생성)
@@ -128,7 +128,7 @@ def iter_events(url, body: bytes, headers: dict, *, timeout=60):
 **이 문서를 읽을 때 함께 볼 문서**
 
 - 🛡️ 안전장치 (0.6): [Structured Outputs는 **형식만** 보장한다 — 값은 두 번째 검사로](2026-12-05-structured-output-value-check.md) — 부분 JSON은 '아직 검증할 수 없는 상태' — 저장 시점을 완료로 미룬다
-- 🤝 함께 쓰기 (0.6): [사람이 없을 때 멈춘 자동화를 스스로 잇는 3가지 — 워치독·저널 재개·승인 대기 상한](2026-12-05-unattended-run-journal.md) — 중단된 실행의 부분 결과 보존은 저널 재개와 같은 자리
+- 🤝 함께 쓰기 (0.6): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — 중단된 실행의 부분 결과 보존은 저널 재개와 같은 자리
 - ↔️ 비교/대안 (0.5): [기존 웹앱에 MCP 서버를 얹어 Claude에 연결 — stateless·토큰·도구 함정](2026-12-04-webapp-mcp-server-stateless.md) — 세션 없는 서버 설계와 '끊김을 정상 상태로 다루기'는 다른 층
 
 **이 문서를 참조하는 문서 (역참조)**

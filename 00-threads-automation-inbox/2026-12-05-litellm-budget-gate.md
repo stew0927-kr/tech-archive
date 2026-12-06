@@ -3,7 +3,7 @@
 <!-- relations
 relations:
   - type: synergy
-    target: 2026-12-05-prompt-cache-prewarm.md
+    target: 2026-12-05-prompt-cache-operations.md
     weight: 0.6
     note: 워밍은 돈을 쓰는 도구다 — 지출 상한이 함께 있어야 조용한 과금을 막는다
   - type: guards
@@ -147,13 +147,13 @@ def gate(con, job, model, est: Decimal, *, day_limit: Decimal, month_limit: Deci
 
 - 🛡️ 안전장치 (0.7): [오류를 안 내고 멈춘 외부 API가 30분 뒤 전체를 죽인다 — 타임아웃·서킷 브레이커·벌크헤드](2026-12-05-circuit-breaker-bulkhead.md) — 무한 루프·연속 실패를 막는 서킷과 '지출 상한'은 다른 층에서 같은 사고를 막는다
 - 🤝 함께 쓰기 (0.6): [자동화 상태를 SQLite 한 파일로 — WAL·Litestream 백업·내구성 워크플로](2026-12-04-sqlite-durable-workflow-state.md) — 장부를 SQLite 한 파일(WAL)로 두는 이유가 같다
-- 🤝 함께 쓰기 (0.6): [캐시는 "따뜻하게 유지"할 수 있다 — prewarm과 TTL 갱신의 경제학](2026-12-05-prompt-cache-prewarm.md) — 워밍은 돈을 쓰는 도구다 — 지출 상한이 함께 있어야 조용한 과금을 막는다
+- 🤝 함께 쓰기 (0.6): [프롬프트 캐시 운영 — 접두사 계약(조립)과 TTL 워밍(유지)의 경제학](2026-12-05-prompt-cache-operations.md) — 워밍은 돈을 쓰는 도구다 — 지출 상한이 함께 있어야 조용한 과금을 막는다
 - ↔️ 비교/대안 (0.4): [소형 92.13% vs 대형 90.70% — 모델보다 하네스, 증류보다 라우팅](2026-12-04-small-model-harness-first.md) — '어느 모델을 쓸까'(라우팅)와 '몇 달러까지 쓸까'(상한)는 다른 결정이다
 
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.7): [오류를 안 내고 멈춘 외부 API가 30분 뒤 전체를 죽인다 — 타임아웃·서킷 브레이커·벌크헤드](2026-12-05-circuit-breaker-bulkhead.md) — 지출 상한과 실패 상한 — 같은 사고(무한 루프·재시도 폭주)를 다른 층에서 막는다
-- 🤝 이 문서와 함께 쓰기 (0.6): [캐시는 "따뜻하게 유지"할 수 있다 — prewarm과 TTL 갱신의 경제학](2026-12-05-prompt-cache-prewarm.md) — 워밍은 돈을 쓰는 도구다 — 예산 상한과 킬 스위치가 함께 있어야 한다
+- 🤝 이 문서와 함께 쓰기 (0.6): [프롬프트 캐시 운영 — 접두사 계약(조립)과 TTL 워밍(유지)의 경제학](2026-12-05-prompt-cache-operations.md) — 워밍은 돈을 쓰는 도구다 — 예산 상한과 킬 스위치가 함께 있어야 한다
 - 🤝 이 문서와 함께 쓰기 (0.5): ["돌았나"가 아니라 "무엇을 했나" — Langfuse v4를 OTLP로 받아 에이전트 트레이스 남기기](2026-12-05-langfuse-otlp-tracing.md) — 비용은 장부에서 막고, 트레이스에서 설명한다
 
 <!-- GRAPH_LINKS_END -->

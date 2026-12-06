@@ -3,7 +3,7 @@
 <!-- relations
 relations:
   - type: synergy
-    target: 2026-12-05-prompt-prefix-cache-contract.md
+    target: 2026-12-05-prompt-cache-operations.md
     weight: 0.6
     note: 압축은 접두사 변경이라 캐시와 상충한다 — 압축할 곳(검색 문맥)과 캐시할 곳(시스템·도구)을 나눈다
   - type: alternative
@@ -91,7 +91,7 @@ prompt = f"{SYSTEM}\n\n[CONTEXT]\n{compressed_ctx}\n\n[QUESTION]\n{QUERY}"
 - 원문 — https://www.threads.com/@therobertta/post/Dade-XiGola
 - LLMLingua(MIT) — https://github.com/microsoft/LLMLingua
 - LLMLingua, EMNLP 2023 — https://aclanthology.org/2023.emnlp-main.825/
-- 이 아카이브의 연결 문서 — [headroom-token-compression](../01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) · [prompt-prefix-cache-contract](2026-12-05-prompt-prefix-cache-contract.md)
+- 이 아카이브의 연결 문서 — [headroom-token-compression](../01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) · [prompt-cache-operations](2026-12-05-prompt-cache-operations.md)
 
 <!-- GRAPH_LINKS_START -->
 ## 🔗 문서 관계 (자동 생성)
@@ -102,7 +102,7 @@ prompt = f"{SYSTEM}\n\n[CONTEXT]\n{compressed_ctx}\n\n[QUESTION]\n{QUERY}"
 
 - ↔️ 비교/대안 (0.7): [headroom — LLM에 보내기 전 긴 로그·JSON을 가역 압축 (Neon $10 API · Hermes 적용)](../01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) — headroom은 가역 압축 프록시, LLMLingua는 손실(추출식) 압축 — 되돌릴 수 있느냐가 갈린다
 - 🛡️ 안전장치 (0.6): [Structured Outputs는 **형식만** 보장한다 — 값은 두 번째 검사로](2026-12-05-structured-output-value-check.md) — 압축이 수치·고유명사를 뭉개므로 값 대조가 뒷단에 있어야 한다
-- 🤝 함께 쓰기 (0.6): [프롬프트 캐시는 "접두사 계약" — 도구 순서를 고정하고 변경은 뒤에 붙인다](2026-12-05-prompt-prefix-cache-contract.md) — 압축은 접두사 변경이라 캐시와 상충한다 — 압축할 곳(검색 문맥)과 캐시할 곳(시스템·도구)을 나눈다
+- 🤝 함께 쓰기 (0.6): [프롬프트 캐시 운영 — 접두사 계약(조립)과 TTL 워밍(유지)의 경제학](2026-12-05-prompt-cache-operations.md) — 압축은 접두사 변경이라 캐시와 상충한다 — 압축할 곳(검색 문맥)과 캐시할 곳(시스템·도구)을 나눈다
 
 **이 문서를 참조하는 문서 (역참조)**
 

@@ -7,7 +7,7 @@ relations:
     weight: 0.7
     note: 같은 'RSS를 긁어 한 통/한 장으로' 패턴 — 소스와 출력만 다르다
   - type: guards
-    target: 2026-12-03-silent-queue-deadmans-switch.md
+    target: 2026-12-05-unattended-run-recovery.md
     weight: 0.8
     note: 0건 수집·조용한 차단(UA 없음)은 실패로 처리해야 한다
   - type: synergy
@@ -90,7 +90,7 @@ relations:
 - 원문(5부작) — https://www.threads.com/@aiwork_flow/post/Dgc0SePmkUI
 - Google Trends 일일 트렌드 RSS — https://trends.google.com/trending/rss?geo=KR
 - Google News 검색 RSS(최근 1일 예) — https://news.google.com/rss/search?q=%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+when:1d&hl=ko&gl=KR&ceid=KR:ko
-- 이 아카이브의 연결 문서 — [RSS 메일 다이제스트](2026-12-03-threads-rss-mail-digest.md) · [조용한 실패](2026-12-03-silent-queue-deadmans-switch.md) · [쇼츠 파이프라인](../04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md)
+- 이 아카이브의 연결 문서 — [RSS 메일 다이제스트](2026-12-03-threads-rss-mail-digest.md) · [무인 운영 — 조용한 0건·중복 실행](2026-12-05-unattended-run-recovery.md) · [쇼츠 파이프라인](../04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md)
 
 <!-- GRAPH_LINKS_START -->
 ## 🔗 문서 관계 (자동 생성)
@@ -99,15 +99,15 @@ relations:
 
 **이 문서를 읽을 때 함께 볼 문서**
 
-- 🛡️ 안전장치 (0.8): [조용히 비는 큐 — 자동화가 실패를 말하지 않을 때](2026-12-03-silent-queue-deadmans-switch.md) — 0건 수집·조용한 차단(UA 없음)은 실패로 처리해야 한다
+- 🛡️ 안전장치 (0.8): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — 0건 수집·조용한 차단(UA 없음)은 실패로 처리해야 한다
 - 🤝 함께 쓰기 (0.7): [쓰레드 글을 매일 아침 메일로 — RSS.app + n8n 6노드](2026-12-03-threads-rss-mail-digest.md) — 같은 'RSS를 긁어 한 통/한 장으로' 패턴 — 소스와 출력만 다르다
 - 🤝 함께 쓰기 (0.7): [종이인형 신화 쇼츠 — papercraft 엔진과 반자동 파이프라인](../04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) — 글감 → 쇼츠·카드로 이어지는 콘텐츠 상류
 
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.8): [쓰레드 글을 매일 아침 메일로 — RSS.app + n8n 6노드](2026-12-03-threads-rss-mail-digest.md) — 같은 RSS 수집 구조 — 쓰레드 대신 트렌드·뉴스 피드로 바꾼 아침 파이프라인
-- 🤝 이 문서와 함께 쓰기 (0.7): [조용히 비는 큐 — 자동화가 실패를 말하지 않을 때](2026-12-03-silent-queue-deadmans-switch.md) — 0건 수집을 성공으로 끝내지 않는 실제 사례(UA 차단)
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 자동화 인덱스 — 콘텐츠·발행·수집 8건 + AI·브라우저·업무 8건 (2026-12-03)](2026-12-03-threads-automation-overview.md) — API 키 없이 수집하는 최소 구성(실측 포함)
+- 🤝 이 문서와 함께 쓰기 (0.7): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — 0건 수집을 성공으로 끝내지 않는 실제 사례(UA 차단)
 - 🔗 이 문서를 선행 조건으로 참조함 (0.6): [`r.jina.ai/` 한 줄 — 웹을 LLM용 마크다운으로, 요율과 robots를 설계에 넣는다](2026-12-05-jina-reader-webfetch.md) — 1차 수집(RSS)이 있고 그 다음 'RSS에 없는 원문 페이지'를 맡기는 2차 경로다
 - 🤝 이 문서와 함께 쓰기 (0.6): [PDF를 RAG용 마크다운·JSON으로 — OpenDataLoader PDF와 Docling](2026-12-04-pdf-parsing-opendataloader-docling.md) — 수집 파이프라인에 'PDF → 표 구조 보존 마크다운' 단계를 붙이는 자리
 

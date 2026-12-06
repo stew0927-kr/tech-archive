@@ -39,14 +39,14 @@ relations:
     weight: 0.7
     note: API 키 없이 수집하는 최소 구성(실측 포함)
   - type: synergy
-    target: 2026-12-03-silent-queue-deadmans-switch.md
+    target: 2026-12-05-unattended-run-recovery.md
     weight: 0.8
     note: 16건을 관통하는 마지막 결론 — 실패를 말하게 만드는 계측
 -->
 
 **날짜** 2026-12-03 · **태그** `#Threads` `#자동화` `#리서치` `#인덱스` `#n8n` `#Make` `#MCP` `#브라우저자동화` `#검증`
 
-**한 줄** 쓰레드에서 실제로 돌아가는 자동화 **16건**을 4섹션 문서로 정리했고, 관통하는 결론은 **"소스는 RSS·공식 API로 통일하고, 발행은 공식 API가 있는 곳만, 병목은 생성이 아니라 검수·권한이며, 실패는 오류가 아니라 0건으로 온다"** — 8건은 콘텐츠·발행·수집, 8건은 AI·MCP·브라우저·업무 자동화다 · **읽을 때** 자동화를 하나 더 붙이기 전에, 같은 일을 해본 사람이 어디서 멈췄는지 확인할 때
+**한 줄** 쓰레드에서 실제로 돌아가는 자동화 **16건**을 4섹션 문서로 정리했고(16번은 2026-12-05의 무인 운영 문서와 통합해 이 폴더 **15문서**), 관통하는 결론은 **"소스는 RSS·공식 API로 통일하고, 발행은 공식 API가 있는 곳만, 병목은 생성이 아니라 검수·권한이며, 실패는 오류가 아니라 0건으로 온다"** — 8건은 콘텐츠·발행·수집, 8건은 AI·MCP·브라우저·업무 자동화다 · **읽을 때** 자동화를 하나 더 붙이기 전에, 같은 일을 해본 사람이 어디서 멈췄는지 확인할 때
 
 ## 원본 질문 & 캡처
 
@@ -71,6 +71,8 @@ relations:
 
 ### 16건 한눈에 보기
 
+> **16번 "조용히 비는 큐"는 2026-12-05의 [unattended-run-recovery](2026-12-05-unattended-run-recovery.md)로 통합**됐다(같은 실패를 12-05의 워치독·저널 재개와 한 장에서 다룬다). 표에 그대로 남기고 링크만 옮겼다.
+
 | # | 사례 | 출처(쓰레드) | 스택 | 난이도 | 실제 비용(확인값) | 검증 상태 | 문서 |
 |---|---|---|---|---|---|---|---|
 | 1 | 쓰레드 글 → 매일 메일 다이제스트 | `@ai.winey_ny` | RSS.app + n8n 6노드 | ★★☆ | RSS.app Basic $8.32/월 | 요금·한도 확인 | [rss-mail-digest](2026-12-03-threads-rss-mail-digest.md) |
@@ -88,7 +90,7 @@ relations:
 | 13 | 건축물대장·등기부등본 | `@moneykim88` | data.go.kr API + 등기 열람 | 중~상 | 대장 0원·등기 700~1,000원 | API·수수료·약관 확인(필드 일부 미확인) | [building-register](2026-12-03-building-register-api-automation.md) |
 | 14 | 상시 가동 PC + 원격 조종 | `@chatgwajang` | Remote Control·클라우드 세션·예약 | 중 | 구독+전력 | 플랫폼 문서 확인("28일" 미확인) | [always-on-pc](2026-12-03-always-on-pc-remote-control.md) |
 | 15 | 엑셀 3,000~55,000건 안전 수정 | `@metaovis` | 백업 열·`ROUND`·openpyxl | 중 | 0원 | 함수·라이브러리 확인 | [excel-bulk](2026-12-03-excel-bulk-edit-3step.md) |
-| 16 | 조용히 비는 큐 | `@somilabs.ai` | dead man's switch + 건수 대조 | 하~중 | Healthchecks 무료 티어 | 서비스 문서+답글 6건 | [silent-queue](2026-12-03-silent-queue-deadmans-switch.md) |
+| 16 | 조용히 비는 큐 **(→ 12-05 통합)** | `@somilabs.ai` | dead man's switch + 건수 대조 | 하~중 | Healthchecks 무료 티어 | 서비스 문서+답글 6건 | [unattended](2026-12-05-unattended-run-recovery.md) |
 
 ### 교차 결론 — 16건을 관통하는 7문장
 
@@ -98,7 +100,7 @@ relations:
 4. **노코드의 진짜 비용은 구독이 아니라 '호출 수'다.** Make는 크레딧, n8n은 실행 수, RSS.app은 피드·글 수. 루프·재시도·폴링이 비용을 만든다 → `Limit`·`Wait`·`If`로 먼저 줄인다([1](2026-12-03-threads-rss-mail-digest.md)·[2](2026-12-03-threads-api-make-publish.md)).
 5. **모니터링은 전용 도구가 이긴다.** 직접 파싱은 구조 변경에 취약하고, changedetection.io는 diff·알림·프록시·AI 요약이 이미 있다([6](2026-12-03-apps-script-price-watch.md)·[7](2026-12-03-changedetection-selfhost.md)).
 6. **브라우저 자동화는 '화면'이 아니라 '세션'에서 멈춘다.** 로그인은 사람이 1회, 자동화는 저장된 세션을 물려받고, 로그인 화면이 보이면 즉시 중단한다([9](2026-12-03-hycli-deterministic-cli-mcp.md)·[11](2026-12-03-playwright-login-session-handoff.md)).
-7. **실패는 오류가 아니라 0건으로 온다.** 예외만 잡는 코드는 빈 큐를 성공으로 기록한다 — 마지막 성공 시각·입출구 건수·산출물 1건 확인의 3중 계측이 필요하다([16](2026-12-03-silent-queue-deadmans-switch.md)).
+7. **실패는 오류가 아니라 0건으로 온다.** 예외만 잡는 코드는 빈 큐를 성공으로 기록한다 — 마지막 성공 시각·입출구 건수·산출물 1건 확인의 3중 계측이 필요하다([16 — 12-05 문서로 통합](2026-12-05-unattended-run-recovery.md)).
 
 ### 원자료가 서로 다른 말을 하는 지점(그대로 남긴다)
 
@@ -132,7 +134,7 @@ relations:
 
 ### 이 폴더의 상태
 
-`00-threads-automation-inbox/`는 **검수 대기**다(2026-12-03 기준 **17문서** = 인덱스 1 + 사례 16). `01-`~`06-`와 같은 형식(4섹션 + `relations` + 2줄 메타데이터)을 따르고 `build_graph.py` 검증도 통과하지만, 아직 카테고리로 옮기지 않았다 — 읽어 보고 남길 문서를 정한 뒤 옮긴다. 옮길 때는 ① 상단 `relations`의 `target` 경로 ② 본문 상대 링크를 새 위치 기준으로 고치고 ③ `python3 scripts/build_graph.py`를 다시 실행한다.
+`00-threads-automation-inbox/`는 **검수 대기**다(2026-12-03 기준 **16문서** = 인덱스 1 + 사례 15). `01-`~`06-`와 같은 형식(4섹션 + `relations` + 2줄 메타데이터)을 따르고 `build_graph.py` 검증도 통과하지만, 아직 카테고리로 옮기지 않았다 — 읽어 보고 남길 문서를 정한 뒤 옮긴다. 옮길 때는 ① 상단 `relations`의 `target` 경로 ② 본문 상대 링크를 새 위치 기준으로 고치고 ③ `python3 scripts/build_graph.py`를 다시 실행한다.
 
 **남은 미확인 3개** — ① 건축물대장 API의 소유자·위반건축물 필드(오퍼레이션 목록에 없음) ② Claude Code "인증 28일"(공식 문서 미확인) ③ Aside 무료/Pro 루틴 개수(2차 블로그 기준 활성 3개). 실행 전 본인 계정으로 소량 테스트가 필요하다.
 
@@ -170,7 +172,7 @@ relations:
 
 **이 문서를 읽을 때 함께 볼 문서**
 
-- 🤝 함께 쓰기 (0.8): [조용히 비는 큐 — 자동화가 실패를 말하지 않을 때](2026-12-03-silent-queue-deadmans-switch.md) — 16건을 관통하는 마지막 결론 — 실패를 말하게 만드는 계측
+- 🤝 함께 쓰기 (0.8): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — 16건을 관통하는 마지막 결론 — 실패를 말하게 만드는 계측
 - 🤝 함께 쓰기 (0.8): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](../01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — 16건을 로드맵 Phase 중 어디에 붙이는지 정하는 순서표
 - 🤝 함께 쓰기 (0.7): [상시 가동 PC + 원격 조종 — "폰으로 다 된다"의 실제 조건](2026-12-03-always-on-pc-remote-control.md) — '폰으로 다 된다'의 전제 — 실행 위치 구분
 - 🤝 함께 쓰기 (0.7): [셀프호스트 웹 변경 감지 — changedetection.io](2026-12-03-changedetection-selfhost.md) — 수집·모니터링 갈래의 정본

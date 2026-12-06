@@ -7,7 +7,7 @@ relations:
     weight: 0.7
     note: Beszel은 호스트 자원, 이 문서는 에이전트 실행 내부(프롬프트·도구·비용) — 관측 대상이 다르다
   - type: depends_on
-    target: 2026-12-05-unattended-run-journal.md
+    target: 2026-12-05-unattended-run-recovery.md
     weight: 0.6
     note: 저널이 '어디까지 했나'를, 트레이스가 '무엇을 했나'를 남긴다
   - type: synergy
@@ -118,7 +118,7 @@ def ship(spans, service="control-room"):
 - 셀프호스팅 — https://langfuse.com/self-hosting
 - OTel 연동 — https://langfuse.com/integrations/native/opentelemetry
 - 저장소·라이선스 — https://github.com/langfuse/langfuse · https://github.com/langfuse/langfuse/blob/main/LICENSE
-- 이 아카이브의 연결 문서 — [beszel-server-monitoring](2026-12-04-beszel-server-monitoring.md) · [unattended-run-journal](2026-12-05-unattended-run-journal.md)
+- 이 아카이브의 연결 문서 — [beszel-server-monitoring](2026-12-04-beszel-server-monitoring.md) · [unattended-run-recovery](2026-12-05-unattended-run-recovery.md)
 
 <!-- GRAPH_LINKS_START -->
 ## 🔗 문서 관계 (자동 생성)
@@ -128,7 +128,7 @@ def ship(spans, service="control-room"):
 **이 문서를 읽을 때 함께 볼 문서**
 
 - 🤝 함께 쓰기 (0.7): [서버·도커·디스크 감시를 2개 컨테이너로 — Beszel](2026-12-04-beszel-server-monitoring.md) — Beszel은 호스트 자원, 이 문서는 에이전트 실행 내부(프롬프트·도구·비용) — 관측 대상이 다르다
-- 🔗 필수 선행 (0.6): [사람이 없을 때 멈춘 자동화를 스스로 잇는 3가지 — 워치독·저널 재개·승인 대기 상한](2026-12-05-unattended-run-journal.md) — 저널이 '어디까지 했나'를, 트레이스가 '무엇을 했나'를 남긴다
+- 🔗 필수 선행 (0.6): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — 저널이 '어디까지 했나'를, 트레이스가 '무엇을 했나'를 남긴다
 - 🤝 함께 쓰기 (0.5): [LiteLLM 예산·레이트리밋 — 호출 **전에** 막는다, 그리고 60줄 장부로 축소하기](2026-12-05-litellm-budget-gate.md) — 비용은 장부에서 막고, 트레이스에서 설명한다
 
 **이 문서를 참조하는 문서 (역참조)**

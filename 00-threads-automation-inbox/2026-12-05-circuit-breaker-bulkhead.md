@@ -7,11 +7,11 @@ relations:
     weight: 0.7
     note: 지출 상한과 실패 상한 — 같은 사고(무한 루프·재시도 폭주)를 다른 층에서 막는다
   - type: depends_on
-    target: 2026-12-03-silent-queue-deadmans-switch.md
+    target: 2026-12-05-unattended-run-recovery.md
     weight: 0.6
     note: '돌았나'를 보는 장치가 먼저 있고, 이 문서는 '멈춘 외부 호출'을 끊는다
   - type: synergy
-    target: 2026-12-05-unattended-run-journal.md
+    target: 2026-12-05-unattended-run-recovery.md
     weight: 0.5
     note: 열린 서킷은 그 실행을 '부분 실패'로 끝내고 다음 실행에서 재개한다
 -->
@@ -98,7 +98,7 @@ CREATE TABLE IF NOT EXISTS breaker(
 - 보조 — https://www.threads.com/@fajarhide/post/DEO5vbrP_el
 - AWS Builders' Library — https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/
 - resilience4j — https://resilience4j.readme.io/docs/circuitbreaker
-- 이 아카이브의 연결 문서 — [litellm-budget-gate](2026-12-05-litellm-budget-gate.md) · [silent-queue-deadmans-switch](2026-12-03-silent-queue-deadmans-switch.md)
+- 이 아카이브의 연결 문서 — [litellm-budget-gate](2026-12-05-litellm-budget-gate.md) · [unattended-run-recovery](2026-12-05-unattended-run-recovery.md)
 
 <!-- GRAPH_LINKS_START -->
 ## 🔗 문서 관계 (자동 생성)
@@ -108,12 +108,12 @@ CREATE TABLE IF NOT EXISTS breaker(
 **이 문서를 읽을 때 함께 볼 문서**
 
 - 🤝 함께 쓰기 (0.7): [LiteLLM 예산·레이트리밋 — 호출 **전에** 막는다, 그리고 60줄 장부로 축소하기](2026-12-05-litellm-budget-gate.md) — 지출 상한과 실패 상한 — 같은 사고(무한 루프·재시도 폭주)를 다른 층에서 막는다
-- 🔗 필수 선행 (0.6): [조용히 비는 큐 — 자동화가 실패를 말하지 않을 때](2026-12-03-silent-queue-deadmans-switch.md) — '돌았나'를 보는 장치가 먼저 있고, 이 문서는 '멈춘 외부 호출'을 끊는다
-- 🤝 함께 쓰기 (0.5): [사람이 없을 때 멈춘 자동화를 스스로 잇는 3가지 — 워치독·저널 재개·승인 대기 상한](2026-12-05-unattended-run-journal.md) — 열린 서킷은 그 실행을 '부분 실패'로 끝내고 다음 실행에서 재개한다
+- 🔗 필수 선행 (0.6): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — '돌았나'를 보는 장치가 먼저 있고, 이 문서는 '멈춘 외부 호출'을 끊는다
+- 🤝 함께 쓰기 (0.5): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — 열린 서킷은 그 실행을 '부분 실패'로 끝내고 다음 실행에서 재개한다
 
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🛡️ 이 문서를 안전장치로 참조함 (0.7): [LiteLLM 예산·레이트리밋 — 호출 **전에** 막는다, 그리고 60줄 장부로 축소하기](2026-12-05-litellm-budget-gate.md) — 무한 루프·연속 실패를 막는 서킷과 '지출 상한'은 다른 층에서 같은 사고를 막는다
-- 🛡️ 이 문서를 안전장치로 참조함 (0.5): [사람이 없을 때 멈춘 자동화를 스스로 잇는 3가지 — 워치독·저널 재개·승인 대기 상한](2026-12-05-unattended-run-journal.md) — 외부 호출이 멈춘 채 끝나지 않는 것도 같은 '끝났나' 문제다
+- 🛡️ 이 문서를 안전장치로 참조함 (0.5): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — 외부 호출이 멈춘 채 끝나지 않는 것도 같은 '끝났나' 문제다
 
 <!-- GRAPH_LINKS_END -->

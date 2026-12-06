@@ -11,7 +11,7 @@ relations:
     weight: 0.7
     note: n8n을 개인 기록·비서 계층의 실행 엔진으로 쓰는 관점
   - type: guards
-    target: 2026-12-03-silent-queue-deadmans-switch.md
+    target: 2026-12-05-unattended-run-recovery.md
     weight: 0.8
     note: 매일 도는 작업이 조용히 멈추지 않게 마지막 성공 시각을 감시
   - type: synergy
@@ -95,7 +95,7 @@ relations:
 - n8n Google Sheets 노드 — https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googlesheets/
 - Gmail API 쿼터 — https://developers.google.com/workspace/gmail/api/reference/quota
 - n8n 요금(실행 시간 상한) — https://n8n.io/pricing/
-- 이 아카이브의 연결 문서 — [RSS 메일 다이제스트](2026-12-03-threads-rss-mail-digest.md) · [조용한 실패](2026-12-03-silent-queue-deadmans-switch.md)
+- 이 아카이브의 연결 문서 — [RSS 메일 다이제스트](2026-12-03-threads-rss-mail-digest.md) · [무인 운영 — 조용한 0건·중복 실행](2026-12-05-unattended-run-recovery.md)
 
 <!-- GRAPH_LINKS_START -->
 ## 🔗 문서 관계 (자동 생성)
@@ -104,7 +104,7 @@ relations:
 
 **이 문서를 읽을 때 함께 볼 문서**
 
-- 🛡️ 안전장치 (0.8): [조용히 비는 큐 — 자동화가 실패를 말하지 않을 때](2026-12-03-silent-queue-deadmans-switch.md) — 매일 도는 작업이 조용히 멈추지 않게 마지막 성공 시각을 감시
+- 🛡️ 안전장치 (0.8): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — 매일 도는 작업이 조용히 멈추지 않게 마지막 성공 시각을 감시
 - 🤝 함께 쓰기 (0.7): [쓰레드 글을 매일 아침 메일로 — RSS.app + n8n 6노드](2026-12-03-threads-rss-mail-digest.md) — 같은 n8n 6~8노드 패턴 — 소스만 메일·일정·커밋으로 바뀐다
 - 🤝 함께 쓰기 (0.7): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](../01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — 에이전트가 무엇을 했는지 남기는 계측 — Phase 0의 실행 증거
 - 🤝 함께 쓰기 (0.7): [n8n Nod — 내 컴퓨터에 자기 컴퓨터와 브라우저를 들고 있는 오픈소스 개인 비서](../01-agents-and-orchestration/2026-12-01-n8n-nod.md) — n8n을 개인 기록·비서 계층의 실행 엔진으로 쓰는 관점

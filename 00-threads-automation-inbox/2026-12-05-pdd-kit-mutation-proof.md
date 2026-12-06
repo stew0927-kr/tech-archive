@@ -7,7 +7,7 @@ relations:
     weight: 0.6
     note: 동결된 테스트가 있어야 '변이를 잡는가'를 물을 수 있다
   - type: synergy
-    target: 2026-12-05-codegraph-ast-index.md
+    target: 2026-12-05-code-graph-index.md
     weight: 0.6
     note: 리팩토링은 배선을 바꾼다 — 호출 경로 계약은 그래프로, 조항 준수는 변이로
   - type: guards
@@ -94,7 +94,7 @@ class FlipCompare(ast.NodeTransformer):
 - MSR 블로그(상세) — https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/
 - Chopin — https://github.com/githubnext/chopin
 - Verus — https://github.com/verus-lang/verus
-- 이 아카이브의 연결 문서 — [execcritic-test-freeze](2026-12-05-execcritic-test-freeze.md) · [codegraph-ast-index](2026-12-05-codegraph-ast-index.md)
+- 이 아카이브의 연결 문서 — [execcritic-test-freeze](2026-12-05-execcritic-test-freeze.md) · [코드 그래프 색인](2026-12-05-code-graph-index.md)
 
 <!-- GRAPH_LINKS_START -->
 ## 🔗 문서 관계 (자동 생성)
@@ -104,12 +104,12 @@ class FlipCompare(ast.NodeTransformer):
 **이 문서를 읽을 때 함께 볼 문서**
 
 - 🔗 필수 선행 (0.6): [ExecCritic — 테스트를 쓰는 자와 고치는 자를 분리한다](2026-12-05-execcritic-test-freeze.md) — 동결된 테스트가 있어야 '변이를 잡는가'를 물을 수 있다
-- 🤝 함께 쓰기 (0.6): [CodeGraph — grep 대신 AST 지식그래프 한 번, 파일 탐색 호출 88% 감소](2026-12-05-codegraph-ast-index.md) — 리팩토링은 배선을 바꾼다 — 호출 경로 계약은 그래프로, 조항 준수는 변이로
+- 🤝 함께 쓰기 (0.6): [코드 그래프 색인 — grep 대신 미리 만든 지식그래프, 토큰 10배·탐색 호출 88% 절감](2026-12-05-code-graph-index.md) — 리팩토링은 배선을 바꾼다 — 호출 경로 계약은 그래프로, 조항 준수는 변이로
 - 🛡️ 안전장치 (0.5): [테스트 통과 ≠ 머지 가능 — 400개 중 172개(43%)와 동결 평가셋](2026-12-04-merge-ready-eval-set.md) — '테스트 통과'와 '수학적 보장'을 같은 초록불로 보여주지 않는다
 
 **이 문서를 참조하는 문서 (역참조)**
 
-- 🛡️ 이 문서를 안전장치로 참조함 (0.6): [CodeGraph — grep 대신 AST 지식그래프 한 번, 파일 탐색 호출 88% 감소](2026-12-05-codegraph-ast-index.md) — 리팩토링은 배선을 바꾼다 — 호출 경로 계약을 그래프로 확인하는 쪽이 함수 단위 테스트보다 넓다
+- 🛡️ 이 문서를 안전장치로 참조함 (0.6): [코드 그래프 색인 — grep 대신 미리 만든 지식그래프, 토큰 10배·탐색 호출 88% 절감](2026-12-05-code-graph-index.md) — 리팩토링은 배선을 바꾼다 — 호출 경로 계약을 그래프로 확인하는 쪽이 함수 단위 테스트보다 넓다
 - 🛡️ 이 문서를 안전장치로 참조함 (0.6): [ExecCritic — 테스트를 쓰는 자와 고치는 자를 분리한다](2026-12-05-execcritic-test-freeze.md) — 테스트가 실제로 무엇을 지키는지는 조항별 변이로 확인한다
 
 <!-- GRAPH_LINKS_END -->

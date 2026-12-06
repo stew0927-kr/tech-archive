@@ -7,7 +7,7 @@ relations:
     weight: 0.7
     note: 같은 Gmail 발송 계열 — 다이제스트는 1통, 여기는 1인 1통
   - type: guards
-    target: 2026-12-03-silent-queue-deadmans-switch.md
+    target: 2026-12-05-unattended-run-recovery.md
     weight: 0.8
     note: 실패한 행의 플래그를 되돌리고, 같은 방법 2회 실패 시 정지
   - type: guards
@@ -88,7 +88,7 @@ relations:
 - Gmail 발신자 가이드라인(SPF/DKIM/DMARC·원클릭 수신거부) — https://support.google.com/a/answer/81126
 - n8n Loop Over Items — https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.splitinbatches/
 - n8n Notion 노드 — https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.notion/
-- 이 아카이브의 연결 문서 — [고객에게 나가는 문장](../00-threads-inbox/2026-12-02-sales-cs-human-touch.md) · [조용한 실패](2026-12-03-silent-queue-deadmans-switch.md)
+- 이 아카이브의 연결 문서 — [고객에게 나가는 문장](../00-threads-inbox/2026-12-02-sales-cs-human-touch.md) · [무인 운영 — 조용한 0건·중복 실행](2026-12-05-unattended-run-recovery.md)
 
 <!-- GRAPH_LINKS_START -->
 ## 🔗 문서 관계 (자동 생성)
@@ -97,7 +97,7 @@ relations:
 
 **이 문서를 읽을 때 함께 볼 문서**
 
-- 🛡️ 안전장치 (0.8): [조용히 비는 큐 — 자동화가 실패를 말하지 않을 때](2026-12-03-silent-queue-deadmans-switch.md) — 실패한 행의 플래그를 되돌리고, 같은 방법 2회 실패 시 정지
+- 🛡️ 안전장치 (0.8): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — 실패한 행의 플래그를 되돌리고, 같은 방법 2회 실패 시 정지
 - 🛡️ 안전장치 (0.7): [세일즈·CS 자동화 — '사람 냄새'와 AI 표시 의무가 긋는 경계](../00-threads-inbox/2026-12-02-sales-cs-human-touch.md) — 고객에게 나가는 문장 — 자동화해도 '누가 보냈는가'와 수신거부가 문제된다
 - 🤝 함께 쓰기 (0.7): [쓰레드 글을 매일 아침 메일로 — RSS.app + n8n 6노드](2026-12-03-threads-rss-mail-digest.md) — 같은 Gmail 발송 계열 — 다이제스트는 1통, 여기는 1인 1통
 - ↔️ 비교/대안 (0.3): [Make + Threads 공식 API로 자동 발행 — 권한과 2단계 게시](2026-12-03-threads-api-make-publish.md) — 같은 '명단 → 개인화 발송'을 SNS 게시로 하는 경우와 비교

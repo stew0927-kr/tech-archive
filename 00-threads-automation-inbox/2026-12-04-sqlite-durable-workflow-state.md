@@ -11,7 +11,7 @@ relations:
     weight: 0.5
     note: 시도·결과·증거를 한 트랜잭션으로 남기는 구조가 '증거 없으면 done 없다'를 DB 수준에서 받쳐준다
   - type: depends_on
-    target: 2026-12-03-silent-queue-deadmans-switch.md
+    target: 2026-12-05-unattended-run-recovery.md
     weight: 0.6
     note: '마지막 성공 시각' 조회가 감시의 입력 — 상태를 어디에 두느냐가 그 조회의 비용을 정한다
   - type: alternative
@@ -98,7 +98,7 @@ relations:
 - Litestream — https://github.com/benbjohnson/litestream
 - Honker — https://github.com/russellromney/honker
 - 원문 — https://www.threads.com/@hnews50/post/DY7vAbqDR3K · https://www.threads.com/@thechrisshort/post/DYN1tjbCcIH · https://www.threads.com/@sergeinboca/post/Dbs_al2DGsi
-- 이 아카이브의 연결 문서 — [이관 누락](2026-12-04-migration-schedule-gap.md) · [조용히 비는 큐](2026-12-03-silent-queue-deadmans-switch.md) · [agentproof 작업 계약](../00-threads-inbox/2026-12-02-agentproof-task-contract.md)
+- 이 아카이브의 연결 문서 — [이관 누락](2026-12-04-migration-schedule-gap.md) · [무인 운영 — 조용한 0건·중복 실행](2026-12-05-unattended-run-recovery.md) · [agentproof 작업 계약](../00-threads-inbox/2026-12-02-agentproof-task-contract.md)
 
 <!-- GRAPH_LINKS_START -->
 ## 🔗 문서 관계 (자동 생성)
@@ -108,7 +108,7 @@ relations:
 **이 문서를 읽을 때 함께 볼 문서**
 
 - 🤝 함께 쓰기 (0.7): [자동화를 갈아탄 첫날 — "끈 것만 있고 켠 게 없었다"](2026-12-04-migration-schedule-gap.md) — job registry(last_success_at·first_run_at)를 표로 두면 이관 누락·첫 실행 확인이 SQL 한 줄이 된다
-- 🔗 필수 선행 (0.6): [조용히 비는 큐 — 자동화가 실패를 말하지 않을 때](2026-12-03-silent-queue-deadmans-switch.md) — '마지막 성공 시각' 조회가 감시의 입력 — 상태를 어디에 두느냐가 그 조회의 비용을 정한다
+- 🔗 필수 선행 (0.6): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — '마지막 성공 시각' 조회가 감시의 입력 — 상태를 어디에 두느냐가 그 조회의 비용을 정한다
 - 🤝 함께 쓰기 (0.5): [agentproof — "증거 없으면 done 없다", 작업 계약서를 쓰는 에이전트 프로토콜](../00-threads-inbox/2026-12-02-agentproof-task-contract.md) — 시도·결과·증거를 한 트랜잭션으로 남기는 구조가 '증거 없으면 done 없다'를 DB 수준에서 받쳐준다
 - ↔️ 비교/대안 (0.4): [기억 계층 — 쓰기는 한 곳(SSOT), 읽기는 뷰](../00-threads-inbox/2026-12-02-agent-memory-ssot.md) — 메모리(무엇을 기억하나)와 작업 상태(어디까지 갔나)는 다른 문제 — 같은 SQLite로 섞지 않는다
 
@@ -117,7 +117,7 @@ relations:
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 자동화 인덱스 — 검증·완료조건 8건 + 개발자 파이프라인 8건 (2026-12-04)](2026-12-04-threads-automation-overview.md) — 관측 갈래 ② — 작업 상태와 백업
 - 🛡️ 이 문서를 안전장치로 참조함 (0.6): [자동화를 갈아탄 첫날 — "끈 것만 있고 켠 게 없었다"](2026-12-04-migration-schedule-gap.md) — job registry(last_success_at·first_run_at)를 파일이 아닌 표로 두면 이관 누락이 조회로 잡힌다
 - 🤝 이 문서와 함께 쓰기 (0.6): [LiteLLM 예산·레이트리밋 — 호출 **전에** 막는다, 그리고 60줄 장부로 축소하기](2026-12-05-litellm-budget-gate.md) — 장부를 SQLite 한 파일(WAL)로 두는 이유가 같다
-- 🤝 이 문서와 함께 쓰기 (0.6): [사람이 없을 때 멈춘 자동화를 스스로 잇는 3가지 — 워치독·저널 재개·승인 대기 상한](2026-12-05-unattended-run-journal.md) — 저널을 파일로 둘지 SQLite로 둘지 — 재개 절차가 저장 형식을 고른다
+- 🤝 이 문서와 함께 쓰기 (0.6): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — 저널을 파일로 둘지 SQLite로 둘지 — 재개 절차가 저장 형식을 고른다
 - 🤝 이 문서와 함께 쓰기 (0.5): [원격 MCP로 GPU 여러 대에 실험 큐 — CQ](2026-12-04-remote-mcp-gpu-queue.md) — 'run → 결과 기록 → 나중에 비교'는 실행 이력 표가 있어야 재현된다
 
 <!-- GRAPH_LINKS_END -->

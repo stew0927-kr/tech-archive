@@ -11,7 +11,7 @@ relations:
     weight: 0.8
     note: Aside 루틴도 '켜진 PC'가 전제 — 같은 상시 가동 조건을 공유
   - type: guards
-    target: 2026-12-03-silent-queue-deadmans-switch.md
+    target: 2026-12-05-unattended-run-recovery.md
     weight: 0.8
     note: 세션은 프로세스에 묶인다 — 마지막 성공 시각을 감시하지 않으면 조용히 멈춘다
   - type: synergy
@@ -58,7 +58,7 @@ relations:
 ### 한계·리스크
 
 1. **PC가 상시 켜져 있어야** Remote Control·Aside 루틴이 산다 → 절전 해제, 재부팅 후 자동 복구, 원격 접속 수단(크롬 원격 데스크톱 등)이 필수.
-2. **세션은 프로세스에 묶인다** — 터미널을 닫거나 장시간 네트워크가 끊기면 세션이 죽는다 → [조용한 실패](2026-12-03-silent-queue-deadmans-switch.md)와 직결.
+2. **세션은 프로세스에 묶인다** — 터미널을 닫거나 장시간 네트워크가 끊기면 세션이 죽는다 → [무인 운영 — 조용한 0건·중복 실행](2026-12-05-unattended-run-recovery.md)와 직결.
 3. **계정·프로필 혼용 금지** — 개인/회사 로그인을 같은 브라우저 프로필에 두면 자동화가 엉뚱한 계정으로 작업한다.
 4. **보안** — 상시 켜진 PC + 원격 접속 + 저장된 사이트 세션 = **집/사무실의 열린 문**. 디스크 암호화·화면 잠금·원격 접속 2단계 인증이 전제.
 
@@ -85,7 +85,7 @@ relations:
 - Claude Code 플랫폼·원격 작업 공식 문서 — https://code.claude.com/docs/en/platforms
 - Remote Control 실무 정리(2차) — https://rashidlab.github.io/lab-handbook/claude-code/remote-control.html · https://www.appmorphy.com/blog/claude-code-on-your-phone
 - 크롬 원격 데스크톱 — https://support.google.com/chrome/answer/1649523
-- 이 아카이브의 연결 문서 — [맥미니](../05-infra-and-device/2026-11-28-mac-mini.md) · [Aside 브라우저 에이전트](2026-12-03-aside-browser-agent-adoption.md) · [조용한 실패](2026-12-03-silent-queue-deadmans-switch.md)
+- 이 아카이브의 연결 문서 — [맥미니](../05-infra-and-device/2026-11-28-mac-mini.md) · [Aside 브라우저 에이전트](2026-12-03-aside-browser-agent-adoption.md) · [무인 운영 — 조용한 0건·중복 실행](2026-12-05-unattended-run-recovery.md)
 
 <!-- GRAPH_LINKS_START -->
 ## 🔗 문서 관계 (자동 생성)
@@ -95,7 +95,7 @@ relations:
 **이 문서를 읽을 때 함께 볼 문서**
 
 - 🔗 필수 선행 (0.8): [맥미니는 무엇이고, 지금 필요한가](../05-infra-and-device/2026-11-28-mac-mini.md) — 상시 가동할 하드웨어 선택 — 맥미니 vs 오라클 서버
-- 🛡️ 안전장치 (0.8): [조용히 비는 큐 — 자동화가 실패를 말하지 않을 때](2026-12-03-silent-queue-deadmans-switch.md) — 세션은 프로세스에 묶인다 — 마지막 성공 시각을 감시하지 않으면 조용히 멈춘다
+- 🛡️ 안전장치 (0.8): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — 세션은 프로세스에 묶인다 — 마지막 성공 시각을 감시하지 않으면 조용히 멈춘다
 - 🤝 함께 쓰기 (0.8): [Aside — 사내 업무를 브라우저 에이전트로 옮긴 5가지 이유](2026-12-03-aside-browser-agent-adoption.md) — Aside 루틴도 '켜진 PC'가 전제 — 같은 상시 가동 조건을 공유
 - 🤝 함께 쓰기 (0.7): [Aside(어사이드) + 디스코드 vs Claude 리모트 컨트롤](../01-agents-and-orchestration/2026-11-29-aside-discord-remote.md) — 밖에서 폰·디스코드로 조종하는 기존 정리와 실행 위치 관점
 

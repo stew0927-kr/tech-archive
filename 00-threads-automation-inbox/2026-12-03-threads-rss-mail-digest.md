@@ -11,7 +11,7 @@ relations:
     weight: 0.7
     note: n8n을 개인 비서 실행 엔진으로 쓰는 관점
   - type: guards
-    target: 2026-12-03-silent-queue-deadmans-switch.md
+    target: 2026-12-05-unattended-run-recovery.md
     weight: 0.8
     note: 피드가 조용히 끊기는 실패 — Error Trigger·마지막 성공 시각 감시
   - type: alternative
@@ -96,7 +96,7 @@ relations:
 - n8n 기본 노드 문서 — https://docs.n8n.io/
 - n8n 요금(Community 무료) — https://n8n.io/pricing/
 - RSS.app 무료 피드 중단 후기 — https://www.threads.com/@sinisterpixel/post/DChvgVyoLcW
-- 이 아카이브의 연결 문서 — [아침 글감 파이프라인](2026-12-03-morning-topic-rss-pipeline.md) · [조용한 실패](2026-12-03-silent-queue-deadmans-switch.md)
+- 이 아카이브의 연결 문서 — [아침 글감 파이프라인](2026-12-03-morning-topic-rss-pipeline.md) · [무인 운영 — 조용한 0건·중복 실행](2026-12-05-unattended-run-recovery.md)
 
 <!-- GRAPH_LINKS_START -->
 ## 🔗 문서 관계 (자동 생성)
@@ -105,7 +105,7 @@ relations:
 
 **이 문서를 읽을 때 함께 볼 문서**
 
-- 🛡️ 안전장치 (0.8): [조용히 비는 큐 — 자동화가 실패를 말하지 않을 때](2026-12-03-silent-queue-deadmans-switch.md) — 피드가 조용히 끊기는 실패 — Error Trigger·마지막 성공 시각 감시
+- 🛡️ 안전장치 (0.8): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — 피드가 조용히 끊기는 실패 — Error Trigger·마지막 성공 시각 감시
 - 🤝 함께 쓰기 (0.8): [아침 글감 파이프라인 — RSS 3곳 → 마크다운 한 장 (API 키 0)](2026-12-03-morning-topic-rss-pipeline.md) — 같은 RSS 수집 구조 — 쓰레드 대신 트렌드·뉴스 피드로 바꾼 아침 파이프라인
 - 🤝 함께 쓰기 (0.7): [n8n Nod — 내 컴퓨터에 자기 컴퓨터와 브라우저를 들고 있는 오픈소스 개인 비서](../01-agents-and-orchestration/2026-12-01-n8n-nod.md) — n8n을 개인 비서 실행 엔진으로 쓰는 관점
 - ↔️ 비교/대안 (0.3): [셀프호스트 웹 변경 감지 — changedetection.io](2026-12-03-changedetection-selfhost.md) — RSS가 없는 페이지는 변경 감지 도구가 대안

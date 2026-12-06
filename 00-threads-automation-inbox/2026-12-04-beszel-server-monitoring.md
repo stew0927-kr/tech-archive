@@ -3,7 +3,7 @@
 <!-- relations
 relations:
   - type: synergy
-    target: 2026-12-03-silent-queue-deadmans-switch.md
+    target: 2026-12-05-unattended-run-recovery.md
     weight: 0.8
     note: 관측은 두 층 — Beszel은 '자원', dead man's switch는 '작업 생존'. 둘 다 있어야 '서버는 멀쩡한데 큐가 빈' 상태를 잡는다
   - type: synergy
@@ -77,7 +77,7 @@ relations:
 
 - 오라클 A1에 **hub와 agent를 같이** 올리고(같은 서버), 추가로 Windows PC·노트북에는 agent만 붙인다(문서에 WinGet/Scoop 패키지 있음).
 - 알림은 **ntfy 또는 Telegram** 하나 + **generic webhook → control-room** 하나, 이렇게 2개(한 채널 장애 대비).
-- [조용히 비는 큐](2026-12-03-silent-queue-deadmans-switch.md)의 "마지막 성공 시각" 감시와 **역할이 다르다**: Beszel은 **자원**, dead man's switch는 **작업 생존**. 하나만 있으면 "서버는 멀쩡한데 큐가 빈" 상태를 놓친다.
+- [무인 운영 — 조용한 0건·중복 실행](2026-12-05-unattended-run-recovery.md)의 "마지막 성공 시각" 감시와 **역할이 다르다**: Beszel은 **자원**, dead man's switch는 **작업 생존**. 하나만 있으면 "서버는 멀쩡한데 큐가 빈" 상태를 놓친다.
 - 임계값은 원문 값을 그대로 쓰되, **디스크는 "여유 10%"보다 "24시간 내 소진 예상"** 이 더 유용하다(Beszel 추세 그래프로 판단).
 - **지금 단계에서 하지 말 것**: host 네트워크로 띄우고 방화벽을 열어 두기, rootless로 올리고 S.M.A.R.T.가 안 된다고 고생하기, 알림 채널 하나만 두기.
 
@@ -85,7 +85,7 @@ relations:
 
 - 원문 — https://www.threads.com/@goodtek.xyz/post/Da_htMtkx4c
 - Beszel — https://github.com/henrygd/beszel · 설치 https://beszel.dev/guide/getting-started · 알림 https://beszel.dev/guide/notifications · 보안 https://beszel.dev/guide/security
-- 이 아카이브의 연결 문서 — [조용히 비는 큐](2026-12-03-silent-queue-deadmans-switch.md) · [서버·도커](../05-infra-and-device/2026-11-27-linux-server-docker-trina.md) · [오라클 무료 티어 리스크](../05-infra-and-device/2026-11-29-oracle-free-tier-risks.md)
+- 이 아카이브의 연결 문서 — [무인 운영 — 조용한 0건·중복 실행](2026-12-05-unattended-run-recovery.md) · [서버·도커](../05-infra-and-device/2026-11-27-linux-server-docker-trina.md) · [오라클 무료 티어 리스크](../05-infra-and-device/2026-11-29-oracle-free-tier-risks.md)
 
 <!-- GRAPH_LINKS_START -->
 ## 🔗 문서 관계 (자동 생성)
@@ -94,7 +94,7 @@ relations:
 
 **이 문서를 읽을 때 함께 볼 문서**
 
-- 🤝 함께 쓰기 (0.8): [조용히 비는 큐 — 자동화가 실패를 말하지 않을 때](2026-12-03-silent-queue-deadmans-switch.md) — 관측은 두 층 — Beszel은 '자원', dead man's switch는 '작업 생존'. 둘 다 있어야 '서버는 멀쩡한데 큐가 빈' 상태를 잡는다
+- 🤝 함께 쓰기 (0.8): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — 관측은 두 층 — Beszel은 '자원', dead man's switch는 '작업 생존'. 둘 다 있어야 '서버는 멀쩡한데 큐가 빈' 상태를 잡는다
 - 🤝 함께 쓰기 (0.7): [Trina AX · 리눅스 서버 · 도커 — 지금 필요한가?](../05-infra-and-device/2026-11-27-linux-server-docker-trina.md) — 서버에 도커를 올린 뒤 바로 붙이는 감시 계층
 - 🔗 필수 선행 (0.6): [GCP $300 환영 크레딧 90일 활용 가이드 — 서울 리전 비용 계산과 오라클 ARM64 A1 비교](../05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md) — 오라클 A1(arm64)에 올릴 때 필요한 이미지 아키텍처 확인이 선행
 - 🛡️ 안전장치 (0.6): [오라클 무료 티어의 함정 — 무통보 정지와 요금 폭탄은 사실일까](../05-infra-and-device/2026-11-29-oracle-free-tier-risks.md) — 무료 티어에서 '모르고 용량이 차는' 사고를 알림으로 막는 안전장치

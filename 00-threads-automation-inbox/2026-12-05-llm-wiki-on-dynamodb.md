@@ -11,7 +11,7 @@ relations:
     weight: 0.6
     note: 에이전트를 병렬로 늘리는 순간 '같은 파일 동시 수정'이 문제가 된다 — 그 대안이 DB
   - type: guards
-    target: 2026-12-05-unattended-run-journal.md
+    target: 2026-12-05-unattended-run-recovery.md
     weight: 0.5
     note: DB로 옮겨도 '쓰기 도중 죽었을 때'는 남는다 — 멱등·예약 기록 규칙은 그대로 필요
 -->
@@ -96,6 +96,6 @@ REV#<id>              <timestamp>                리비전
 
 - 🤝 함께 쓰기 (0.7): [계층형 메모리 L0→L3 + BM25·벡터·RRF — TencentDB Agent Memory](2026-12-05-hierarchical-memory-l0-l3.md) — 기억을 계층으로 나누는 것과, 그 계층을 어디에 저장하느냐는 별개 문제 — 이 문서는 저장소 쪽
 - 🔗 필수 선행 (0.6): [dmux — tmux 패널마다 git worktree 하나, 에이전트 11종을 병렬로](2026-12-05-git-worktree-parallel-agents.md) — 에이전트를 병렬로 늘리는 순간 '같은 파일 동시 수정'이 문제가 된다 — 그 대안이 DB
-- 🛡️ 안전장치 (0.5): [사람이 없을 때 멈춘 자동화를 스스로 잇는 3가지 — 워치독·저널 재개·승인 대기 상한](2026-12-05-unattended-run-journal.md) — DB로 옮겨도 '쓰기 도중 죽었을 때'는 남는다 — 멱등·예약 기록 규칙은 그대로 필요
+- 🛡️ 안전장치 (0.5): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — DB로 옮겨도 '쓰기 도중 죽었을 때'는 남는다 — 멱등·예약 기록 규칙은 그대로 필요
 
 <!-- GRAPH_LINKS_END -->

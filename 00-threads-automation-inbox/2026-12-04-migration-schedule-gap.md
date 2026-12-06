@@ -3,7 +3,7 @@
 <!-- relations
 relations:
   - type: alternative
-    target: 2026-12-03-silent-queue-deadmans-switch.md
+    target: 2026-12-05-unattended-run-recovery.md
     weight: 0.7
     note: 저 문서는 '돌았는데 0건', 여기는 '스케줄 자체가 없음' — 감시자는 감시 대상의 등록 여부를 모른다
   - type: synergy
@@ -59,7 +59,7 @@ relations:
 
 ### 이 사건은 기존 "무음 실패" 문서와 다른 층이다
 
-| 구분 | 기존 [조용히 비는 큐](2026-12-03-silent-queue-deadmans-switch.md) | 이 사건 |
+| 구분 | 기존 [무인 운영 — 조용한 0건·중복 실행](2026-12-05-unattended-run-recovery.md) | 이 사건 |
 |---|---|---|
 | 실패 모양 | 파이프라인이 **돌았는데 결과가 빈** 경우(0건 수집·빈 큐) | 파이프라인이 **아예 등록되지 않은** 경우 |
 | 잡는 방법 | 입구/출구 건수 대조·산출물 1건 열람·마지막 성공 ping | **스케줄 존재·`enabled`·첫 실행 시각** 확인 |
@@ -97,7 +97,7 @@ relations:
 - n8n 오류 처리 — https://docs.n8n.io/build/flow-logic/handle-errors-gracefully
 - n8n Error Trigger — https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.errortrigger
 - Healthchecks.io — https://healthchecks.io/docs/
-- 이 아카이브의 연결 문서 — [조용히 비는 큐](2026-12-03-silent-queue-deadmans-switch.md) · [SQLite 내구성 상태](2026-12-04-sqlite-durable-workflow-state.md) · [통합 로드맵](../01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md)
+- 이 아카이브의 연결 문서 — [무인 운영 — 조용한 0건·중복 실행](2026-12-05-unattended-run-recovery.md) · [SQLite 내구성 상태](2026-12-04-sqlite-durable-workflow-state.md) · [통합 로드맵](../01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md)
 
 <!-- GRAPH_LINKS_START -->
 ## 🔗 문서 관계 (자동 생성)
@@ -107,7 +107,7 @@ relations:
 **이 문서를 읽을 때 함께 볼 문서**
 
 - 🤝 함께 쓰기 (0.7): [쓰레드 자동화 인덱스 — 검증·완료조건 8건 + 개발자 파이프라인 8건 (2026-12-04)](2026-12-04-threads-automation-overview.md) — 16건 관통 결론 중 '실패는 없음에서 온다'의 두 번째 층(등록)을 맡는 문서
-- ↔️ 비교/대안 (0.7): [조용히 비는 큐 — 자동화가 실패를 말하지 않을 때](2026-12-03-silent-queue-deadmans-switch.md) — 저 문서는 '돌았는데 0건', 여기는 '스케줄 자체가 없음' — 감시자는 감시 대상의 등록 여부를 모른다
+- ↔️ 비교/대안 (0.7): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — 저 문서는 '돌았는데 0건', 여기는 '스케줄 자체가 없음' — 감시자는 감시 대상의 등록 여부를 모른다
 - 🔗 필수 선행 (0.6): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](../01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — Phase 2 게이트에 '스케줄 존재·enabled 확인'을 넣는 근거
 - 🛡️ 안전장치 (0.6): [자동화 상태를 SQLite 한 파일로 — WAL·Litestream 백업·내구성 워크플로](2026-12-04-sqlite-durable-workflow-state.md) — job registry(last_success_at·first_run_at)를 파일이 아닌 표로 두면 이관 누락이 조회로 잡힌다
 
@@ -115,6 +115,6 @@ relations:
 
 - 🤝 이 문서와 함께 쓰기 (0.7): [자동화 상태를 SQLite 한 파일로 — WAL·Litestream 백업·내구성 워크플로](2026-12-04-sqlite-durable-workflow-state.md) — job registry(last_success_at·first_run_at)를 표로 두면 이관 누락·첫 실행 확인이 SQL 한 줄이 된다
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 자동화 인덱스 — 검증·완료조건 8건 + 개발자 파이프라인 8건 (2026-12-04)](2026-12-04-threads-automation-overview.md) — 운영 실패 갈래의 정본 — '등록되지 않음'을 소리 내게 만들기
-- 🔗 이 문서를 선행 조건으로 참조함 (0.6): [사람이 없을 때 멈춘 자동화를 스스로 잇는 3가지 — 워치독·저널 재개·승인 대기 상한](2026-12-05-unattended-run-journal.md) — 스케줄이 등록됐다는 전제 위에서, 이 문서는 조건 대기·재시작에서 깨지는 실패를 다룬다
+- 🔗 이 문서를 선행 조건으로 참조함 (0.6): [무인 운영이 멈추는 방식 — 조용한 0건·재실행 중복·승인 무한 대기, 그리고 3중 계측·3장치](2026-12-05-unattended-run-recovery.md) — 스케줄이 등록됐다는 전제 위에서, 이 문서는 조건 대기·재시작에서 깨지는 실패를 다룬다
 
 <!-- GRAPH_LINKS_END -->

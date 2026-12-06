@@ -114,6 +114,6 @@ WITH RECURSIVE chain(id, prev_id, depth) AS (
 - 🤝 이 문서와 함께 쓰기 (0.8): [계층형 메모리 L0→L3 + BM25·벡터·RRF — TencentDB Agent Memory](2026-12-05-hierarchical-memory-l0-l3.md) — L0 원문 유지·RRF(k=60)·3중 상한은 Bridge와 같은 결론의 팀용 구현이다
 - 🤝 이 문서와 함께 쓰기 (0.7): [Anthropic Contextual Retrieval — 청크마다 50~100토큰 문맥, 그리고 문맥 BM25](2026-12-05-contextual-retrieval-chunking.md) — 하이브리드(BM25+벡터)+리랭킹이 기본값이라는 결론이 같다 — 이 문서는 그중 인덱싱 쪽
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 자동화 인덱스 — 토큰·메모리·개발 루프·수집·무인 운영 26건 (2026-12-05)](2026-12-05-threads-automation-overview.md) — 기억 갈래의 정본 — 최소 메모리가 표준 벤치마크에서 동등하다는 반증
-- 🔗 이 문서를 선행 조건으로 참조함 (0.4): [codebase-memory-mcp — 저장소를 지식그래프로 색인해 MCP로 질의, 토큰 10배 절감(논문 기준)](2026-12-05-codebase-memory-graph-mcp.md) — '관계를 미리 계산해 두고 질의한다'는 공통 원리
+- 🔗 이 문서를 선행 조건으로 참조함 (0.4): [코드 그래프 색인 — grep 대신 미리 만든 지식그래프, 토큰 10배·탐색 호출 88% 절감](2026-12-05-code-graph-index.md) — '관계를 미리 계산해 두고 질의한다'는 공통 원리
 
 <!-- GRAPH_LINKS_END -->
