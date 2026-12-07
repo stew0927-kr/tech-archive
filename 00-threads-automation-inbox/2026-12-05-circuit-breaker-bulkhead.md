@@ -63,8 +63,10 @@ relations:
 ```python
 import urllib.request
 with urllib.request.urlopen("https://api.example.com/x", timeout=10) as r:
-    data = r.read()      # urlopen의 timeout은 '연결+응답' 전체에 걸린다
+    data = r.read()      # timeout은 '소켓 I/O' 단위 — 연결 시도와 각 recv 대기에 각각 걸린다
 ```
+
+- **`urlopen(timeout=)`은 호출 전체 마감이 아니다** — Python 3.12 실측, 헤더를 보낸 뒤 1초 간격으로 1바이트씩만 흘리는 서버에 `timeout=2`로 붙여도 **10.0초에 정상 완료**됐다. `timeout`은 연결 시도와 **각 소켓 `recv` 대기**에 각각 걸리는 단일 I/O 타임아웃이라, 느리게 흘리는(drip) 응답이나 리다이렉트·본문 재시도 체인은 상한 없이 늘어진다. **요청 전체 마감**이 필요하면 ① `time.monotonic()` 기준 남은 시간을 매 소켓 작업에 다시 계산해 넣는 **데드라인**, ② 워커 스레드 + `concurrent.futures`의 `future.result(timeout=…)`(기다리기는 끊기지만 스레드·소켓은 남는다), ③ 워커 **프로세스** 타임아웃 후 강제 종료 중 하나를 함께 건다. 아래 `curl`은 `--connect-timeout`이 연결만, `--max-time`이 **요청 전체** 마감이다.
 
 ```bash
 curl --connect-timeout 3 --max-time 10 --retry 2 --retry-delay 2 --retry-max-time 30 https://api.example.com/x
