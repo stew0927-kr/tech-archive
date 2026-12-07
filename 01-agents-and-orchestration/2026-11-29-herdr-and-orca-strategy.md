@@ -71,7 +71,7 @@ relations:
 **구독제 CLI 활용**
 
 - `herdr`은 OAuth 토큰을 빼돌리는 방식이 아니라 **공식 `claude` CLI 창을 열어 주는 것**이다. 그 창 안에서 `/login`으로 준혁님 계정을 한 번 연결해 두면 **Claude Pro/Max 구독 한도를 그대로, 안전하게** 쓴다(오라클 리눅스에서는 최초 1회 로그인 인증이 필요).
-- 반면 **`agy`(Gemini 4 Neon)**는 구글 로그인 특성상 **로그인된 내 PC 쪽에서 굴리는 것이 수월**하다(오라클 리눅스에서 새로 인증하는 것보다). *Hermes의 두뇌를 Neon 세션으로 교체하는 것은 불가(약관·계정 정지 위험) — 자세한 근거는 [`Gemini 4 Neon / Hydrogen`](../03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md) 및 [Neon 오케스트레이터 문서](2026-11-29-gemini-neon-dashboard-orchestrator.md).*
+- 반면 **`agy`(Gemini 4 Neon)**는 구글 로그인 특성상 **로그인된 내 PC 쪽에서 굴리는 것이 수월**하다(오라클 리눅스에서 새로 인증하는 것보다). *2026-12-01 약관 개정으로 **수정하지 않은 `agy`를 herdr pane에 띄우고 다른 에이전트(`herdr-mcp`·Neon·Hermes 도구)가 일을 넣고 결과를 받는 것은 허용**된다(하위 에이전트·헤드리스). 서버에서도 SSH 로그인(URL+코드)으로 공식 로그인하면 된다. 여전히 금지는 **Hermes의 모델 공급자를 `agy` 세션으로 바꾸는 것**(원본 모델 프록시)과 자격 증명 복사다 — [`Antigravity 약관 6조 개정`](2026-12-01-antigravity-terms-update.md).*
 
 **역할 분담 (가성비 구조)**
 
@@ -137,6 +137,7 @@ relations:
 - 🤝 이 문서와 함께 쓰기 (0.8): [멀티에이전트 오케스트레이션 — 토폴로지·조정·재개·프로토콜·팬아웃·프레임워크](../00-threads-inbox/2026-12-02-multi-agent-orchestration-topology.md) — 팬아웃 실행면(pane·worktree)의 선택 근거
 - 🤝 이 문서와 함께 쓰기 (0.7): [피클·대시보드 비동기 공유 창구와 다중 에이전트 선점(inbox) 프로토콜](2026-11-29-async-agent-inbox-protocol.md) — 선점(claim) 창구를 herdr 작업대 위에서 돌리는 조합
 - 🤝 이 문서와 함께 쓰기 (0.7): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](2026-11-30-claude-7-agent-patterns.md) — 병렬 패턴을 실제로 굴리는 작업대(herdr pane) 선택 근거
+- 🤝 이 문서와 함께 쓰기 (0.7): [Antigravity 약관 6조 개정(2026-12-01) — agy를 다른 에이전트가 부려도 된다, 단 "원본 모델 프록시"는 금지](2026-12-01-antigravity-terms-update.md) — herdr-mcp로 agy pane에 일을 넣는 구성이 '하위 에이전트로 호출'로 허용됨
 - 🤝 이 문서와 함께 쓰기 (0.5): [클로드 CLI를 서버에 설치하기 — 비대화형(`claude -p`) 모드](../02-claude-code-and-mcp/2026-11-20-claude-cli-noninteractive.md) — CLI 세션을 pane에 띄워 병렬로 돌리는 전제
 
 <!-- GRAPH_LINKS_END -->
