@@ -52,4 +52,8 @@ CLI 첫 실행 화면을 보며 "오토모드는 뭐야?", 이어 "(removed)라�
 - 🤝 함께 쓰기 (0.7): ["Orca가 필요 없어지는" Claude Code Mod 4종 조사](2026-11-27-claude-code-mods-4.md) — 모드·모델 배분을 실제 플러그인으로 확장한 사례
 - 🤝 함께 쓰기 (0.7): [Claude Code 한도 소진 시 갈아타기 — `claude-code-local`(`keep going`)과 `StopFailure` 훅](2026-11-30-claude-code-local-limit-switch.md) — 모델·사용량 운용의 연장 — 한도가 바닥날 때
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🔗 이 문서를 선행 조건으로 참조함 (0.9): [모델 라우팅과 캐시 경계 — 모델을 바꾸지 말고 세션을 나눈다, 그리고 '스위치 세금'](../00-threads-inbox/2026-12-02-model-routing-cache-boundary.md) — 모드·모델 배분의 전제 — 이 문서는 그 배분에 '비용(캐시)' 근거를 붙인다
+
 <!-- GRAPH_LINKS_END -->

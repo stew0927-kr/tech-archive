@@ -47,7 +47,14 @@ relations:
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🤝 이 문서와 함께 쓰기 (0.9): [Uber MCP Gateway — '발견은 노출이 아니다', 등록부가 통제면이 되다](../00-threads-inbox/2026-12-02-uber-mcp-gateway.md) — Uber가 'Code Mode를 코딩 에이전트의 MCP 기본값'으로 채택 — Code Mode 결론의 실사례
+- 🤝 이 문서와 함께 쓰기 (0.7): [Vercel agent-browser — 스크린샷 대신 ref 텍스트, 'CLI + 버전 정합 스킬'의 브라우저판](../00-threads-inbox/2026-12-02-agent-browser-cli.md) — CLI가 기본·MCP는 옵션 — '셸 호출 한 걸음' 구조가 Code Mode와 같은 결론
+- 🤝 이 문서와 함께 쓰기 (0.7): [Claude Code MCP Tasks — 느린 툴은 백그라운드로, 단 '두 번 돌려도 안전'이 전제](../00-threads-inbox/2026-12-02-claude-code-mcp-tasks.md) — MCP 툴 표면을 줄이는 Code Mode와, 느린 툴을 백그라운드로 넘기는 Tasks의 결합
+- 🤝 이 문서와 함께 쓰기 (0.7): [결정론적 게이팅과 자동 모드 경계 — 훅 5종·`onFailure`·deny 우회·Code Mode](../00-threads-inbox/2026-12-02-deterministic-gating-sandbox.md) — Code Mode의 승인 층 변화 — MCP 쪽 조사와 에이전트 루프 쪽 조사의 접점
+- 🤝 이 문서와 함께 쓰기 (0.7): [Chrome DevTools MCP `--autoConnect` — 평소 로그인된 내 크롬에 클로드 코드를 붙이는 공식 서버, 어디까지 맡겨도 되나](2026-12-01-chrome-devtools-mcp-autoconnect.md) — 이 패키지도 이제 MCP + CLI + skills를 같이 배포한다 — '코딩 에이전트는 CLI/skill' 결론이 구글 공식 도구에도 적용됨
 - 🤝 이 문서와 함께 쓰기 (0.7): [CLI-Anything & CLI-Hub — GUI 데스크톱 앱을 에이전트용 CLI로 바꾸는 하네스](2026-12-01-cli-anything.md) — 에이전트에게 무거운 MCP 대신 CLI + SKILL.md를 주는 같은 방향성
 - 🤝 이 문서와 함께 쓰기 (0.7): [Playwright vs Playwriter — 격리 브라우저를 새로 띄울 것인가, 내 크롬 탭에 붙을 것인가](2026-12-01-playwright-vs-playwriter.md) — '툴 스키마 대신 코드/CLI로' — 같은 결론을 브라우저 영역에서 확인
+- 🤝 이 문서와 함께 쓰기 (0.6): [검증 계층 — 만든 자와 검사한 자를 나누고, 루프는 훅으로 닫는다](../00-threads-inbox/2026-12-02-agent-verification-layer.md) — 도구 출력을 파일로 떨어뜨려 결정론적 검사(grep·스키마)로 검증하는 결합
+- ↔️ 비교/대안으로 참조함 (0.3): [HyCLI — 웹사이트를 결정론적 CLI·MCP로 바꿔 에이전트에 쥐여주기](../00-threads-automation-inbox/2026-12-03-hycli-deterministic-cli-mcp.md) — Code Mode는 툴 표면 축소, HyCLI는 사이트를 리버싱해 툴을 새로 만든다
 
 <!-- GRAPH_LINKS_END -->

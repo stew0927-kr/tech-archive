@@ -33,6 +33,11 @@
 
 > 이 구역은 `python3 scripts/build_graph.py`가 만듭니다. 직접 고치지 말고 문서 상단의 `relations`를 고친 뒤 스크립트를 다시 실행하세요. 표시: 🔗 필수 선행 · ⛔ 대체 · 🛡️ 안전장치 · 🤝 함께 쓰기 · ↔️ 비교/대안 (괄호 안 숫자는 관계 강도, 1.0에 가까울수록 강함).
 
-아직 다른 문서와 연결되지 않았습니다. 다른 문서와 관계가 생기면 문서 상단 `relations`에 `- type: synergy` / `target: ../카테고리/문서.md`를 추가하고 `python3 scripts/build_graph.py`를 실행하세요.
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🔗 이 문서를 선행 조건으로 참조함 (1.0): [1인 사업의 'AI 직원' — 규칙 파일 4개와 출력 계약이 검토 시간을 줄인다](../00-threads-inbox/2026-12-02-solo-business-rule-files.md) — 규칙 파일·MEMORY.md의 분량 상한 — 150줄·500줄 같은 숫자의 근거
+- 🤝 이 문서와 함께 쓰기 (0.7): [AI가 기존 코드를 덮어쓸 때 — 먼저 읽기·diff만·한 파일 한 기능](../00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md) — CLAUDE.md/GEMINI.md에 규칙을 고정하는 위치와 길이 한도 — 200줄 권장이 준수율의 전제
+- 🤝 이 문서와 함께 쓰기 (0.7): [지시 계층 — 에이전트는 폴더 하나에서 시작하고, 위임은 세 줄에서 갈린다](../00-threads-inbox/2026-12-02-agent-instruction-layer.md) — AGENT.md·SKILLS.md 분량 한계의 실측 근거
+- 🛡️ 이 문서를 안전장치로 참조함 (0.6): [평가 대상에게 아무것도 모르게 — 설정·기억·도구를 4겹으로 끊는 격리](../00-threads-automation-inbox/2026-12-04-eval-context-isolation.md) — 상위 디렉터리 CLAUDE.md가 자동 로드되는 성질이 격리를 깨는 경로 — --bare로 차단
 
 <!-- GRAPH_LINKS_END -->

@@ -234,4 +234,14 @@ def ask_neon(log_text: str, question: str) -> str:
 - 🤝 함께 쓰기 (0.7): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](2026-11-30-agent-architecture-roadmap.md) — Phase 2(control-room 라우터)에서 압축 단계를 끼우는 위치
 - 🤝 함께 쓰기 (0.7): [클로드 코드 플러그인 34가지 — 설치 명령·저장소·라이선스 한 번에 (learn.bizni.us 원문 수록)](../02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) — 포니테일은 '덜 쓰기'(출력·코드량), headroom은 '덜 보내기'(입력) — 같은 한도·비용 문제의 양쪽
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [에이전트 거버넌스 — 대장·중단 조건·비용 한도·섀도 탐지](../00-threads-inbox/2026-12-02-agent-governance-registry.md) — 토큰 절감의 실제 수단 — 모델 교체보다 반복 호출 제거·캐시·프롬프트 다이어트가 먼저
+- 🤝 이 문서와 함께 쓰기 (0.7): [기억 계층 — 쓰기는 한 곳(SSOT), 읽기는 뷰](../00-threads-inbox/2026-12-02-agent-memory-ssot.md) — 컨텍스트 예산을 아끼는 압축 계층 — 이 문서는 '무엇을 남길지'의 상위 규칙
+- 🤝 이 문서와 함께 쓰기 (0.7): [모델 라우팅과 캐시 경계 — 모델을 바꾸지 말고 세션을 나눈다, 그리고 '스위치 세금'](../00-threads-inbox/2026-12-02-model-routing-cache-boundary.md) — 같은 토큰 예산의 다른 절단면 — 압축(보내는 양) vs 캐시(다시 읽는 양)
+- 🤝 이 문서와 함께 쓰기 (0.7): [Uber MCP Gateway — '발견은 노출이 아니다', 등록부가 통제면이 되다](../00-threads-inbox/2026-12-02-uber-mcp-gateway.md) — Response Projection·점진적 발견은 출력·스키마 쪽 토큰 절감(입력 압축과 직교)
+- ↔️ 비교/대안으로 참조함 (0.7): [압축은 "검색된 문맥"만 — LLMLingua의 3,000→600과 그 대가](../00-threads-automation-inbox/2026-12-05-context-compression-llmlingua.md) — headroom은 가역 압축 프록시, LLMLingua는 손실(추출식) 압축 — 되돌릴 수 있느냐가 갈린다
+- 🤝 이 문서와 함께 쓰기 (0.6): [기억은 무엇을 남길까 — 413개 노트가 배지 1개, 9개가 배지 4개](../00-threads-inbox/2026-12-02-agent-memory-salience.md) — 질문당 토큰 절감(위키+검색)은 입력 압축과 다른 절단면
+- 🤝 이 문서와 함께 쓰기 (0.6): [컴팩션 정책 — 400K 기본값·13K 버퍼, 그리고 "폴딩 > 컴팩션"](../00-threads-inbox/2026-12-02-compaction-policy-folding.md) — 보내기 전 압축(headroom)과 실행 중 압축(compaction)은 다른 층
+
 <!-- GRAPH_LINKS_END -->

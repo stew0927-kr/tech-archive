@@ -42,5 +42,6 @@
 - 🔗 이 문서를 선행 조건으로 참조함 (1.0): [판촉 쇼츠 커스토머 페르소나 검수 — 렌더 전·후 2단계 품질 필터 설계](../04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md) — Stage 2 멀티모달 검수의 모델 선택(무료 hydrogen vs 유료 neon)과 단가 전제
 - 🤝 이 문서와 함께 쓰기 (0.7): [Antigravity 약관 6조 개정(2026-12-01) — agy를 다른 에이전트가 부려도 된다, 단 "원본 모델 프록시"는 금지](../01-agents-and-orchestration/2026-12-01-antigravity-terms-update.md) — 구독(agy) 경로와 API 키 경로 중 어느 쪽을 쓸지 다시 나누는 근거
 - ↔️ 비교/대안으로 참조함 (0.3): [무료 LLM 3종 비교 — Nemotron 3 Ultra · Gemini 3.8 Flash · Groq](2026-11-29-free-llm-compare.md) — 무료 3종 vs 유료 전용 Neon — 같은 비교 축
+- ↔️ 비교/대안으로 참조함 (0.3): [GCP $300 환영 크레딧 90일 활용 가이드 — 서울 리전 비용 계산과 오라클 ARM64 A1 비교](../05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md) — AI Studio Gemini API는 $300 대상이 아니다 — 모델 비용은 기존 무료 티어·구독(agy) 경로 유지
 
 <!-- GRAPH_LINKS_END -->

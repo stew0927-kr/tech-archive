@@ -47,6 +47,7 @@ relations:
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🤝 이 문서와 함께 쓰기 (0.7): [Aside — 사내 업무를 브라우저 에이전트로 옮긴 5가지 이유](../00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md) — 브라우저 계층 vs OS(컴퓨터 유즈) 계층 — Aside는 브라우저만 다룬다
 - ↔️ 비교/대안으로 참조함 (0.3): [Aside(어사이드) + 디스코드 vs Claude 리모트 컨트롤](../01-agents-and-orchestration/2026-11-29-aside-discord-remote.md) — 밖에서 PC를 움직이는 다른 경로 — 디스코드 봇 vs Computer use
 
 <!-- GRAPH_LINKS_END -->

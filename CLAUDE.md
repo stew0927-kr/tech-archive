@@ -1,6 +1,6 @@
 # tech-archive — 에이전트용 읽기 안내
 
-이 저장소는 사용자의 **개인 기술 아카이브**다. 2026-11-11 ~ 2026-12-01 사이에 조사한 AI·에이전트·자동화·인프라 주제를 문서 63개로 정리했고, 각 문서는 "그때 확인한 사실 + 사용자 환경(Hermes·control-room·shorts-pipeline·campo·오라클 서버)에 붙이는 설계"다.
+이 저장소는 사용자의 **개인 기술 아카이브**다. 2026-11-11 ~ 2026-12-05 사이에 조사한 AI·에이전트·자동화·인프라 주제를 문서 150개로 정리했고(그중 85개는 `00-threads-inbox/` 25개 + `00-threads-automation-inbox/` 60개 **검수 대기**), 각 문서는 "그때 확인한 사실 + 사용자 환경(Hermes·control-room·shorts-pipeline·campo·오라클 서버)에 붙이는 설계"다.
 
 **답을 찾을 때 이 파일을 다 읽지 말고 `README.md`의 [상황별 인덱스] 표에서 1~2개 문서를 고른 뒤, 그 문서의 `**한 줄**`(결론)과 `**읽을 때**`(적용 시점)를 확인하고 `## 에이전트 적용 방안`부터 읽는다.**
 
@@ -27,13 +27,16 @@
 |---|---|
 | **적용 순서·Phase·다음 단계** | `01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md` |
 | **Claude 한도 소진 대응**(로컬·무료 모델 폴백) | `02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md` |
-| **브라우저 자동화를 어디에 붙일지**(내 크롬 탭 vs 격리 headless, WSL2 릴레이) | `02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md` |
+| **GCP `$300` 크레딧**을 무엇에 쓸 수 있고 90일에 얼마가 나가는지 | `05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md` |
+| **브라우저 자동화를 어디에 붙일지**(내 크롬 탭 vs 격리 headless, WSL2 릴레이, 클로드 코드 `--autoConnect`) | `02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md` · `02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md` |
 | 상황 → 문서 고르기 | `README.md` §상황별 인덱스 |
 | 프로젝트별 관련 문서 | `README.md` §프로젝트별 지도 |
 | 문서 목록·한 줄 요약 | `README.md` §카테고리별 표 |
 | 태그 검색 | `grep -rl "#Hermes" 0*/` |
 | 개념 검색 | `grep -rn "bounded autonomy" 0*/` |
 | **문서 관계·백링크**(선행·대체·안전장치) | 문서 상단 `relations` · 하단 `GRAPH_LINKS` · 루트 `GRAPH.json` (규칙: `01-agents-and-orchestration/2026-11-30-knowledge-graph-relations.md`) |
+| **검수 대기 문서**(Threads 리서치 25개: 4계층 13 + 추가 4갈래 12) | `00-threads-inbox/2026-12-02-threads-research-overview.md` |
+| **검수 대기 문서**(Threads 자동화 2026-12-05 26문서: 토큰·기억·개발 루프·수집·무인 운영 + 인덱스) | `00-threads-automation-inbox/2026-12-05-threads-automation-overview.md`(최신) · `2026-12-04-threads-automation-overview.md` · `2026-12-03-threads-automation-overview.md` |
 | 문서 작성 규칙 | `README.md` §문서 형식·§갱신 방법 |
 
 ## 문서를 추가하거나 고칠 때

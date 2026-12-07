@@ -50,6 +50,10 @@ relations:
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🔗 이 문서를 선행 조건으로 참조함 (0.8): [셀프호스트 웹 변경 감지 — changedetection.io](../00-threads-automation-inbox/2026-12-03-changedetection-selfhost.md) — 도커가 이미 도는 서버(오라클 A1)에 컨테이너 하나로 얹는다
+- 🔗 이 문서를 선행 조건으로 참조함 (0.8): [n8n 워크플로를 Claude Code로 만들고 고치기 — n8n MCP](../00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md) — 인스턴스 레벨 MCP를 켜려면 도커로 도는 n8n 인스턴스가 먼저 있다
+- 🤝 이 문서와 함께 쓰기 (0.7): [서버·도커·디스크 감시를 2개 컨테이너로 — Beszel](../00-threads-automation-inbox/2026-12-04-beszel-server-monitoring.md) — 서버에 도커를 올린 뒤 바로 붙이는 감시 계층
+- ↔️ 비교/대안으로 참조함 (0.4): [원격 MCP로 GPU 여러 대에 실험 큐 — CQ](../00-threads-automation-inbox/2026-12-04-remote-mcp-gpu-queue.md) — 정식 스케줄러(Slurm)와 대화형 원격 MCP 중 무엇을 쓸지 — 공정성·회계가 필요하면 Slurm
 - ↔️ 비교/대안으로 참조함 (0.3): [Cloudflare Pages Direct Upload — 관리자 웹 배포 경로](2026-11-26-cloudflare-pages-upload.md) — 정적 호스팅 vs 서버·도커 — 배포 경로 두 갈래
 
 <!-- GRAPH_LINKS_END -->

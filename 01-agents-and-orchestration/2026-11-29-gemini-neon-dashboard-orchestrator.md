@@ -233,7 +233,9 @@ class BrainAdapter(Protocol):
 
 - 🔗 이 문서를 선행 조건으로 참조함 (1.0): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](2026-11-30-agent-architecture-roadmap.md) — Phase 2 두뇌·라우팅 설계의 원문
 - 🔗 이 문서를 선행 조건으로 참조함 (1.0): [headroom — LLM에 보내기 전 긴 로그·JSON을 가역 압축 (Neon $10 API · Hermes 적용)](2026-11-30-headroom-token-compression.md) — Neon API 단가·$10 크레딧·앞단 라우터 구조가 이 문서의 적용 전제
+- 🤝 이 문서와 함께 쓰기 (0.9): [멀티에이전트 오케스트레이션 — 토폴로지·조정·재개·프로토콜·팬아웃·프레임워크](../00-threads-inbox/2026-12-02-multi-agent-orchestration-topology.md) — 3단 라우팅의 비용·캐시 근거를 붙이는 자리
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [Antigravity 약관 6조 개정(2026-12-01) — agy를 다른 에이전트가 부려도 된다, 단 "원본 모델 프록시"는 금지](2026-12-01-antigravity-terms-update.md) — BrainAdapter·라우터·기억 주입이 개정 약관의 허용선 안에 있는지 확인하는 안전장치
+- 🤝 이 문서와 함께 쓰기 (0.8): [모델 라우팅과 캐시 경계 — 모델을 바꾸지 말고 세션을 나눈다, 그리고 '스위치 세금'](../00-threads-inbox/2026-12-02-model-routing-cache-boundary.md) — 3단 라우팅에 '스위치 세금' 계측 필드를 붙이는 자리
 - 🤝 이 문서와 함께 쓰기 (0.8): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](2026-11-30-claude-7-agent-patterns.md) — 라우터·오케스트레이터 패턴의 현재 구현(3단 라우팅·BrainAdapter)
 - 🤝 이 문서와 함께 쓰기 (0.7): [가상 오피스 UI — 서브에이전트를 눈으로 보는 스킬](2026-11-29-agent-office-ui.md) — 대시보드에 얹을 진행 시각화 뷰 후보
 - 🤝 이 문서와 함께 쓰기 (0.7): [Basic Memory — 마크다운 폴더 하나를 모든 AI의 공용 기억으로 (Claude 아티팩트 세팅 가이드 정리 + 우리 환경 비교)](2026-11-30-basic-memory-mcp.md) — Claude 한도 소진 후 agy·Neon으로 넘어갈 때 '작업 맥락'을 들고 가는 통로

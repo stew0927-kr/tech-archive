@@ -57,6 +57,7 @@ relations:
 - 🔗 이 문서를 선행 조건으로 참조함 (1.0): [Playwright vs Playwriter — 격리 브라우저를 새로 띄울 것인가, 내 크롬 탭에 붙을 것인가](../02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) — Hermes 무인 배치의 전제 — A1 2 OCPU·12GB, Ubuntu 24.04 arm64
 - 🔗 이 문서를 선행 조건으로 참조함 (0.9): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](../01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — Phase 0 기반 인스턴스 확보 절차
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [오라클 무료 티어의 함정 — 무통보 정지와 요금 폭탄은 사실일까](2026-11-29-oracle-free-tier-risks.md) — 무통보 정지·유휴 회수 함정 — A1을 상시 서비스로 쓰기 전 안전장치
+- 🤝 이 문서와 함께 쓰기 (0.8): [GCP $300 환영 크레딧 90일 활용 가이드 — 서울 리전 비용 계산과 오라클 ARM64 A1 비교](2026-12-01-gcp-300-credit-and-oracle-arm64.md) — A1이 잡힐 때까지 24시간 서버를 대신 세우는 임시 인프라 — 잡히면 이 경로로 이사
 - ↔️ 비교/대안으로 참조함 (0.3): [Hostinger — 오라클 대신 유료 VPS를 살 필요가 있나](2026-11-29-hostinger-vps.md) — 오라클 무료 A1을 잡을지 vs 유료 VPS를 살지
 
 <!-- GRAPH_LINKS_END -->

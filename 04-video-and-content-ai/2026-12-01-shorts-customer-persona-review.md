@@ -382,4 +382,8 @@ python -m src.cli review projects/cup/story.json --stage video \
 - 🤝 함께 쓰기 (0.7): [learn.bizni.us 「클로드로 AI 영상 편집기 만들기」 — 폴더 셋·프롬프트 셋으로 릴스 편집](2026-11-30-claude-shorts-reels-guide.md) — 스토리보드 승인처럼 '사람이 마지막에 보는' 자리를 페르소나 검수 뒤에 붙인다
 - 🤝 함께 쓰기 (0.6): [Dryforge(드라이포지) — 의도에 묶인 bounded autonomy 하네스, 그리고 훅과의 역할 분리](../01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) — 평가 결과를 '자동 폐기'가 아니라 '사람에게 올리는 트리거'로 쓰는 승인 게이트 문법
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [세일즈·CS 자동화 — '사람 냄새'와 AI 표시 의무가 긋는 경계](../00-threads-inbox/2026-12-02-sales-cs-human-touch.md) — '고객이 어떻게 느끼는가'를 게이트로 만드는 같은 발상 — 판촉 콘텐츠 검수와 문장 경계
+
 <!-- GRAPH_LINKS_END -->

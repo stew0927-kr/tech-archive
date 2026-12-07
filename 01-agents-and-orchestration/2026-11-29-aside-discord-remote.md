@@ -53,6 +53,8 @@ relations:
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🤝 이 문서와 함께 쓰기 (0.7): [상시 가동 PC + 원격 조종 — "폰으로 다 된다"의 실제 조건](../00-threads-automation-inbox/2026-12-03-always-on-pc-remote-control.md) — 밖에서 폰·디스코드로 조종하는 기존 정리와 실행 위치 관점
+- 🤝 이 문서와 함께 쓰기 (0.7): [Aside — 사내 업무를 브라우저 에이전트로 옮긴 5가지 이유](../00-threads-automation-inbox/2026-12-03-aside-browser-agent-adoption.md) — Aside를 원격·채널로 조종하는 기존 정리
 - ↔️ 비교/대안으로 참조함 (0.3): [n8n Nod — 내 컴퓨터에 자기 컴퓨터와 브라우저를 들고 있는 오픈소스 개인 비서](2026-12-01-n8n-nod.md) — 폰에서 지시하는 통로가 디스코드 리모트냐 Nod 내장 Telegram/WhatsApp이냐
 
 <!-- GRAPH_LINKS_END -->
