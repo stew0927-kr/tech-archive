@@ -198,4 +198,8 @@ relations:
 - 🤝 함께 쓰기 (0.7): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](../01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — 26건을 Phase에 붙이는 순서표 — 이번 회차는 Phase 1~4 전반에 걸친다
 - 🤝 함께 쓰기 (0.6): [Structured Outputs는 **형식만** 보장한다 — 값은 두 번째 검사로](2026-12-05-structured-output-value-check.md) — 수집 갈래의 정본 — 형식 통과와 값 대조의 분리
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.5): [하네스는 덜어낼 때 빨라진다 — Anthropic 안티패턴 9종·감사 명령 2개, 그리고 44티켓 벤치마크의 한계](2026-12-10-unhobbling-agent-harnesses.md) — 12-05 인덱스의 토큰·비용 갈래에 붙는 1차 공식 자료(2026-12-08)
+
 <!-- GRAPH_LINKS_END -->
