@@ -1,6 +1,6 @@
 # 기술 아카이브 (tech-archive)
 
-스레드·레딧·인스타·커뮤니티에서 가져온 **AI·에이전트·자동화·인프라 기술 질문**과 그때의 조사·설계를 원본 캡처와 함께 정리한 개인 아카이브입니다. 날짜는 질문한 날(2026-11-11 ~ 2026-12-04) 기준입니다.
+스레드·레딧·인스타·커뮤니티에서 가져온 **AI·에이전트·자동화·인프라 기술 질문**과 그때의 조사·설계를 원본 캡처와 함께 정리한 개인 아카이브입니다. 날짜는 질문한 날(2026-11-11 ~ 2026-12-10) 기준입니다.
 
 **이 저장소는 "정답 문서"가 아니라 "그때 확인한 사실 + 내 환경에 붙이는 설계" 기록입니다.** 가격·한도·버전·정책은 문서의 `**날짜**` 시점 값이므로, 실제로 실행하기 전에는 각 문서 `## 참고 링크`의 원본에서 다시 확인하세요.
 
@@ -60,7 +60,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 
 ## 00-threads-automation-inbox (검수 대기)
 
-**쓰레드 자동화 사례 57건**을 개별 문서로 둔 **검수 대기 폴더**입니다(인덱스 3 포함 60문서) — 2026-12-03: ① 콘텐츠·SNS·뉴스레터·수집/모니터링·노코드(8건) ② AI·MCP·CLI·브라우저/업무 자동화(7건 — '조용한 실패'는 12-05의 무인 운영 문서로 통합) / 2026-12-04: ③ 에이전트 검증·완료조건·이관(8건) ④ 개발자 파이프라인(CI 게이트·PDF 파싱·서버 감시·SQLite 상태·시각 회귀·훅·링크 검사·웹앱 MCP, 8건) / 2026-12-05: ⑤ 토큰 절감 5건(접두사 캐시+TTL 워밍, 의미 캐시, LLMLingua, llama-bench, target-size) ⑥ 에이전트 기억·검색(6건 — funes, L0~L3, 문맥 청킹, Bridge, SpecCompact, 코드 그래프 색인) ⑦ 개발 루프(테스트 동결·리뷰·워크트리·변이, 4건) ⑧ 수집·검증·스트리밍(5건) ⑨ 무인 운영(4건) ⑩ 추가 편입 2건(AI UX 시뮬레이션, DynamoDB LLM Wiki). 4섹션 + `relations` + 2줄 메타데이터 형식을 따르고 `build_graph.py` 검증을 통과하지만 아직 카테고리로 옮기지 않았습니다.
+**쓰레드 자동화 사례 58건**을 개별 문서로 둔 **검수 대기 폴더**입니다(인덱스 3 포함 61문서) — 2026-12-03: ① 콘텐츠·SNS·뉴스레터·수집/모니터링·노코드(8건) ② AI·MCP·CLI·브라우저/업무 자동화(7건 — '조용한 실패'는 12-05의 무인 운영 문서로 통합) / 2026-12-04: ③ 에이전트 검증·완료조건·이관(8건) ④ 개발자 파이프라인(CI 게이트·PDF 파싱·서버 감시·SQLite 상태·시각 회귀·훅·링크 검사·웹앱 MCP, 8건) / 2026-12-05: ⑤ 토큰 절감 5건(접두사 캐시+TTL 워밍, 의미 캐시, LLMLingua, llama-bench, target-size) ⑥ 에이전트 기억·검색(6건 — funes, L0~L3, 문맥 청킹, Bridge, SpecCompact, 코드 그래프 색인) ⑦ 개발 루프(테스트 동결·리뷰·워크트리·변이, 4건) ⑧ 수집·검증·스트리밍(5건) ⑨ 무인 운영(4건) ⑩ 추가 편입 2건(AI UX 시뮬레이션, DynamoDB LLM Wiki) / 2026-12-10: 하네스 안티패턴·덜어내기(1건). 4섹션 + `relations` + 2줄 메타데이터 형식을 따르고 `build_graph.py` 검증을 통과하지만 아직 카테고리로 옮기지 않았습니다.
 
 - **먼저 볼 문서(최신)**: [쓰레드 자동화 인덱스 2026-12-05](00-threads-automation-inbox/2026-12-05-threads-automation-overview.md) — 26문서 비교표·교차 결론 6문장·4주 적용 순서·원자료가 엇갈리는 지점·남은 미확인 18개
 - **먼저 볼 문서(전 회차)**: [쓰레드 자동화 인덱스 2026-12-04](00-threads-automation-inbox/2026-12-04-threads-automation-overview.md) — 16건 비교표·교차 결론 6문장·4주 적용 순서·남은 미확인 8개 · [2026-12-03](00-threads-automation-inbox/2026-12-03-threads-automation-overview.md) — 소스·발행·수집 16건
@@ -185,6 +185,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | **로컬 모델**로 개인 비서 만들기 | [openjarvis](01-agents-and-orchestration/2026-11-27-openjarvis.md) → [lablab-aigo20](01-agents-and-orchestration/2026-11-28-lablab-aigo20.md) |
 | **PC·서버에서 도는 개인 비서 앱**을 직접 굴려보기(자체 샌드박스·Chromium, 승인 검사·Vault·작업 영수증) | [n8n-nod](01-agents-and-orchestration/2026-12-01-n8n-nod.md) → [lablab-aigo20](01-agents-and-orchestration/2026-11-28-lablab-aigo20.md) |
 | **캠포 앱 UI**(지도 핀·바텀시트·사진 앨범·하단 탭·온보딩)를 실제 iOS 모션에서 골라 개선 | [spottedinprod-campo-ui-references](06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md) → [design-skills-5](02-claude-code-and-mcp/2026-11-26-design-skills-5.md) |
+| **카드뉴스·슬라이드·씬 이미지 여러 장을 검수**하고 "3번 고쳐줘"로 지시하기(폴더 대신 HTML 보드) | [html-gallery-board-card-review](06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md) → [claude-shorts-reels-guide](04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) |
 
 ## 프로젝트별 지도
 
@@ -193,15 +194,15 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | **전체 적용 순서** | [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — Phase 0~4·의존성·다음 3개 |
 | **Hermes** (24시간 에이전트) | [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) · [hermes-claude-code-oauth](01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md) · [free-llm-compare](03-models-and-apis/2026-11-29-free-llm-compare.md) · [gemini-4-neon-hydrogen](03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [dryforge-bounded-autonomy](01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) · [playwright-vs-playwriter](02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) |
 | **control-room** (대시보드·관제) | [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) · [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) · [headroom-token-compression](01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) · [orca](01-agents-and-orchestration/2026-11-29-orca.md) · [herdr-and-orca-strategy](01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md) · [aside-discord-remote](01-agents-and-orchestration/2026-11-29-aside-discord-remote.md) · [basic-memory-mcp](01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md) |
-| **shorts-pipeline** (영상 제작) | [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) · [isom-studio](04-video-and-content-ai/2026-11-29-isom-studio.md) · [opendesign-go](04-video-and-content-ai/2026-11-29-opendesign-go.md) · [higgsfield-pricing](04-video-and-content-ai/2026-11-29-higgsfield-pricing.md) · [claude-shorts-reels-guide](04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) · [earshot-sfx-guide](04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md) · [shorts-customer-persona-review](04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md) · [code-structure-for-review](06-tools-and-ui/2026-11-29-code-structure-for-review.md) |
-| **campo** (캠포 앱) | [vworld-ngii-api](05-infra-and-device/2026-11-16-vworld-ngii-api.md) · [cloudflare-pages-upload](05-infra-and-device/2026-11-26-cloudflare-pages-upload.md) · [skills-install-paths](02-claude-code-and-mcp/2026-11-15-skills-install-paths.md) · [claude-code-34-plugins](02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) · [playwright-vs-playwriter](02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) · [spottedinprod-campo-ui-references](06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md) · [chrome-devtools-mcp-autoconnect](02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md) |
+| **shorts-pipeline** (영상 제작) | [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) · [isom-studio](04-video-and-content-ai/2026-11-29-isom-studio.md) · [opendesign-go](04-video-and-content-ai/2026-11-29-opendesign-go.md) · [higgsfield-pricing](04-video-and-content-ai/2026-11-29-higgsfield-pricing.md) · [claude-shorts-reels-guide](04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) · [earshot-sfx-guide](04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md) · [shorts-customer-persona-review](04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md) · [code-structure-for-review](06-tools-and-ui/2026-11-29-code-structure-for-review.md) · [html-gallery-board-card-review](06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md) |
+| **campo** (캠포 앱) | [vworld-ngii-api](05-infra-and-device/2026-11-16-vworld-ngii-api.md) · [cloudflare-pages-upload](05-infra-and-device/2026-11-26-cloudflare-pages-upload.md) · [skills-install-paths](02-claude-code-and-mcp/2026-11-15-skills-install-paths.md) · [claude-code-34-plugins](02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) · [playwright-vs-playwriter](02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) · [spottedinprod-campo-ui-references](06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md) · [chrome-devtools-mcp-autoconnect](02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md) · [html-gallery-board-card-review](06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md) |
 | **오라클 서버·VPS** | [oracle-signup-card](05-infra-and-device/2026-11-28-oracle-signup-card.md) · [oracle-free-tier-risks](05-infra-and-device/2026-11-29-oracle-free-tier-risks.md) · [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) · [gcp-300-credit-and-oracle-arm64](05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [linux-server-docker-trina](05-infra-and-device/2026-11-27-linux-server-docker-trina.md) |
 | **폰 자동화** (갤럭시 S21) | [shizuku-autojs6](05-infra-and-device/2026-11-29-shizuku-autojs6.md) · [app-cloning-freeze](05-infra-and-device/2026-11-29-app-cloning-freeze.md) |
 | **개인 비서 앱**(로컬·서버) | [n8n-nod](01-agents-and-orchestration/2026-12-01-n8n-nod.md) · [openjarvis](01-agents-and-orchestration/2026-11-27-openjarvis.md) · [lablab-aigo20](01-agents-and-orchestration/2026-11-28-lablab-aigo20.md) |
 
 ## 문서 관계 지도 (Knowledge Graph)
 
-문서 150개는 서로 **관계(relations)** 로 이어져 있습니다.
+문서 152개는 서로 **관계(relations)** 로 이어져 있습니다.
 
 | `type` | 뜻 | 기본 `weight` |
 |---|---|---|
@@ -227,10 +228,10 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 
 | 항목 | 값 |
 |---|---|
-| 기간 | 2026-11-11 ~ 2026-12-05 |
-| 문서 수 | **150** (검수 대기 `00-threads-inbox/` 25개 + `00-threads-automation-inbox/` 60개 포함) |
+| 기간 | 2026-11-11 ~ 2026-12-10 |
+| 문서 수 | **152** (검수 대기 `00-threads-inbox/` 25개 + `00-threads-automation-inbox/` 61개 포함) |
 | 카테고리 | 6개 + 검수 대기 2개 |
-| 문서 관계 | **478개** — `synergy` 280 · `alternative` 74 · `guards` 73 · `depends_on` 51 |
+| 문서 관계 | **489개** — `synergy` 288 · `alternative` 76 · `guards` 73 · `depends_on` 52 |
 | 미연결 문서 | 1개 (`github-device-auth`) |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
@@ -243,7 +244,7 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 - [`03-models-and-apis/`](03-models-and-apis/) **모델 & API** — 무료 LLM 비교, Gemini 4 계열, Hermes 다중 모델/폴백 (2개)
 - [`04-video-and-content-ai/`](04-video-and-content-ai/) **영상·콘텐츠 AI** — Higgsfield·OpenDesign·Isom Studio·papercraft 쇼츠 파이프라인·클로드 코드 릴스 편집 가이드·Earshot 효과음·판촉 쇼츠 페르소나 검수 (7개)
 - [`05-infra-and-device/`](05-infra-and-device/) **인프라 & 디바이스** — 오라클 클라우드·GCP `$300` 크레딧·VPS·도커·Cloudflare·맥미니·안드로이드 기기 자동화 (12개)
-- [`06-tools-and-ui/`](06-tools-and-ui/) **툴 & 기타** — 자동화 경계/정책, 코드 구조 원칙, UI·모션 레퍼런스 수집, 캠포 UI 레퍼런스(Spotted in Prod) (4개)
+- [`06-tools-and-ui/`](06-tools-and-ui/) **툴 & 기타** — 자동화 경계/정책, 코드 구조 원칙, UI·모션 레퍼런스 수집, 캠포 UI 레퍼런스(Spotted in Prod), HTML 갤러리 보드 검수 (5개)
 
 ## 에이전트 & 오케스트레이션 (01-agents-and-orchestration)
 
@@ -339,6 +340,7 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 2026-11-29 | [code-structure-for-review](06-tools-and-ui/2026-11-29-code-structure-for-review.md) | "나중에 더 똑똑한 모델이 구조를 뜯어볼" 코드 짜기 | — |
 | 2026-12-01 | [spottedinprod-agent-workflow](06-tools-and-ui/2026-12-01-spottedinprod-agent-workflow.md) | `Spotted in Prod` — 비로그인 iOS UI·모션 클립 1,216건+ 에이전트 수집 + 멀티모달 `.mp4` 분석 파이프라인 | — |
 | 2026-12-01 | [spottedinprod-campo-ui-references](06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md) | Spotted in Prod에서 고른 캠포 UI 레퍼런스 7개 — 지도 핀·지도↔리스트·사진 앨범·Liquid Glass 탭·온보딩·경로 애니메이션, 클립 ID·`saves`·mp4 URL 기록 | ✅ 14장 |
+| 2026-12-10 | [html-gallery-board-card-review](06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md) | 카드뉴스 검수는 폴더가 아니라 **번호 붙은 HTML 갤러리 보드** — 번호 배지·파일명 라벨·버전 행 5요소, "3번 카드 고쳐줘" 루프, 복붙용 골격 | — |
 
 ## 문서 형식
 

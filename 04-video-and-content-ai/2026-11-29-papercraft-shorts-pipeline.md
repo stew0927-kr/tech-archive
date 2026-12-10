@@ -60,6 +60,7 @@ relations:
 - 🤝 이 문서와 함께 쓰기 (0.7): [판촉 쇼츠 커스토머 페르소나 검수 — 렌더 전·후 2단계 품질 필터 설계](2026-12-01-shorts-customer-persona-review.md) — 검수 단계를 끼워 넣을 파이프라인 구조와 렌더 비용 기준
 - 🤝 이 문서와 함께 쓰기 (0.7): [GCP $300 환영 크레딧 90일 활용 가이드 — 서울 리전 비용 계산과 오라클 ARM64 A1 비교](../05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md) — FFmpeg·Playwright 렌더를 Cloud Run 단발 워커나 GCS 임시 저장소로 빼는 구성
 - 🤝 이 문서와 함께 쓰기 (0.7): ["나중에 더 똑똑한 모델이 구조를 뜯어볼" 코드 짜기](../06-tools-and-ui/2026-11-29-code-structure-for-review.md) — 이 원칙으로 shorts-pipeline PR을 쪼갠다
+- 🤝 이 문서와 함께 쓰기 (0.7): [HTML 갤러리 보드 — 카드뉴스·이미지 세트를 번호 붙은 한 화면으로 검수하기](../06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md) — shorts-pipeline이 쏟아내는 씬·카드 PNG 세트를 '몇 번'으로 지칭하는 검수 창구
 - ↔️ 비교/대안으로 참조함 (0.3): [HyperFrames — 영상 제작 MCP 두 갈래](../02-claude-code-and-mcp/2026-11-25-hyperframes-mcp.md) — 영상 제작을 MCP로 붙이는 길 vs 자체 파이프라인
 - ↔️ 비교/대안으로 참조함 (0.3): [OpenDesign $7 `Go` — 대본엔 되고 이미지·TTS엔 안 되는 이유](2026-11-29-opendesign-go.md) — 대본 생성 LLM을 외부 플랜으로 살지 vs 무료 경로로 갈지
 

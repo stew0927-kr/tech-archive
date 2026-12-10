@@ -2,14 +2,14 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 151,
-    "edges": 485,
+    "documents": 152,
+    "edges": 489,
     "not_connected": 1,
     "by_type": {
-      "synergy": 285,
+      "synergy": 288,
       "depends_on": 52,
       "guards": 73,
-      "alternative": 75
+      "alternative": 76
     }
   },
   "types": {
@@ -640,7 +640,7 @@
         "#비용"
       ],
       "out_degree": 3,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "00-threads-automation-inbox/2026-12-04-webapp-mcp-server-stateless.md",
@@ -1391,7 +1391,7 @@
         "#Threads"
       ],
       "out_degree": 4,
-      "in_degree": 6
+      "in_degree": 7
     },
     {
       "id": "00-threads-inbox/2026-12-02-claude-code-mcp-tasks.md",
@@ -2510,7 +2510,7 @@
         "#파이프라인"
       ],
       "out_degree": 1,
-      "in_degree": 13
+      "in_degree": 14
     },
     {
       "id": "04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md",
@@ -2526,7 +2526,7 @@
         "#워크플로우"
       ],
       "out_degree": 3,
-      "in_degree": 3
+      "in_degree": 4
     },
     {
       "id": "04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md",
@@ -2822,6 +2822,26 @@
       ],
       "out_degree": 3,
       "in_degree": 2
+    },
+    {
+      "id": "06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md",
+      "category": "06-tools-and-ui",
+      "title": "HTML 갤러리 보드 — 카드뉴스·이미지 세트를 번호 붙은 한 화면으로 검수하기",
+      "date": "2026-12-10",
+      "summary": "카드뉴스·슬라이드처럼 이미지가 여러 장 나오는 작업은 결과 폴더를 열어보는 대신 **번호가 붙은 HTML 갤러리 보드 한 장**으로 띄우게 하면, 장수 확인·버전 비교·\"3번 카드 고쳐줘\" 지칭이 한 화면에서 끝난다 — 원문 팁은 한 줄이지만 실제 이득은 **보드 규격(번호 배지·파일명 라벨·버전 행·고정 썸네일 폭·외부 CDN 없음)을 프롬프트에 박아 넣을 때** 나온다",
+      "tags": [
+        "#HTML보드",
+        "#갤러리보드",
+        "#카드뉴스",
+        "#검수",
+        "#피드백루프",
+        "#ClaudeCode",
+        "#Codex",
+        "#shorts-pipeline",
+        "#프롬프트패턴"
+      ],
+      "out_degree": 4,
+      "in_degree": 0
     }
   ],
   "edges": [
@@ -6219,6 +6239,34 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "같은 사이트에서 클립을 모으는 절차·함정은 그 문서, 고른 결과가 이 문서"
+    },
+    {
+      "source": "06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md",
+      "target": "00-threads-automation-inbox/2026-12-04-visual-regression-playwright.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "픽셀 회귀(기계 비교) vs 사람 눈 보드(의미 판단) — 같은 '화면 검수'의 다른 층"
+    },
+    {
+      "source": "06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md",
+      "target": "00-threads-inbox/2026-12-02-automation-bottleneck-review-queue.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "자동화의 병목은 검수자 책상 — 보드는 검수 왕복(클릭·지칭)을 줄이는 쪽의 도구"
+    },
+    {
+      "source": "06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md",
+      "target": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "shorts-pipeline이 쏟아내는 씬·카드 PNG 세트를 '몇 번'으로 지칭하는 검수 창구"
+    },
+    {
+      "source": "06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md",
+      "target": "04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "폴더 셋·프롬프트 셋으로 뽑은 결과물을 사람이 승인하는 단계에 그대로 끼워 넣는 검수 뷰"
     }
   ],
   "backlinks": [
@@ -6858,6 +6906,13 @@
       "type": "synergy",
       "weight": 0.6,
       "note": "출력 검증 갈래 — 화면 회귀"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-visual-regression-playwright.md",
+      "target": "06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "픽셀 회귀(기계 비교) vs 사람 눈 보드(의미 판단) — 같은 '화면 검수'의 다른 층"
     },
     {
       "source": "00-threads-automation-inbox/2026-12-04-webapp-mcp-server-stateless.md",
@@ -7649,6 +7704,13 @@
       "type": "guards",
       "weight": 0.6,
       "note": "팬아웃·평가가 늘면 검수 대기열이 병목이 된다 — 처리량 상한과 함께 본다"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-automation-bottleneck-review-queue.md",
+      "target": "06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "자동화의 병목은 검수자 책상 — 보드는 검수 왕복(클릭·지칭)을 줄이는 쪽의 도구"
     },
     {
       "source": "00-threads-inbox/2026-12-02-compaction-policy-folding.md",
@@ -9310,6 +9372,13 @@
       "note": "이 원칙으로 shorts-pipeline PR을 쪼갠다"
     },
     {
+      "source": "04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md",
+      "target": "06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "shorts-pipeline이 쏟아내는 씬·카드 PNG 세트를 '몇 번'으로 지칭하는 검수 창구"
+    },
+    {
       "source": "04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md",
       "target": "02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md",
       "type": "synergy",
@@ -9329,6 +9398,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "스토리보드 승인처럼 '사람이 마지막에 보는' 자리를 페르소나 검수 뒤에 붙인다"
+    },
+    {
+      "source": "04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md",
+      "target": "06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md",
+      "type": "synergy",
+      "weight": 0.8,
+      "note": "폴더 셋·프롬프트 셋으로 뽑은 결과물을 사람이 승인하는 단계에 그대로 끼워 넣는 검수 뷰"
     },
     {
       "source": "04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md",
