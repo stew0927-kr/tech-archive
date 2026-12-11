@@ -170,6 +170,7 @@ your-project/
 - 🤝 이 문서와 함께 쓰기 (0.7): [피클·대시보드 비동기 공유 창구와 다중 에이전트 선점(inbox) 프로토콜](2026-11-29-async-agent-inbox-protocol.md) — 승인 기록을 inbox에 남겨 Dryforge 승인 게이트와 연결
 - 🤝 이 문서와 함께 쓰기 (0.7): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](2026-11-30-claude-7-agent-patterns.md) — 승인 범위 안에서만 실행하는 bounded autonomy와 같은 결론
 - 🤝 이 문서와 함께 쓰기 (0.7): [Playwright vs Playwriter — 격리 브라우저를 새로 띄울 것인가, 내 크롬 탭에 붙을 것인가](../02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) — 스냅샷은 곧 프롬프트다 — 전송·결제·삭제 직전에 사람 승인 게이트를 두는 문법
+- 🤝 이 문서와 함께 쓰기 (0.7): [Everything Claude Code(ECC) — 계획→테스트→리뷰→기억 루프를 플러그인 하나로 묶은 종합 하네스 팩](../02-claude-code-and-mcp/2026-12-12-everything-claude-code-ecc.md) — 둘 다 '승인된 의도 안에서만 구현'을 훅·규칙·에이전트로 강제하는 하네스 — 작업 순서 규약과 훅/프롬프트 역할 분리를 서로 참고
 - 🤝 이 문서와 함께 쓰기 (0.6): [판촉 쇼츠 커스토머 페르소나 검수 — 렌더 전·후 2단계 품질 필터 설계](../04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md) — 평가 결과를 '자동 폐기'가 아니라 '사람에게 올리는 트리거'로 쓰는 승인 게이트 문법
 
 <!-- GRAPH_LINKS_END -->

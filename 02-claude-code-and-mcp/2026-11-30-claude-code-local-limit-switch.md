@@ -157,6 +157,7 @@ relations:
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [Everything Claude Code(ECC) — 계획→테스트→리뷰→기억 루프를 플러그인 하나로 묶은 종합 하네스 팩](2026-12-12-everything-claude-code-ecc.md) — ECC 풀 설치는 세션 시작 컨텍스트와 모델 호출 수를 늘린다 — 5시간/주간 한도가 먼저 바닥날 때 작업을 잇는 안전선
 - 🤝 이 문서와 함께 쓰기 (0.7): [Hermes에 Claude Code를 OAuth로 붙이기 — 구독 한도로 무거운 작업 위임](../01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md) — 구독 한도로 위임하는 구성의 반대편 — 한도가 바닥날 때의 폴백
 - 🤝 이 문서와 함께 쓰기 (0.7): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](../01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — Phase 3 선택 항목 — 한도 소진 폴백 스위치
 - 🤝 이 문서와 함께 쓰기 (0.7): [Claude Code 실행 모드 정리 — 오토모드·플랜모드·`/model opusplan`](2026-11-11-claude-code-modes.md) — 모델·사용량 운용의 연장 — 한도가 바닥날 때

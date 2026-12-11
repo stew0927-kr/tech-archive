@@ -52,6 +52,7 @@ relations:
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.8): [Skills over MCP — 스킬 원본을 n8n 한곳에 두기](../00-threads-automation-inbox/2026-12-04-skills-over-mcp-n8n.md) — 스킬을 어디에 두고 누가 읽는가 — 설치 경로의 클라이언트별 중복 문제를 서버 한곳으로 모으는 답
+- 🤝 이 문서와 함께 쓰기 (0.7): [Everything Claude Code(ECC) — 계획→테스트→리뷰→기억 루프를 플러그인 하나로 묶은 종합 하네스 팩](2026-12-12-everything-claude-code-ecc.md) — ECC에서 원하는 스킬만 뽑아 넣을 목적지가 이 문서의 설치 경로(~/.claude/skills vs 프로젝트 .claude/skills, 중첩 금지)
 - 🤝 이 문서와 함께 쓰기 (0.7): [Claude Duet 세팅 — 메모리 청소·채널 조직도·거부 목록·스킬 이관 19종](../07-claude-duet-and-muse/2026-12-12-claude-duet-setup-and-context.md) — 듀엣은 claude.ai 계정 스킬만 읽는다 — 로컬 설치 경로와 다르므로 이관 위치를 먼저 확인
 - 🤝 이 문서와 함께 쓰기 (0.6): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](../01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md) — 스킬 에이전트의 설치 경로(.claude/skills vs ~/.claude/skills)
 - 🤝 이 문서와 함께 쓰기 (0.6): [클로드 코드 플러그인 34가지 — 설치 명령·저장소·라이선스 한 번에 (learn.bizni.us 원문 수록)](2026-11-30-claude-code-34-plugins.md) — 플러그인 vs 스킬 폴더 vs MCP 등록 — 설치 위치가 갈리는 지점

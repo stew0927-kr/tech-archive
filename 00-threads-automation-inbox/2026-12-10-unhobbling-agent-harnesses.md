@@ -213,5 +213,6 @@ python -m hobble_audit report  --markdown reports/audit.md --json reports/audit.
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [Claude Duet 세팅 — 메모리 청소·채널 조직도·거부 목록·스킬 이관 19종](../07-claude-duet-and-muse/2026-12-12-claude-duet-setup-and-context.md) — 상임 규칙에 MUST/IMPORTANT·매 단계 리뷰·강제 위임을 넣으면 비용만 는다(공식 실측) — 규칙은 완료 기준과 금지로 쓴다
+- ↔️ 비교/대안으로 참조함 (0.6): [Everything Claude Code(ECC) — 계획→테스트→리뷰→기억 루프를 플러그인 하나로 묶은 종합 하네스 팩](../02-claude-code-and-mcp/2026-12-12-everything-claude-code-ecc.md) — ECC는 규칙·훅·서브에이전트를 '더하는' 쪽 — 안티패턴 9종은 '덜어내는' 쪽이라 같은 주제의 반대 방향
 
 <!-- GRAPH_LINKS_END -->
