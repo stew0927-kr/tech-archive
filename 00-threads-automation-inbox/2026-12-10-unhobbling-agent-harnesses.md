@@ -210,4 +210,8 @@ python -m hobble_audit report  --markdown reports/audit.md --json reports/audit.
 - ↔️ 비교/대안 (0.7): [소형 92.13% vs 대형 90.70% — 모델보다 하네스, 증류보다 라우팅](2026-12-04-small-model-harness-first.md) — 같은 하네스가 소형 모델에서는 성능을 올리고 프런티어에서는 비용이 된다 — 구조의 적정점은 모델 세대마다 이동한다
 - 🤝 함께 쓰기 (0.5): [쓰레드 자동화 인덱스 — 토큰·메모리·개발 루프·수집·무인 운영 26건 (2026-12-05)](2026-12-05-threads-automation-overview.md) — 12-05 인덱스의 토큰·비용 갈래에 붙는 1차 공식 자료(2026-12-08)
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [Claude Duet 세팅 — 메모리 청소·채널 조직도·거부 목록·스킬 이관 19종](../07-claude-duet-and-muse/2026-12-12-claude-duet-setup-and-context.md) — 상임 규칙에 MUST/IMPORTANT·매 단계 리뷰·강제 위임을 넣으면 비용만 는다(공식 실측) — 규칙은 완료 기준과 금지로 쓴다
+
 <!-- GRAPH_LINKS_END -->

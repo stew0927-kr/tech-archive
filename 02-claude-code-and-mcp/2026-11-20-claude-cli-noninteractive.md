@@ -48,5 +48,6 @@ relations:
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.7): [Claude Code MCP Tasks — 느린 툴은 백그라운드로, 단 '두 번 돌려도 안전'이 전제](../00-threads-inbox/2026-12-02-claude-code-mcp-tasks.md) — 원샷 `claude -p`는 태스크를 받지 못한다 — 비대화형 실행 형태와 직접 맞물림
+- 🤝 이 문서와 함께 쓰기 (0.7): [듀엣·뮤즈는 control-room을 대체하지 않는다 — 근거 6가지와 2단계 흡수안](../07-claude-duet-and-muse/2026-12-12-control-room-duet-muse-judgment.md) — headless(`claude -p`)가 우리가 실제로 부를 수 있는 유일한 실행 표면이다
 
 <!-- GRAPH_LINKS_END -->

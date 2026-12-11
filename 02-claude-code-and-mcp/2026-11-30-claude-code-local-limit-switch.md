@@ -160,5 +160,6 @@ relations:
 - 🤝 이 문서와 함께 쓰기 (0.7): [Hermes에 Claude Code를 OAuth로 붙이기 — 구독 한도로 무거운 작업 위임](../01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md) — 구독 한도로 위임하는 구성의 반대편 — 한도가 바닥날 때의 폴백
 - 🤝 이 문서와 함께 쓰기 (0.7): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](../01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — Phase 3 선택 항목 — 한도 소진 폴백 스위치
 - 🤝 이 문서와 함께 쓰기 (0.7): [Claude Code 실행 모드 정리 — 오토모드·플랜모드·`/model opusplan`](2026-11-11-claude-code-modes.md) — 모델·사용량 운용의 연장 — 한도가 바닥날 때
+- ↔️ 비교/대안으로 참조함 (0.7): [Claude Duet 실행·검증·비용 — 22종과 안티패턴 10종](../07-claude-duet-and-muse/2026-12-12-claude-duet-execution-and-cost.md) — 한도 소진 시 대응 — 듀엣은 음성 모드·Claude Code로 이어 가는 폴백이 있다
 
 <!-- GRAPH_LINKS_END -->

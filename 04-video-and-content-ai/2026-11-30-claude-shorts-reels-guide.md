@@ -171,5 +171,6 @@ Claude Code 데스크톱 앱 문서(`code.claude.com/docs/en/desktop`), 데스�
 - 🤝 이 문서와 함께 쓰기 (0.7): [클로드 코드 플러그인 34가지 — 설치 명령·저장소·라이선스 한 번에 (learn.bizni.us 원문 수록)](../02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) — HyperFrames·Remotion·whisper를 같은 클로드 코드 폴더 셋 위에서 쓰는 실제 작업 순서
 - 🤝 이 문서와 함께 쓰기 (0.7): [이어샷(Earshot) — 클로드에게 '귀'를 달아 효과음을 코드로 고르고 만들기 (learn.bizni.us 원문 수록)](2026-11-30-earshot-sfx-guide.md) — 원문이 브랜드 시트 항목으로 말한 '효과음'을 실제로 채우는 도구
 - 🤝 이 문서와 함께 쓰기 (0.7): [판촉 쇼츠 커스토머 페르소나 검수 — 렌더 전·후 2단계 품질 필터 설계](2026-12-01-shorts-customer-persona-review.md) — 스토리보드 승인처럼 '사람이 마지막에 보는' 자리를 페르소나 검수 뒤에 붙인다
+- 🤝 이 문서와 함께 쓰기 (0.7): [Meta Muse 운영 — SNS·숏폼·생활 대행 20종과 듀엣·피클·Claude Code 병행 패턴](../07-claude-duet-and-muse/2026-12-12-meta-muse-ops-and-duet-combo.md) — 숏폼은 대본·컷·자막 규약이 품질을 가른다 — 뮤즈는 생성, 클로드 코드는 편집 규약
 
 <!-- GRAPH_LINKS_END -->

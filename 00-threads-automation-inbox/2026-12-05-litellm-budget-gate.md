@@ -153,6 +153,7 @@ def gate(con, job, model, est: Decimal, *, day_limit: Decimal, month_limit: Deci
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.7): [오류를 안 내고 멈춘 외부 API가 30분 뒤 전체를 죽인다 — 타임아웃·서킷 브레이커·벌크헤드](2026-12-05-circuit-breaker-bulkhead.md) — 지출 상한과 실패 상한 — 같은 사고(무한 루프·재시도 폭주)를 다른 층에서 막는다
+- 🤝 이 문서와 함께 쓰기 (0.7): [Claude Duet 실행·검증·비용 — 22종과 안티패턴 10종](../07-claude-duet-and-muse/2026-12-12-claude-duet-execution-and-cost.md) — 호출 전 예산 게이트 — 듀엣은 작업 단위 비용이 안 보이므로 밖에서 원장을 잡는다
 - 🤝 이 문서와 함께 쓰기 (0.6): [프롬프트 캐시 운영 — 접두사 계약(조립)과 TTL 워밍(유지)의 경제학](2026-12-05-prompt-cache-operations.md) — 워밍은 돈을 쓰는 도구다 — 예산 상한과 킬 스위치가 함께 있어야 한다
 - 🤝 이 문서와 함께 쓰기 (0.5): ["돌았나"가 아니라 "무엇을 했나" — Langfuse v4를 OTLP로 받아 에이전트 트레이스 남기기](2026-12-05-langfuse-otlp-tracing.md) — 비용은 장부에서 막고, 트레이스에서 설명한다
 

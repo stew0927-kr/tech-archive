@@ -101,6 +101,7 @@ relations:
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [Meta Muse 운영 — SNS·숏폼·생활 대행 20종과 듀엣·피클·Claude Code 병행 패턴](../07-claude-duet-and-muse/2026-12-12-meta-muse-ops-and-duet-combo.md) — 발행은 공식 API·한도·계정 조건을 확인해야 한다 — 뮤즈의 '연결된 계정 발행'도 같은 제약을 받는다
 - 🤝 이 문서와 함께 쓰기 (0.8): [Make + Threads 공식 API로 자동 발행 — 권한과 2단계 게시](2026-12-03-threads-api-make-publish.md) — 같은 Meta 그래프 API 계열 — 컨테이너 생성 → publish 2단계 구조가 동일
 
 <!-- GRAPH_LINKS_END -->

@@ -1,6 +1,6 @@
 # 기술 아카이브 (tech-archive)
 
-스레드·레딧·인스타·커뮤니티에서 가져온 **AI·에이전트·자동화·인프라 기술 질문**과 그때의 조사·설계를 원본 캡처와 함께 정리한 개인 아카이브입니다. 날짜는 질문한 날(2026-11-11 ~ 2026-12-10) 기준입니다.
+스레드·레딧·인스타·커뮤니티에서 가져온 **AI·에이전트·자동화·인프라 기술 질문**과 그때의 조사·설계를 원본 캡처와 함께 정리한 개인 아카이브입니다. 날짜는 질문한 날(2026-11-11 ~ 2026-12-12) 기준입니다.
 
 **이 저장소는 "정답 문서"가 아니라 "그때 확인한 사실 + 내 환경에 붙이는 설계" 기록입니다.** 가격·한도·버전·정책은 문서의 `**날짜**` 시점 값이므로, 실제로 실행하기 전에는 각 문서 `## 참고 링크`의 원본에서 다시 확인하세요.
 
@@ -134,6 +134,12 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 
 | 지금 하려는 일 | 먼저 읽을 문서 |
 |---|---|
+| **"클로드 뮤즈"가 뭔지 / 듀엣과 뮤즈가 어떻게 다른지 / 한국에서 뭐가 안 되는지** | [duet-vs-muse-architecture](07-claude-duet-and-muse/2026-12-12-duet-vs-muse-architecture.md) → [control-room-duet-muse-judgment](07-claude-duet-and-muse/2026-12-12-control-room-duet-muse-judgment.md) |
+| **듀엣 첫 세팅**(메모리 청소·채널 조직도·거부 목록·스킬 이관·상임 규칙) | [claude-duet-setup-and-context](07-claude-duet-and-muse/2026-12-12-claude-duet-setup-and-context.md) |
+| **듀엣 사용량이 빨리 준다 / 루틴이 안 돌았다 / 태스크가 사라졌다** | [claude-duet-execution-and-cost](07-claude-duet-and-muse/2026-12-12-claude-duet-execution-and-cost.md) → [unattended-run-recovery](00-threads-automation-inbox/2026-12-05-unattended-run-recovery.md) |
+| **뮤즈 설치·AI 학습 옵트아웃·스페이스(대시보드) 만들기** | [meta-muse-setup-and-spaces](07-claude-duet-and-muse/2026-12-12-meta-muse-setup-and-spaces.md) |
+| **뮤즈로 SNS·숏폼·생활 잡무(구독·환불·보험) 맡기기** | [meta-muse-ops-and-duet-combo](07-claude-duet-and-muse/2026-12-12-meta-muse-ops-and-duet-combo.md) → [airtable-instagram-publish](00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md) |
+| **"듀엣·뮤즈 나왔는데 우리 에이전트 접을까"** — 창구 vs 대체 판단, Remote Control·예약 작업 흡수 | [control-room-duet-muse-judgment](07-claude-duet-and-muse/2026-12-12-control-room-duet-muse-judgment.md) → [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) |
 | **Threads에서 사람들이 에이전트를 실제로 쓰는 방식**을 한 번에 훑기(4계층·하네스·오케스트레이션·MCP 도구·실무 병목) | [threads-research-overview](00-threads-inbox/2026-12-02-threads-research-overview.md) → [agent-instruction-layer](00-threads-inbox/2026-12-02-agent-instruction-layer.md) |
 | **쓰레드 자동화 사례 16건**(수집·발행·모니터링·브라우저·엑셀·조용한 실패)에서 내 상황에 맞는 것 고르기 | [threads-automation-overview](00-threads-automation-inbox/2026-12-03-threads-automation-overview.md) → [unattended-run-recovery](00-threads-automation-inbox/2026-12-05-unattended-run-recovery.md) |
 | **SNS 자동 발행**(쓰레드·인스타)을 공식 API로 붙이기, 앱 심사·토큰에서 막혔을 때 | [threads-api-make-publish](00-threads-automation-inbox/2026-12-03-threads-api-make-publish.md) → [airtable-instagram-publish](00-threads-automation-inbox/2026-12-03-airtable-instagram-publish.md) |
@@ -199,10 +205,13 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | **오라클 서버·VPS** | [oracle-signup-card](05-infra-and-device/2026-11-28-oracle-signup-card.md) · [oracle-free-tier-risks](05-infra-and-device/2026-11-29-oracle-free-tier-risks.md) · [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) · [gcp-300-credit-and-oracle-arm64](05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [linux-server-docker-trina](05-infra-and-device/2026-11-27-linux-server-docker-trina.md) |
 | **폰 자동화** (갤럭시 S21) | [shizuku-autojs6](05-infra-and-device/2026-11-29-shizuku-autojs6.md) · [app-cloning-freeze](05-infra-and-device/2026-11-29-app-cloning-freeze.md) |
 | **개인 비서 앱**(로컬·서버) | [n8n-nod](01-agents-and-orchestration/2026-12-01-n8n-nod.md) · [openjarvis](01-agents-and-orchestration/2026-11-27-openjarvis.md) · [lablab-aigo20](01-agents-and-orchestration/2026-11-28-lablab-aigo20.md) |
+| **Claude Duet**(업무 비서) | [duet-vs-muse-architecture](07-claude-duet-and-muse/2026-12-12-duet-vs-muse-architecture.md) · [claude-duet-setup-and-context](07-claude-duet-and-muse/2026-12-12-claude-duet-setup-and-context.md) · [claude-duet-execution-and-cost](07-claude-duet-and-muse/2026-12-12-claude-duet-execution-and-cost.md) · [claude-code-local-limit-switch](02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md) |
+| **Meta Muse**(생활 비서) | [duet-vs-muse-architecture](07-claude-duet-and-muse/2026-12-12-duet-vs-muse-architecture.md) · [meta-muse-setup-and-spaces](07-claude-duet-and-muse/2026-12-12-meta-muse-setup-and-spaces.md) · [meta-muse-ops-and-duet-combo](07-claude-duet-and-muse/2026-12-12-meta-muse-ops-and-duet-combo.md) |
+| **자체 환경 유지 vs 호스티드 제품 흡수** 판단 | [control-room-duet-muse-judgment](07-claude-duet-and-muse/2026-12-12-control-room-duet-muse-judgment.md) · [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) · [claude-7-agent-patterns](01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md) |
 
 ## 문서 관계 지도 (Knowledge Graph)
 
-문서 152개는 서로 **관계(relations)** 로 이어져 있습니다.
+문서 158개는 서로 **관계(relations)** 로 이어져 있습니다.
 
 | `type` | 뜻 | 기본 `weight` |
 |---|---|---|
@@ -228,10 +237,10 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 
 | 항목 | 값 |
 |---|---|
-| 기간 | 2026-11-11 ~ 2026-12-10 |
-| 문서 수 | **152** (검수 대기 `00-threads-inbox/` 25개 + `00-threads-automation-inbox/` 61개 포함) |
-| 카테고리 | 6개 + 검수 대기 2개 |
-| 문서 관계 | **489개** — `synergy` 288 · `alternative` 76 · `guards` 73 · `depends_on` 52 |
+| 기간 | 2026-11-11 ~ 2026-12-12 |
+| 문서 수 | **158** (검수 대기 `00-threads-inbox/` 25개 + `00-threads-automation-inbox/` 61개 포함) |
+| 카테고리 | 7개 + 검수 대기 2개 |
+| 문서 관계 | **516개** — `synergy` 299 · `alternative` 80 · `guards` 78 · `depends_on` 58 · `replaces` 1 |
 | 미연결 문서 | 1개 (`github-device-auth`) |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
@@ -245,6 +254,7 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 - [`04-video-and-content-ai/`](04-video-and-content-ai/) **영상·콘텐츠 AI** — Higgsfield·OpenDesign·Isom Studio·papercraft 쇼츠 파이프라인·클로드 코드 릴스 편집 가이드·Earshot 효과음·판촉 쇼츠 페르소나 검수 (7개)
 - [`05-infra-and-device/`](05-infra-and-device/) **인프라 & 디바이스** — 오라클 클라우드·GCP `$300` 크레딧·VPS·도커·Cloudflare·맥미니·안드로이드 기기 자동화 (12개)
 - [`06-tools-and-ui/`](06-tools-and-ui/) **툴 & 기타** — 자동화 경계/정책, 코드 구조 원칙, UI·모션 레퍼런스 수집, 캠포 UI 레퍼런스(Spotted in Prod), HTML 갤러리 보드 검수 (5개)
+- [`07-claude-duet-and-muse/`](07-claude-duet-and-muse/) **Claude Duet & Meta Muse** — 실체 규명(뮤즈는 메타 제품·Claude Muse 부재)·오해 교정 8건, Duet 세팅 19종(메모리·채널 조직도·거부 목록·스킬 이관), Duet 실행·검증·비용 22종 + 안티패턴 10종, Muse 세팅·프라이버시·스페이스 18종, Muse SNS·숏폼·생활 대행 20종 + 병행 패턴 6종, control-room 대체 판단(근거 6 + 흡수 2단계) (6개)
 
 ## 에이전트 & 오케스트레이션 (01-agents-and-orchestration)
 
@@ -295,6 +305,19 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 2026-12-01 | [playwright-vs-playwriter](02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) | Playwright(격리 headless·CI·서버) vs Playwriter(내 크롬 탭·`localhost:19988`·`execute` 하나), 둘 다 MCP보다 CLI+skill — WSL2 릴레이·프롬프트 인젝션 주의 | — |
 | 2026-12-01 | [cli-anything](02-claude-code-and-mcp/2026-12-01-cli-anything.md) | `CLI-Anything` — GUI 데스크톱 앱을 에이전트용 CLI로 변환·설치(`CLI-Hub` 메타 스킬 권장, 7단계 자동 생성은 토큰 소모 큼) | — |
 | 2026-12-01 | [chrome-devtools-mcp-autoconnect](02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md) | Chrome DevTools MCP `--autoConnect`(npm 1.14.0) — Chrome 144+ `chrome://inspect` 토글로 내 로그인 크롬에 붙어 탭·네트워크·콘솔·성능 트레이스를 클로드 코드로, 단 연결마다 60초 승인 팝업·프로필 전체 노출 → PC 앞 디버깅용 | ✅ |
+
+## Claude Duet & Meta Muse (07-claude-duet-and-muse)
+
+2026-12-12 조사. A(한국어 Threads·한국어 웹) · B(영어권 Threads·심화 워크플로) · C(뮤즈 한·영) · D(자체 환경 비교) 네 팀 보고서에서 **중복을 합쳐 69종**(카탈로그 63 + 병행 패턴 6)으로 정리했습니다. 원자료: `downloads/duet-muse-research-A.md`~`D.md`.
+
+| 날짜 | 문서 | 한 줄 요약 | 캡처 |
+|---|---|---|---|
+| 2026-12-12 | [duet-vs-muse-architecture](07-claude-duet-and-muse/2026-12-12-duet-vs-muse-architecture.md) | 뮤즈는 **메타** 생활 에이전트(12-10 한국), 듀엣은 **앤트로픽** 업무 에이전트(12-10 대기 폐지·153개국) — "Claude Muse"는 없음, 오해 8건 교정, 공식 숨은 기능 13 | — |
+| 2026-12-12 | [claude-duet-setup-and-context](07-claude-duet-and-muse/2026-12-12-claude-duet-setup-and-context.md) | 메모리 청소 → 컨텍스트 인터뷰 → 채널 조직도 → 거부 목록 → claude.ai 스킬 이관 19종(A·B 통합, 프롬프트 5종) | — |
+| 2026-12-12 | [claude-duet-execution-and-cost](07-claude-duet-and-muse/2026-12-12-claude-duet-execution-and-cost.md) | 루틴 5부작·태스크 하이진·실행 검증 22종 + 안티패턴 10종 — 첫날 $168.93·주간 13%, 5시간 한도 아닌 **주간 한도**를 먹는다 | — |
+| 2026-12-12 | [meta-muse-setup-and-spaces](07-claude-duet-and-muse/2026-12-12-meta-muse-setup-and-spaces.md) | Secure VM·Sentinel·프라이버시 3설정(앱·데스크톱 각각 끄기)·사이드채팅·스페이스 18종, 한국 실패 지점 | — |
+| 2026-12-12 | [meta-muse-ops-and-duet-combo](07-claude-duet-and-muse/2026-12-12-meta-muse-ops-and-duet-combo.md) | 인스타 저장 정리·공식 5용도·생활 어드민·숏폼 5단계·카드뉴스 20종 + 듀엣/피클/Claude Code 병행 6패턴과 발행 주의(플랫폼별·429·좋아요 불가) | — |
+| 2026-12-12 | [control-room-duet-muse-judgment](07-claude-duet-and-muse/2026-12-12-control-room-duet-muse-judgment.md) | **대체 불가** 근거 6(API·로컬·증거·무료·과제·사설망) — 창구로만 쓰고, 무인 실행은 **Remote Control → 예약 작업 `/fire`** 2단계로 흡수 | — |
 
 ## 모델 & API (03-models-and-apis)
 
