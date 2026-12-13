@@ -212,6 +212,8 @@ python -m hobble_audit report  --markdown reports/audit.md --json reports/audit.
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🔗 이 문서를 선행 조건으로 참조함 (0.8): [쓰레드 자동화 인덱스 — 메모리 수명·컨텍스트 손실신고·하네스 채점·사건 깨우기 5문서 (2026-12-14)](2026-12-14-threads-automation-overview.md) — 이번 창의 1번 흐름(덜어내기)은 12-10 문서가 세운 틀 — 이번 회차는 그 틀에 채점(ASSAY·/doctor)을 붙인다
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [하네스 편집을 채점하는 법 — ASSAY 페어 테스트, verification loop 5문, `/doctor` 실비용 감사](2026-12-14-assay-harness-eval-verification-loop.md) — "지우기 전에 측정한다"는 원칙에 채점 절차를 붙인다 — ASSAY는 규칙 삭제를 가설로 실행하는 방법이고 /doctor는 그 측정의 첫 숫자를 준다
 - 🛡️ 이 문서를 안전장치로 참조함 (0.8): [Claude Duet 세팅 — 메모리 청소·채널 조직도·거부 목록·스킬 이관 19종](../07-claude-duet-and-muse/2026-12-12-claude-duet-setup-and-context.md) — 상임 규칙에 MUST/IMPORTANT·매 단계 리뷰·강제 위임을 넣으면 비용만 는다(공식 실측) — 규칙은 완료 기준과 금지로 쓴다
 - ↔️ 비교/대안으로 참조함 (0.6): [Everything Claude Code(ECC) — 계획→테스트→리뷰→기억 루프를 플러그인 하나로 묶은 종합 하네스 팩](../02-claude-code-and-mcp/2026-12-12-everything-claude-code-ecc.md) — ECC는 규칙·훅·서브에이전트를 '더하는' 쪽 — 안티패턴 9종은 '덜어내는' 쪽이라 같은 주제의 반대 방향
 

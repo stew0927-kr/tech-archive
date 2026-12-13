@@ -146,6 +146,7 @@ Anthropic이 **자기 모델**로 돌린 평가다(타사 모델 없음). 포켓
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.8): [지식의 네 층 — '학습'이라는 단어가 감추는 수명 차이](2026-12-02-knowledge-layers-learning-word.md) — 층위(이 문서)와 선별 기준(저 문서)은 한 세트 — 남는 것 중 무엇을 남길지
+- 🤝 이 문서와 함께 쓰기 (0.6): [기억은 저장이 아니라 학습 루프 — Hindsight(세션에서 배우는 메모리)·GBrain(도구 사이 평문 공유)](../00-threads-automation-inbox/2026-12-14-hindsight-gbrain-learning-memory.md) — 413개 노트 1배지 vs 9개 4배지 — 학습 루프가 늘리기만 하면 선별이 무너진다는 기존 결론의 보강
 - 🛡️ 이 문서를 안전장치로 참조함 (0.4): [Anthropic Contextual Retrieval — 청크마다 50~100토큰 문맥, 그리고 문맥 BM25](../00-threads-automation-inbox/2026-12-05-contextual-retrieval-chunking.md) — 무엇을 기억할지 고르는 규칙과 무엇을 색인할지 고르는 규칙은 다르다
 
 <!-- GRAPH_LINKS_END -->

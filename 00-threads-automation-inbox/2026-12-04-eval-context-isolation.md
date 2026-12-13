@@ -119,5 +119,6 @@ claude --bare --strict-mcp-config \
 
 - 🔗 이 문서를 선행 조건으로 참조함 (0.8): [테스트 통과 ≠ 머지 가능 — 400개 중 172개(43%)와 동결 평가셋](2026-12-04-merge-ready-eval-set.md) — 평가셋을 돌리는 채점자가 작업자의 기억·지시문을 물려받으면 점수가 오염된다 — 격리가 선행 조건
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 자동화 인덱스 — 검증·완료조건 8건 + 개발자 파이프라인 8건 (2026-12-04)](2026-12-04-threads-automation-overview.md) — 검증 계층 갈래의 정본 — 심판의 context를 끊는 실행 플래그
+- 🤝 이 문서와 함께 쓰기 (0.6): [하네스 편집을 채점하는 법 — ASSAY 페어 테스트, verification loop 5문, `/doctor` 실비용 감사](2026-12-14-assay-harness-eval-verification-loop.md) — 같은 실패를 재생하려면 검증자 컨텍스트가 격리돼야 한다 — 격리 없으면 페어 비교가 오염된다
 
 <!-- GRAPH_LINKS_END -->

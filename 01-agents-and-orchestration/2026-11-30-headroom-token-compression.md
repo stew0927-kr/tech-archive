@@ -236,6 +236,7 @@ def ask_neon(log_text: str, question: str) -> str:
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- ↔️ 비교/대안으로 참조함 (0.8): [압축은 손실을 신고하는 계약이 된다 — Pithio 3레벨 자기신고·handle 복구, Context Mode FTS5·Code Mode(ELv2)](../00-threads-automation-inbox/2026-12-14-pithio-context-mode-loss-disclosure.md) — headroom은 호출 직전 로그·JSON을 가역 압축 — Pithio는 압축 결과가 자기 손실 수준을 신고하고 원문 handle로 되찾는 계약을 더한다
 - 🤝 이 문서와 함께 쓰기 (0.7): [에이전트 거버넌스 — 대장·중단 조건·비용 한도·섀도 탐지](../00-threads-inbox/2026-12-02-agent-governance-registry.md) — 토큰 절감의 실제 수단 — 모델 교체보다 반복 호출 제거·캐시·프롬프트 다이어트가 먼저
 - 🤝 이 문서와 함께 쓰기 (0.7): [기억 계층 — 쓰기는 한 곳(SSOT), 읽기는 뷰](../00-threads-inbox/2026-12-02-agent-memory-ssot.md) — 컨텍스트 예산을 아끼는 압축 계층 — 이 문서는 '무엇을 남길지'의 상위 규칙
 - 🤝 이 문서와 함께 쓰기 (0.7): [모델 라우팅과 캐시 경계 — 모델을 바꾸지 말고 세션을 나눈다, 그리고 '스위치 세금'](../00-threads-inbox/2026-12-02-model-routing-cache-boundary.md) — 같은 토큰 예산의 다른 절단면 — 압축(보내는 양) vs 캐시(다시 읽는 양)

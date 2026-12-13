@@ -109,6 +109,7 @@ funes mcp                 # MCP 클라이언트로 붙일 때
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.8): [RAG in a Trenchcoat(Bridge) — "복잡한 메모리 장치가 값을 못 한다"는 반증 실험](2026-12-05-minimal-memory-bridge.md) — 원문 보존·출처·하이브리드 검색이라는 결론이 같다 — Bridge는 그 최소 구현이다
+- 🤝 이 문서와 함께 쓰기 (0.7): [기억은 저장이 아니라 학습 루프 — Hindsight(세션에서 배우는 메모리)·GBrain(도구 사이 평문 공유)](2026-12-14-hindsight-gbrain-learning-memory.md) — funes는 결정론 인제스트로 "원문을 지킨다" — Hindsight는 "세션에서 배운 것을 정리해 다음에 쓴다"로 같은 문제의 다른 반쪽
 - 🤝 이 문서와 함께 쓰기 (0.6): [Anthropic Contextual Retrieval — 청크마다 50~100토큰 문맥, 그리고 문맥 BM25](2026-12-05-contextual-retrieval-chunking.md) — 청크 앞에 '이 청크가 무엇인지'를 붙이는 인제스트 규칙이 공통이다
 - ↔️ 비교/대안으로 참조함 (0.6): [계층형 메모리 L0→L3 + BM25·벡터·RRF — TencentDB Agent Memory](2026-12-05-hierarchical-memory-l0-l3.md) — 단일 바이너리(개인·로컬) vs 3서비스 팀 스택 — 설치 무게가 다르다
 

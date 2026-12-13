@@ -135,6 +135,7 @@ relations:
 
 - 🔗 이 문서를 선행 조건으로 참조함 (1.0): [에이전트 환경 통합 로드맵 — Phase 0~4 적용 순서와 의존성](2026-11-30-agent-architecture-roadmap.md) — Phase 1 작업대(herdr) 선택의 근거
 - 🤝 이 문서와 함께 쓰기 (0.8): [멀티에이전트 오케스트레이션 — 토폴로지·조정·재개·프로토콜·팬아웃·프레임워크](../00-threads-inbox/2026-12-02-multi-agent-orchestration-topology.md) — 팬아웃 실행면(pane·worktree)의 선택 근거
+- 🤝 이 문서와 함께 쓰기 (0.7): [시간이 아니라 사건으로 깨우고, 멈춘 작업은 이어서 — MCP Events(SEP-3415)·재개 기능, 스웜 실행 증거, Codex 0.175.0 파괴적 변경](../00-threads-automation-inbox/2026-12-14-long-run-wake-mcp-events-swarm.md) — 기존 문서는 herdr가 "무엇인가" — herdr-swarm-kit은 같은 도구로 끝까지 돌린 실행 증거와 부품 명세
 - 🤝 이 문서와 함께 쓰기 (0.7): [피클·대시보드 비동기 공유 창구와 다중 에이전트 선점(inbox) 프로토콜](2026-11-29-async-agent-inbox-protocol.md) — 선점(claim) 창구를 herdr 작업대 위에서 돌리는 조합
 - 🤝 이 문서와 함께 쓰기 (0.7): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](2026-11-30-claude-7-agent-patterns.md) — 병렬 패턴을 실제로 굴리는 작업대(herdr pane) 선택 근거
 - 🤝 이 문서와 함께 쓰기 (0.7): [Antigravity 약관 6조 개정(2026-12-01) — agy를 다른 에이전트가 부려도 된다, 단 "원본 모델 프록시"는 금지](2026-12-01-antigravity-terms-update.md) — herdr-mcp로 agy pane에 일을 넣는 구성이 '하위 에이전트로 호출'로 허용됨

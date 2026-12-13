@@ -163,6 +163,7 @@ Anthropic의 멀티에이전트 리서치 시스템은 서브에이전트가 깊
 - 🔗 이 문서를 선행 조건으로 참조함 (0.9): [지식의 네 층 — '학습'이라는 단어가 감추는 수명 차이](2026-12-02-knowledge-layers-learning-word.md) — '어디에 저장하나' 전에 '무엇이 세션 밖에 남나'를 정하는 층위 구분
 - 🤝 이 문서와 함께 쓰기 (0.9): [기억은 무엇을 남길까 — 413개 노트가 배지 1개, 9개가 배지 4개](2026-12-02-agent-memory-salience.md) — 저장 위치(SSOT)의 다음 질문 — 그 한 곳에 무엇을 남길 것인가
 - 🤝 이 문서와 함께 쓰기 (0.8): [컴팩션 정책 — 400K 기본값·13K 버퍼, 그리고 "폴딩 > 컴팩션"](2026-12-02-compaction-policy-folding.md) — 압축에서 무엇을 보존할지 — SSOT의 '숫자·출처 보존' 규칙이 여기서 실행된다
+- 🤝 이 문서와 함께 쓰기 (0.7): [기억은 지우지 말고 표시하고 감쇠시킨다 — PostgreSQL 툼스톤·반감기 신호·주입 게이트](../00-threads-automation-inbox/2026-12-14-memory-lifecycle-tombstone-half-life.md) — SSOT 원칙(쓰기는 한 곳)에 "덮어쓰지 않고 표시한다"를 더하면 충돌 이력이 남는다
 - 🤝 이 문서와 함께 쓰기 (0.7): [결정 검토 — AI를 결정 심판이 아니라 반대변인으로 쓰는 3규칙과 그 반론](2026-12-02-decision-review-anti-sycophancy.md) — decisions.md는 '결정의 SSOT' — 기억 계층의 쓰기 원칙을 결정 기록에 적용
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 리서치 인덱스 — 3갈래 13문서 + 추가 4갈래 12문서 (2026-12-02)](2026-12-02-threads-research-overview.md) — ② 기억 계층 상세
 - ↔️ 비교/대안으로 참조함 (0.4): [자동화 상태를 SQLite 한 파일로 — WAL·Litestream 백업·내구성 워크플로](../00-threads-automation-inbox/2026-12-04-sqlite-durable-workflow-state.md) — 메모리(무엇을 기억하나)와 작업 상태(어디까지 갔나)는 다른 문제 — 같은 SQLite로 섞지 않는다

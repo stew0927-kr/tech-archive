@@ -119,4 +119,8 @@ relations:
 - 🤝 함께 쓰기 (0.7): [클로드 CLI를 서버에 설치하기 — 비대화형(`claude -p`) 모드](../02-claude-code-and-mcp/2026-11-20-claude-cli-noninteractive.md) — 원샷 `claude -p`는 태스크를 받지 못한다 — 비대화형 실행 형태와 직접 맞물림
 - 🤝 함께 쓰기 (0.7): ["MCP 시대가 끝나가고 있다" — Code Mode와 Programmatic Tool Calling](../02-claude-code-and-mcp/2026-11-27-mcp-code-mode.md) — MCP 툴 표면을 줄이는 Code Mode와, 느린 툴을 백그라운드로 넘기는 Tasks의 결합
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.7): [시간이 아니라 사건으로 깨우고, 멈춘 작업은 이어서 — MCP Events(SEP-3415)·재개 기능, 스웜 실행 증거, Codex 0.175.0 파괴적 변경](../00-threads-automation-inbox/2026-12-14-long-run-wake-mcp-events-swarm.md) — MCP Tasks는 2분 초과 도구를 백그라운드로 — SEP-3415는 스펙이 "스스로 시작한 장기 작업은 Events가 아니라 Tasks"라고 역할을 나눈다
+
 <!-- GRAPH_LINKS_END -->

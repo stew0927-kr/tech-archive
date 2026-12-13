@@ -235,6 +235,7 @@ relations:
 - 🤝 이 문서와 함께 쓰기 (0.7): [headroom — LLM에 보내기 전 긴 로그·JSON을 가역 압축 (Neon $10 API · Hermes 적용)](2026-11-30-headroom-token-compression.md) — Phase 2(control-room 라우터)에서 압축 단계를 끼우는 위치
 - 🤝 이 문서와 함께 쓰기 (0.7): [GCP $300 환영 크레딧 90일 활용 가이드 — 서울 리전 비용 계산과 오라클 ARM64 A1 비교](../05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md) — Phase 0(오라클 A1 미확보)의 임시 서버로 Compute Engine을 쓰는 선택지
 - 🔗 이 문서를 선행 조건으로 참조함 (0.6): [자동화를 갈아탄 첫날 — "끈 것만 있고 켠 게 없었다"](../00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md) — Phase 2 게이트에 '스케줄 존재·enabled 확인'을 넣는 근거
+- 🤝 이 문서와 함께 쓰기 (0.6): [쓰레드 자동화 인덱스 — 메모리 수명·컨텍스트 손실신고·하네스 채점·사건 깨우기 5문서 (2026-12-14)](../00-threads-automation-inbox/2026-12-14-threads-automation-overview.md) — 5문서를 Phase에 붙이는 순서표 — 이번 회차는 Phase 1~4에 걸쳐 있다
 - 🤝 이 문서와 함께 쓰기 (0.6): [ServerBench — 에이전트가 만든 것을 어떻게 채점할 것인가 (33회 중 22회만 검증 통과)](../00-threads-inbox/2026-12-02-serverbench-agent-eval.md) — 평가 하네스는 Phase 2 이후 '측정' 단계의 도구
 - 🔗 이 문서를 선행 조건으로 참조함 (0.3): [소형 92.13% vs 대형 90.70% — 모델보다 하네스, 증류보다 라우팅](../00-threads-automation-inbox/2026-12-04-small-model-harness-first.md) — Phase 3(라우팅·비용)의 순서를 '계측 → 라우팅'으로 유지하는 근거
 - ↔️ 비교/대안으로 참조함 (0.3): [지식 그래프(relations) — 문서끼리 관계를 적어 에이전트가 최신 문서를 스스로 찾게 하기](2026-11-30-knowledge-graph-relations.md) — 로드맵이 '적용 순서'라면 이 문서는 '문서 탐색 순서'

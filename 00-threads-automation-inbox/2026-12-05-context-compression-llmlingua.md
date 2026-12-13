@@ -106,6 +106,7 @@ prompt = f"{SYSTEM}\n\n[CONTEXT]\n{compressed_ctx}\n\n[QUESTION]\n{QUERY}"
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🤝 이 문서와 함께 쓰기 (0.7): [압축은 손실을 신고하는 계약이 된다 — Pithio 3레벨 자기신고·handle 복구, Context Mode FTS5·Code Mode(ELv2)](2026-12-14-pithio-context-mode-loss-disclosure.md) — LLMLingua는 검색 문맥을 토큰 단위로 제거 — 이 문서는 "무엇을 생략했는지 말하게 하는" 형식이 빠져 있던 반쪽을 채운다
 - ↔️ 비교/대안으로 참조함 (0.5): [SpecCompact — 요약 슬롯을 병렬로 초안하고 타깃 모델이 줄 단위로 검증하는 세션 압축](2026-12-05-spec-compaction-slots.md) — 문맥을 '보내기 전에' 줄이는 압축과 대화를 '요약해 대체하는' 압축은 다른 층
 
 <!-- GRAPH_LINKS_END -->

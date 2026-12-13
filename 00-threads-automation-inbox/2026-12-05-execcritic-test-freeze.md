@@ -115,6 +115,7 @@ relations:
 - 🤝 이 문서와 함께 쓰기 (0.7): [open-code-review — 결정론 파이프라인 + LLM 리뷰, 토큰 1/9에 정밀도 우선](2026-12-05-open-code-review-hybrid.md) — 리뷰(무엇이 문제인가)와 검증(테스트로 증명)이 짝을 이룬다
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 자동화 인덱스 — 토큰·메모리·개발 루프·수집·무인 운영 26건 (2026-12-05)](2026-12-05-threads-automation-overview.md) — 개발 루프 갈래의 정본 — 테스트를 쓰는 자와 고치는 자의 분리
 - 🔗 이 문서를 선행 조건으로 참조함 (0.6): [PDD Kit — 코드 리뷰를 '의도 리뷰'로, 조항마다 변이를 심어 증명을 시험한다](2026-12-05-pdd-kit-mutation-proof.md) — 동결된 테스트가 있어야 '변이를 잡는가'를 물을 수 있다
+- 🤝 이 문서와 함께 쓰기 (0.6): [하네스 편집을 채점하는 법 — ASSAY 페어 테스트, verification loop 5문, `/doctor` 실비용 감사](2026-12-14-assay-harness-eval-verification-loop.md) — 테스트를 쓰는 자와 고치는 자의 분리 — 한계를 낮춰 통과시키지 않게 만드는 장치가 채점에도 필요하다
 - 🛡️ 이 문서를 안전장치로 참조함 (0.4): [dmux — tmux 패널마다 git worktree 하나, 에이전트 11종을 병렬로](2026-12-05-git-worktree-parallel-agents.md) — 병렬 작업이 늘면 '누가 테스트를 고쳤나'를 더 강하게 막아야 한다
 
 <!-- GRAPH_LINKS_END -->

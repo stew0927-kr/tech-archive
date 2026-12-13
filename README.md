@@ -1,6 +1,6 @@
 # 기술 아카이브 (tech-archive)
 
-스레드·레딧·인스타·커뮤니티에서 가져온 **AI·에이전트·자동화·인프라 기술 질문**과 그때의 조사·설계를 원본 캡처와 함께 정리한 개인 아카이브입니다. 날짜는 질문한 날(2026-11-11 ~ 2026-12-12) 기준입니다.
+스레드·레딧·인스타·커뮤니티에서 가져온 **AI·에이전트·자동화·인프라 기술 질문**과 그때의 조사·설계를 원본 캡처와 함께 정리한 개인 아카이브입니다. 날짜는 질문한 날(2026-11-11 ~ 2026-12-14) 기준입니다.
 
 **이 저장소는 "정답 문서"가 아니라 "그때 확인한 사실 + 내 환경에 붙이는 설계" 기록입니다.** 가격·한도·버전·정책은 문서의 `**날짜**` 시점 값이므로, 실제로 실행하기 전에는 각 문서 `## 참고 링크`의 원본에서 다시 확인하세요.
 
@@ -60,10 +60,11 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 
 ## 00-threads-automation-inbox (검수 대기)
 
-**쓰레드 자동화 사례 58건**을 개별 문서로 둔 **검수 대기 폴더**입니다(인덱스 3 포함 61문서) — 2026-12-03: ① 콘텐츠·SNS·뉴스레터·수집/모니터링·노코드(8건) ② AI·MCP·CLI·브라우저/업무 자동화(7건 — '조용한 실패'는 12-05의 무인 운영 문서로 통합) / 2026-12-04: ③ 에이전트 검증·완료조건·이관(8건) ④ 개발자 파이프라인(CI 게이트·PDF 파싱·서버 감시·SQLite 상태·시각 회귀·훅·링크 검사·웹앱 MCP, 8건) / 2026-12-05: ⑤ 토큰 절감 5건(접두사 캐시+TTL 워밍, 의미 캐시, LLMLingua, llama-bench, target-size) ⑥ 에이전트 기억·검색(6건 — funes, L0~L3, 문맥 청킹, Bridge, SpecCompact, 코드 그래프 색인) ⑦ 개발 루프(테스트 동결·리뷰·워크트리·변이, 4건) ⑧ 수집·검증·스트리밍(5건) ⑨ 무인 운영(4건) ⑩ 추가 편입 2건(AI UX 시뮬레이션, DynamoDB LLM Wiki) / 2026-12-10: 하네스 안티패턴·덜어내기(1건). 4섹션 + `relations` + 2줄 메타데이터 형식을 따르고 `build_graph.py` 검증을 통과하지만 아직 카테고리로 옮기지 않았습니다.
+**쓰레드 자동화 사례 63건**을 개별 문서로 둔 **검수 대기 폴더**입니다(인덱스 4 포함 67문서) — 2026-12-03: ① 콘텐츠·SNS·뉴스레터·수집/모니터링·노코드(8건) ② AI·MCP·CLI·브라우저/업무 자동화(7건 — '조용한 실패'는 12-05의 무인 운영 문서로 통합) / 2026-12-04: ③ 에이전트 검증·완료조건·이관(8건) ④ 개발자 파이프라인(CI 게이트·PDF 파싱·서버 감시·SQLite 상태·시각 회귀·훅·링크 검사·웹앱 MCP, 8건) / 2026-12-05: ⑤ 토큰 절감 5건(접두사 캐시+TTL 워밍, 의미 캐시, LLMLingua, llama-bench, target-size) ⑥ 에이전트 기억·검색(6건 — funes, L0~L3, 문맥 청킹, Bridge, SpecCompact, 코드 그래프 색인) ⑦ 개발 루프(테스트 동결·리뷰·워크트리·변이, 4건) ⑧ 수집·검증·스트리밍(5건) ⑨ 무인 운영(4건) ⑩ 추가 편입 2건(AI UX 시뮬레이션, DynamoDB LLM Wiki) / 2026-12-10: 하네스 안티패턴·덜어내기(1건) / 2026-12-14: 기억 수명주기(툼스톤·반감기·주입 게이트), Hindsight·GBrain(학습하는 기억), Pithio·Context Mode(손실 자기신고), ASSAY·verification loop(하네스 편집 채점), 사건 깨우기·재개·스웜(MCP Events·Codex 0.175.0) 5건 + 인덱스. 4섹션 + `relations` + 2줄 메타데이터 형식을 따르고 `build_graph.py` 검증을 통과하지만 아직 카테고리로 옮기지 않았습니다.
 
-- **먼저 볼 문서(최신)**: [쓰레드 자동화 인덱스 2026-12-05](00-threads-automation-inbox/2026-12-05-threads-automation-overview.md) — 26문서 비교표·교차 결론 6문장·4주 적용 순서·원자료가 엇갈리는 지점·남은 미확인 18개
-- **먼저 볼 문서(전 회차)**: [쓰레드 자동화 인덱스 2026-12-04](00-threads-automation-inbox/2026-12-04-threads-automation-overview.md) — 16건 비교표·교차 결론 6문장·4주 적용 순서·남은 미확인 8개 · [2026-12-03](00-threads-automation-inbox/2026-12-03-threads-automation-overview.md) — 소스·발행·수집 16건
+- **먼저 볼 문서(최신)**: [쓰레드 자동화 인덱스 2026-12-14](00-threads-automation-inbox/2026-12-14-threads-automation-overview.md) — 67건 지도·이번 창의 흐름 6가지·편입 5문서 인덱스·게시글과 1차 출처가 어긋난 3건·미확인 12개
+- **먼저 볼 문서(전 회차)**: [쓰레드 자동화 인덱스 2026-12-05](00-threads-automation-inbox/2026-12-05-threads-automation-overview.md) — 26문서 비교표·교차 결론 6문장·4주 적용 순서·원자료가 엇갈리는 지점·남은 미확인 18개
+- **그 이전 인덱스**: [쓰레드 자동화 인덱스 2026-12-04](00-threads-automation-inbox/2026-12-04-threads-automation-overview.md) — 16건 비교표·교차 결론 6문장·4주 적용 순서·남은 미확인 8개 · [2026-12-03](00-threads-automation-inbox/2026-12-03-threads-automation-overview.md) — 소스·발행·수집 16건
 - **원자료**(저장소 밖 작업 폴더): `downloads/threads_auto_1.md`·`threads_auto_2.md`(2026-12-03) · `downloads/threads_auto_20261204_1.md`(에이전트 운영·검증 8건, 로그인 세션 읽기 전용) · `downloads/threads_auto_20261204_2.md`(개발자 자동화 8건, 공개 페이지만) · `downloads/threads_20261205_1.md`~`_5.md`(2026-12-05 5회차 27건, 공개 페이지만·읽기 전용)
 - **관통 결론**: 소스는 RSS·공식 API로 통일 · 발행은 공식 API가 있는 곳만 · 개인 Gmail은 발행기가 아니다 · 노코드 비용은 호출 수 · 모니터링은 전용 도구 · 브라우저 자동화는 세션에서 멈춘다 · **실패는 오류가 아니라 0건으로 온다** · 토큰은 재사용·압축·로컬로 나눠 아낀다 · 기억은 원문과 출처가 요약보다 안전하다 · **가드는 비싼 단계 앞에 둔다**
 
@@ -129,6 +130,13 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | 2026-12-05 | [unattended-run-recovery](00-threads-automation-inbox/2026-12-05-unattended-run-recovery.md) | 무인 운영(12-03 '조용히 비는 큐' 통합) — 3중 계측(ping·건수 대조·실물 확인) + 워치독·저널 재개·승인 대기 상한 | `01-agents-and-orchestration/` |
 | 2026-12-05 | [ai-ux-simulation-agents](00-threads-automation-inbox/2026-12-05-ai-ux-simulation-agents.md) | 페르소나 에이전트로 UX 측정 — 도달 여부·행동 수·멈칫한 지점, 실제 브라우저 과제 | `06-tools-and-ui/` |
 | 2026-12-05 | [llm-wiki-on-dynamodb](00-threads-automation-inbox/2026-12-05-llm-wiki-on-dynamodb.md) | 마크다운 위키 → DynamoDB — 문서=아이템·링크=인접 리스트·태그=GSI, 동시 쓰기·링크 순회 | `01-agents-and-orchestration/` |
+| 2026-12-10 | [unhobbling-agent-harnesses](00-threads-automation-inbox/2026-12-10-unhobbling-agent-harnesses.md) | 하네스는 덜어낼 때 빨라진다 — 안티패턴 9종·감사 명령 2개, 44티켓 벤치마크의 한계 | `01-agents-and-orchestration/` |
+| 2026-12-14 | [threads-automation-overview](00-threads-automation-inbox/2026-12-14-threads-automation-overview.md) | 2026-12-14 67건 인덱스 — 흐름 6가지·편입 5문서·1차 출처와 어긋난 3건·미확인 12개 | `01-agents-and-orchestration/` |
+| 2026-12-14 | [memory-lifecycle-tombstone-half-life](00-threads-automation-inbox/2026-12-14-memory-lifecycle-tombstone-half-life.md) | 기억 수명주기 — 툼스톤·반감기(90/14/30일)·pre-top_k 2.64배, 하드 억제 100→28.6%, 97.44%는 baseline 96.2% 대비 +1.3점 | `01-agents-and-orchestration/` |
+| 2026-12-14 | [hindsight-gbrain-learning-memory](00-threads-automation-inbox/2026-12-14-hindsight-gbrain-learning-memory.md) | 학습하는 기억 — Hindsight(세션 시드·reflect·자동 retain, 72,497★) + GBrain 평문 공유·레포별 신뢰 3단 | `01-agents-and-orchestration/` |
+| 2026-12-14 | [pithio-context-mode-loss-disclosure](00-threads-automation-inbox/2026-12-14-pithio-context-mode-loss-disclosure.md) | 압축은 손실을 신고하는 계약 — Pithio 3레벨+handle, Context Mode FTS5·Code Mode(ELv2, 99.4%) | `01-agents-and-orchestration/` |
+| 2026-12-14 | [assay-harness-eval-verification-loop](00-threads-automation-inbox/2026-12-14-assay-harness-eval-verification-loop.md) | 하네스 편집 채점 — ASSAY 페어 ON/OFF·게이트(P≥0.9·+5.6), `/doctor`(미사용 스킬 16개 ≈ 2k 토큰/세션) | `01-agents-and-orchestration/` |
+| 2026-12-14 | [long-run-wake-mcp-events-swarm](00-threads-automation-inbox/2026-12-14-long-run-wake-mcp-events-swarm.md) | 사건으로 깨우기 — SEP-3415·Wakeshift·CC `p` 재개·Hermes auto_resume, 스웜 2h24m/136posts, Codex 0.175.0 제거 | `01-agents-and-orchestration/` |
 
 ## 상황별 인덱스 (When to Read Matrix)
 
@@ -177,6 +185,11 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | **클로드 코드가 내 로그인된 크롬에 붙어** 콘솔·네트워크를 같이 보게 하기(`--autoConnect`), 승인 팝업·60초 타임아웃·WSL에서 왜 안 되는지 | [chrome-devtools-mcp-autoconnect](02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md) → [playwright-vs-playwriter](02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) |
 | **앱 UI·모션 레퍼런스**를 에이전트로 수집·분석하기(Spotted in Prod + 멀티모달) | [spottedinprod-agent-workflow](06-tools-and-ui/2026-12-01-spottedinprod-agent-workflow.md) → [playwright-vs-playwriter](02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) |
 | **긴 로그·JSON을 LLM에 넣기 전에** 토큰·크레딧 아끼기(Neon $10·Hermes) | [headroom-token-compression](01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) → [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) |
+| **압축했는데 무엇이 빠졌는지 모를 때**, 도구 출력을 컨텍스트 밖으로 빼기(손실 레벨·handle 복구) | [pithio-context-mode-loss-disclosure](00-threads-automation-inbox/2026-12-14-pithio-context-mode-loss-disclosure.md) → [headroom-token-compression](01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) |
+| **오래된 기억이 현재 답을 오염**시킬 때, 무엇을 버리고 감쇠시킬지 정하기(툼스톤·반감기·주입 게이트) | [memory-lifecycle-tombstone-half-life](00-threads-automation-inbox/2026-12-14-memory-lifecycle-tombstone-half-life.md) → [hierarchical-memory-l0-l3](00-threads-automation-inbox/2026-12-05-hierarchical-memory-l0-l3.md) |
+| **에이전트가 대화는 기억하는데 다음 작업에 배운 걸 못 쓸 때**, 도구 사이 기억 공유(평문 마크다운·신뢰 3단) | [hindsight-gbrain-learning-memory](00-threads-automation-inbox/2026-12-14-hindsight-gbrain-learning-memory.md) → [basic-memory-mcp](01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md) |
+| **하네스를 고친 게 좋아졌는지 채점**하기, 미사용 스킬·커넥터의 컨텍스트 비용 재기 | [assay-harness-eval-verification-loop](00-threads-automation-inbox/2026-12-14-assay-harness-eval-verification-loop.md) → [unhobbling-agent-harnesses](00-threads-automation-inbox/2026-12-10-unhobbling-agent-harnesses.md) |
+| **배포·메일·결제 완료를 기다리는 무인 실행**, 중단된 워크플로 이어붙이기(사건 트리거·재개 규칙) | [long-run-wake-mcp-events-swarm](00-threads-automation-inbox/2026-12-14-long-run-wake-mcp-events-swarm.md) → [unattended-run-recovery](00-threads-automation-inbox/2026-12-05-unattended-run-recovery.md) |
 | **무료·저가 모델** 고르기, 폴백 구성 | [free-llm-compare](03-models-and-apis/2026-11-29-free-llm-compare.md) → [gemini-4-neon-hydrogen](03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md) |
 | **오라클 무료 서버** 띄우기·리스크 확인 | [oracle-signup-card](05-infra-and-device/2026-11-28-oracle-signup-card.md) → [oracle-free-tier-risks](05-infra-and-device/2026-11-29-oracle-free-tier-risks.md) → [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) |
 | **GCP $300 환영 크레딧**으로 임시 서버·단발 워커 돌리기, 90일 소모량 계산, 오라클 ARM64와 비교 | [gcp-300-credit-and-oracle-arm64](05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md) → [oracle-a1-retry-script](05-infra-and-device/2026-11-29-oracle-a1-retry-script.md) |
@@ -212,7 +225,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 
 ## 문서 관계 지도 (Knowledge Graph)
 
-문서 159개는 서로 **관계(relations)** 로 이어져 있습니다.
+문서 165개는 서로 **관계(relations)** 로 이어져 있습니다.
 
 | `type` | 뜻 | 기본 `weight` |
 |---|---|---|
@@ -238,17 +251,17 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 
 | 항목 | 값 |
 |---|---|
-| 기간 | 2026-11-11 ~ 2026-12-12 |
-| 문서 수 | **159** (검수 대기 `00-threads-inbox/` 25개 + `00-threads-automation-inbox/` 61개 포함) |
+| 기간 | 2026-11-11 ~ 2026-12-14 |
+| 문서 수 | **165** (검수 대기 `00-threads-inbox/` 25개 + `00-threads-automation-inbox/` 67개 포함) |
 | 카테고리 | 7개 + 검수 대기 2개 |
-| 문서 관계 | **522개** — `synergy` 301 · `alternative` 82 · `guards` 80 · `depends_on` 58 · `replaces` 1 |
+| 문서 관계 | **553개** — `synergy` 325 · `alternative` 84 · `guards` 81 · `depends_on` 62 · `replaces` 1 |
 | 미연결 문서 | 1개 (`github-device-auth`) |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
 ## 카테고리
 
 - [`00-threads-inbox/`](00-threads-inbox/) **검수 대기 (Threads 2026-12-02)** — 4계층(지시·기억·검증·실행), 자동화 병목, 거버넌스, 세일즈·CS 경계, 1인 사업 규칙 파일, Uber MCP Gateway, Google Workspace MCP 규정, MCP Tasks, agent-browser, 결정 검토·캐시 경계·pstack·지식 4층, agentproof·ServerBench·기억 선별·리뷰 용량, 하네스 해부·컴팩션·게이팅, 멀티에이전트 오케스트레이션 (25개)
-- [`00-threads-automation-inbox/`](00-threads-automation-inbox/) **검수 대기 (Threads 자동화 2026-12-03~05)** — 2026-12-03: 콘텐츠·발행·수집 8건(RSS 메일 다이제스트, Threads/Instagram 공식 API 발행, 일지·명단 메일, 가격 추적, changedetection, n8n MCP) + AI·브라우저·업무 8건(HyCLI, Aside, Playwright 세션, 아침 글감 RSS, 건축물대장·등기, 상시 PC·원격, 엑셀 대량 수정, 조용한 실패→12-05와 통합) + 인덱스. 2026-12-04: 검증·완료조건 8건(격리, 덮어쓰기, 이관 누락, merge-ready 평가, 모델 라우팅, 원격 MCP, Skills over MCP, done_line) + 개발자 파이프라인 8건(Claude Security CI, PDF 파싱, Beszel 감시, SQLite 상태, 시각 회귀, 훅, 링크·HTML 게이트, 웹앱 MCP) + 인덱스. 2026-12-05: 토큰 축감 5건(접두사 캐시+TTL 워밍, 의미 캐시 가드, LLMLingua, llama-bench, target-size) + 기억·검색 6건(funes, L0~L3, 문맥 청킹, Bridge, SpecCompact, 코드 그래프 색인) + 개발 루프 4건(ExecCritic, open-code-review, dmux, PDD Kit) + 수집·검증·스트리밍 5건(Jina Reader, Scrapling, Structured Outputs 값 검증, LiteLLM 예산, SSE 취소) + 무인 운영 4건(Langfuse 트레이스, 도구 호출 게이트, 서킷 브레이커, 워치독·저널 재개+조용한 0건) + 추가 편입 2건(페르소나 에이전트 UX 측정, LLM Wiki on DynamoDB) + 인덱스 (60개)
+- [`00-threads-automation-inbox/`](00-threads-automation-inbox/) **검수 대기 (Threads 자동화 2026-12-03~14)** — 2026-12-03: 콘텐츠·발행·수집 8건(RSS 메일 다이제스트, Threads/Instagram 공식 API 발행, 일지·명단 메일, 가격 추적, changedetection, n8n MCP) + AI·브라우저·업무 8건(HyCLI, Aside, Playwright 세션, 아침 글감 RSS, 건축물대장·등기, 상시 PC·원격, 엑셀 대량 수정, 조용한 실패→12-05와 통합) + 인덱스. 2026-12-04: 검증·완료조건 8건(격리, 덮어쓰기, 이관 누락, merge-ready 평가, 모델 라우팅, 원격 MCP, Skills over MCP, done_line) + 개발자 파이프라인 8건(Claude Security CI, PDF 파싱, Beszel 감시, SQLite 상태, 시각 회귀, 훅, 링크·HTML 게이트, 웹앱 MCP) + 인덱스. 2026-12-05: 토큰 축감 5건(접두사 캐시+TTL 워밍, 의미 캐시 가드, LLMLingua, llama-bench, target-size) + 기억·검색 6건(funes, L0~L3, 문맥 청킹, Bridge, SpecCompact, 코드 그래프 색인) + 개발 루프 4건(ExecCritic, open-code-review, dmux, PDD Kit) + 수집·검증·스트리밍 5건(Jina Reader, Scrapling, Structured Outputs 값 검증, LiteLLM 예산, SSE 취소) + 무인 운영 4건(Langfuse 트레이스, 도구 호출 게이트, 서킷 브레이커, 워치독·저널 재개+조용한 0건) + 추가 편입 2건(페르소나 에이전트 UX 측정, LLM Wiki on DynamoDB) + 인덱스. 2026-12-10: 하네스 안티패턴·덜어내기 1건. 2026-12-14: 메모리 수명주기(툼스톤·반감기), Hindsight·GBrain(학습하는 기억), Pithio·Context Mode(손실 자기신고), ASSAY(하네스 편집 채점), 사건 깨우기·재개·스웜(MCP Events·Codex 0.175.0) 5건 + 인덱스 (67개)
 - [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구, 통합 로드맵, 지식 그래프, 7가지 에이전트 패턴, Basic Memory 공용 기억, SRS 퀴즈·리마인드 패턴, headroom 입력 토큰 압축, n8n Nod 개인 비서, Antigravity 약관 6조 개정(agy 헤드리스·하위 에이전트 허용) (21개)
 - [`02-claude-code-and-mcp/`](02-claude-code-and-mcp/) **Claude Code & MCP** — 클로드 코드 모드·CLI·스킬·플러그인·Mod, MCP 커넥터, Duet/Mythos, 한도 폴백, 플러그인 34개 목록·트레이더 스킬, 브라우저 자동화(Playwright vs Playwriter), Chrome DevTools MCP(`--autoConnect`), CLI-Anything, Everything Claude Code(ECC) 종합 하네스 팩 (20개)
 - [`03-models-and-apis/`](03-models-and-apis/) **모델 & API** — 무료 LLM 비교, Gemini 4 계열, Hermes 다중 모델/폴백 (2개)

@@ -159,5 +159,6 @@ Unblock-File .\install.ps1 ; .\install.ps1
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.6): [PDD Kit — 코드 리뷰를 '의도 리뷰'로, 조항마다 변이를 심어 증명을 시험한다](2026-12-05-pdd-kit-mutation-proof.md) — 리팩토링은 배선을 바꾼다 — 호출 경로 계약은 그래프로, 조항 준수는 변이로
+- 🤝 이 문서와 함께 쓰기 (0.6): [압축은 손실을 신고하는 계약이 된다 — Pithio 3레벨 자기신고·handle 복구, Context Mode FTS5·Code Mode(ELv2)](2026-12-14-pithio-context-mode-loss-disclosure.md) — 코드 그래프 색인은 "읽지 않고 질의" — Context Mode의 Code Mode는 "읽지 않고 스크립트"로 같은 목적의 다른 구현
 
 <!-- GRAPH_LINKS_END -->
