@@ -129,4 +129,8 @@ Anthropic의 Agent Skills 문서가 이 구조의 경제성을 설명한다. **3
 - 🤝 함께 쓰기 (0.7): [Basic Memory — 마크다운 폴더 하나를 모든 AI의 공용 기억으로 (Claude 아티팩트 세팅 가이드 정리 + 우리 환경 비교)](../01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md) — '기억하는 곳은 하나'(SSOT)의 구현 형태
 - 🤝 함께 쓰기 (0.7): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](../01-agents-and-orchestration/2026-11-30-claude-7-agent-patterns.md) — 스킬·HITL 패턴을 1인 사업 업무에 배치하는 상위 분류
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🤝 이 문서와 함께 쓰기 (0.6): [3종 AI 범용 하네스 — Claude Code·Codex·Antigravity 중 누구를 메인으로 세워도 도는 "AI 회사" 개편기](../01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md) — 규칙·기억·상태를 폴더마다 파일로 두는 7종 표준 파일과 같은 계열
+
 <!-- GRAPH_LINKS_END -->

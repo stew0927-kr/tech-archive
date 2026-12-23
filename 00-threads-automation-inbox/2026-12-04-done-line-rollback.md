@@ -122,6 +122,7 @@ relations:
 - 🤝 이 문서와 함께 쓰기 (0.7): [테스트 통과 ≠ 머지 가능 — 400개 중 172개(43%)와 동결 평가셋](2026-12-04-merge-ready-eval-set.md) — '끝'의 기준을 테스트에서 머지 가능·trustworthy로 올리는 근거
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 자동화 인덱스 — 검증·완료조건 8건 + 개발자 파이프라인 8건 (2026-12-04)](2026-12-04-threads-automation-overview.md) — 위임 계약 갈래의 정본 — 완료 한 줄 + 롤백 지점
 - 🛡️ 이 문서를 안전장치로 참조함 (0.6): [Structured Outputs는 **형식만** 보장한다 — 값은 두 번째 검사로](2026-12-05-structured-output-value-check.md) — evidence 계약(명령·출력 해시)도 스키마 통과만으로 done이 되지 않게 하는 같은 자리
+- 🤝 이 문서와 함께 쓰기 (0.6): [3종 AI 범용 하네스 — Claude Code·Codex·Antigravity 중 누구를 메인으로 세워도 도는 "AI 회사" 개편기](../01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md) — 규칙을 덮어쓰기 전에 한 줄 원복 스크립트·13개 파일 왕복 시험으로 되돌릴 수 있게 한 절차
 - 🛡️ 이 문서를 안전장치로 참조함 (0.5): [SpecCompact — 요약 슬롯을 병렬로 초안하고 타깃 모델이 줄 단위로 검증하는 세션 압축](2026-12-05-spec-compaction-slots.md) — NEXT 슬롯은 검증 가능한 한 수여야 한다 — 완료 기준과 같은 문법
 
 <!-- GRAPH_LINKS_END -->

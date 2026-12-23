@@ -1,6 +1,6 @@
 # tech-archive — 에이전트용 읽기 안내
 
-이 저장소는 사용자의 **개인 기술 아카이브**다. 2026-11-11 ~ 2026-12-14 사이에 조사한 AI·에이전트·자동화·인프라 주제를 문서 165개로 정리했고(그중 92개는 `00-threads-inbox/` 25개 + `00-threads-automation-inbox/` 67개 **검수 대기**), 각 문서는 "그때 확인한 사실 + 사용자 환경(Hermes·control-room·shorts-pipeline·campo·오라클 서버)에 붙이는 설계"다.
+이 저장소는 사용자의 **개인 기술 아카이브**다. 2026-11-11 ~ 2026-12-23 사이에 조사한 AI·에이전트·자동화·인프라 주제를 문서 166개로 정리했고(그중 92개는 `00-threads-inbox/` 25개 + `00-threads-automation-inbox/` 67개 **검수 대기**), 각 문서는 "그때 확인한 사실 + 사용자 환경(Hermes·control-room·shorts-pipeline·campo·오라클 서버)에 붙이는 설계"다.
 
 **답을 찾을 때 이 파일을 다 읽지 말고 `README.md`의 [상황별 인덱스] 표에서 1~2개 문서를 고른 뒤, 그 문서의 `**한 줄**`(결론)과 `**읽을 때**`(적용 시점)를 확인하고 `## 에이전트 적용 방안`부터 읽는다.**
 
@@ -32,6 +32,7 @@
 | **종합 하네스 팩(ECC)을 통째로 깔까, 스킬만 발췌할까**, 에이전트 설정 자체를 보안 스캔(AgentShield) | `02-claude-code-and-mcp/2026-12-12-everything-claude-code-ecc.md` |
 | **Claude 듀엣·메타 뮤즈가 무엇인지, 우리 환경에 쓸지**(세팅·비용·대체 판단) | `07-claude-duet-and-muse/2026-12-12-duet-vs-muse-architecture.md` · `07-claude-duet-and-muse/2026-12-12-control-room-duet-muse-judgment.md` |
 | **카드뉴스·슬라이드·씬 이미지를 여러 장 검수**하고 "3번 고쳐줘"로 지시하기(폴더 대신 번호 붙은 HTML 보드) | `06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md` |
+| **Claude·Codex·Antigravity 중 누구를 메인에 둬도 도는 범용 하네스**(`AGENTS.md` 공용화·7종 표준 파일·worktree·한도 자동 폴백·`high/mid/low` 노력도) | `01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md` |
 | 상황 → 문서 고르기 | `README.md` §상황별 인덱스 |
 | 프로젝트별 관련 문서 | `README.md` §프로젝트별 지도 |
 | 문서 목록·한 줄 요약 | `README.md` §카테고리별 표 |

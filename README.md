@@ -1,6 +1,6 @@
 # 기술 아카이브 (tech-archive)
 
-스레드·레딧·인스타·커뮤니티에서 가져온 **AI·에이전트·자동화·인프라 기술 질문**과 그때의 조사·설계를 원본 캡처와 함께 정리한 개인 아카이브입니다. 날짜는 질문한 날(2026-11-11 ~ 2026-12-14) 기준입니다.
+스레드·레딧·인스타·커뮤니티에서 가져온 **AI·에이전트·자동화·인프라 기술 질문**과 그때의 조사·설계를 원본 캡처와 함께 정리한 개인 아카이브입니다. 날짜는 질문한 날(2026-11-11 ~ 2026-12-23) 기준입니다.
 
 **이 저장소는 "정답 문서"가 아니라 "그때 확인한 사실 + 내 환경에 붙이는 설계" 기록입니다.** 가격·한도·버전·정책은 문서의 `**날짜**` 시점 값이므로, 실제로 실행하기 전에는 각 문서 `## 참고 링크`의 원본에서 다시 확인하세요.
 
@@ -173,6 +173,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 | 밖에서 **폰·디스코드로 에이전트 조종** | [aside-discord-remote](01-agents-and-orchestration/2026-11-29-aside-discord-remote.md) |
 | Claude Code **모드·모델 배분·사용량** 관리 | [claude-code-modes](02-claude-code-and-mcp/2026-11-11-claude-code-modes.md) → [claude-code-mods-4](02-claude-code-and-mcp/2026-11-27-claude-code-mods-4.md) |
 | **CLAUDE.md / AGENTS.md** 설계, 지침 분량 | [agent-instruction-file-limits](02-claude-code-and-mcp/2026-11-16-agent-instruction-file-limits.md) → [code-structure-for-review](06-tools-and-ui/2026-11-29-code-structure-for-review.md) |
+| **Claude·Codex·Antigravity 중 누구를 메인에 둬도 도는 범용 하네스**로 개편하기(`AGENTS.md` 공용화·7종 표준 파일·worktree·한도 자동 폴백·`high/mid/low` 노력도) | [three-ai-universal-harness](01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md) → [agent-instruction-file-limits](02-claude-code-and-mcp/2026-11-16-agent-instruction-file-limits.md) → [claude-code-local-limit-switch](02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md) |
 | **스킬·플러그인** 설치 위치, 디자인 스킬 | [skills-install-paths](02-claude-code-and-mcp/2026-11-15-skills-install-paths.md) → [design-skills-5](02-claude-code-and-mcp/2026-11-26-design-skills-5.md) |
 | 클로드 코드에 **플러그인·스킬·MCP 34개 중 무엇을 붙일지** 고르기(설치 명령·라이선스) | [claude-code-34-plugins](02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) → [skills-install-paths](02-claude-code-and-mcp/2026-11-15-skills-install-paths.md) |
 | **종합 하네스 팩(ECC)을 통째로 깔까 / 328개 스킬 중 몇 개만 뽑을까 / 에이전트 설정 자체를 보안 스캔할까** | [everything-claude-code-ecc](02-claude-code-and-mcp/2026-12-12-everything-claude-code-ecc.md) → [claude-code-34-plugins](02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) |
@@ -213,6 +214,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 |---|---|
 | **전체 적용 순서** | [agent-architecture-roadmap](01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md) — Phase 0~4·의존성·다음 3개 |
 | **Hermes** (24시간 에이전트) | [hermes-hook-harness](01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md) · [hermes-claude-code-oauth](01-agents-and-orchestration/2026-11-28-hermes-claude-code-oauth.md) · [free-llm-compare](03-models-and-apis/2026-11-29-free-llm-compare.md) · [gemini-4-neon-hydrogen](03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md) · [hostinger-vps](05-infra-and-device/2026-11-29-hostinger-vps.md) · [dryforge-bounded-autonomy](01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md) · [playwright-vs-playwriter](02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) |
+| **범용 하네스**(Claude·Codex·Antigravity 교대) | [three-ai-universal-harness](01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md) · [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) · [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) · [agent-instruction-file-limits](02-claude-code-and-mcp/2026-11-16-agent-instruction-file-limits.md) |
 | **control-room** (대시보드·관제) | [async-agent-inbox-protocol](01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md) · [gemini-neon-dashboard-orchestrator](01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md) · [headroom-token-compression](01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) · [orca](01-agents-and-orchestration/2026-11-29-orca.md) · [herdr-and-orca-strategy](01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md) · [aside-discord-remote](01-agents-and-orchestration/2026-11-29-aside-discord-remote.md) · [basic-memory-mcp](01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md) |
 | **shorts-pipeline** (영상 제작) | [papercraft-shorts-pipeline](04-video-and-content-ai/2026-11-29-papercraft-shorts-pipeline.md) · [isom-studio](04-video-and-content-ai/2026-11-29-isom-studio.md) · [opendesign-go](04-video-and-content-ai/2026-11-29-opendesign-go.md) · [higgsfield-pricing](04-video-and-content-ai/2026-11-29-higgsfield-pricing.md) · [claude-shorts-reels-guide](04-video-and-content-ai/2026-11-30-claude-shorts-reels-guide.md) · [earshot-sfx-guide](04-video-and-content-ai/2026-11-30-earshot-sfx-guide.md) · [shorts-customer-persona-review](04-video-and-content-ai/2026-12-01-shorts-customer-persona-review.md) · [code-structure-for-review](06-tools-and-ui/2026-11-29-code-structure-for-review.md) · [html-gallery-board-card-review](06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md) |
 | **campo** (캠포 앱) | [vworld-ngii-api](05-infra-and-device/2026-11-16-vworld-ngii-api.md) · [cloudflare-pages-upload](05-infra-and-device/2026-11-26-cloudflare-pages-upload.md) · [skills-install-paths](02-claude-code-and-mcp/2026-11-15-skills-install-paths.md) · [claude-code-34-plugins](02-claude-code-and-mcp/2026-11-30-claude-code-34-plugins.md) · [playwright-vs-playwriter](02-claude-code-and-mcp/2026-12-01-playwright-vs-playwriter.md) · [spottedinprod-campo-ui-references](06-tools-and-ui/2026-12-01-spottedinprod-campo-ui-references.md) · [chrome-devtools-mcp-autoconnect](02-claude-code-and-mcp/2026-12-01-chrome-devtools-mcp-autoconnect.md) · [html-gallery-board-card-review](06-tools-and-ui/2026-12-10-html-gallery-board-card-review.md) |
@@ -225,7 +227,7 @@ grep -rn "bounded autonomy" 0*/   # 개념으로 찾기
 
 ## 문서 관계 지도 (Knowledge Graph)
 
-문서 165개는 서로 **관계(relations)** 로 이어져 있습니다.
+문서 166개는 서로 **관계(relations)** 로 이어져 있습니다.
 
 | `type` | 뜻 | 기본 `weight` |
 |---|---|---|
@@ -251,10 +253,10 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 
 | 항목 | 값 |
 |---|---|
-| 기간 | 2026-11-11 ~ 2026-12-14 |
-| 문서 수 | **165** (검수 대기 `00-threads-inbox/` 25개 + `00-threads-automation-inbox/` 67개 포함) |
+| 기간 | 2026-11-11 ~ 2026-12-23 |
+| 문서 수 | **166** (검수 대기 `00-threads-inbox/` 25개 + `00-threads-automation-inbox/` 67개 포함) |
 | 카테고리 | 7개 + 검수 대기 2개 |
-| 문서 관계 | **553개** — `synergy` 325 · `alternative` 84 · `guards` 81 · `depends_on` 62 · `replaces` 1 |
+| 문서 관계 | **569개** — `synergy` 338 · `alternative` 86 · `guards` 82 · `depends_on` 62 · `replaces` 1 |
 | 미연결 문서 | 1개 (`github-device-auth`) |
 | 첨부 캡처 | `assets/{YYYY-MM-DD}/` (화면 스크린샷만) |
 
@@ -262,7 +264,7 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 
 - [`00-threads-inbox/`](00-threads-inbox/) **검수 대기 (Threads 2026-12-02)** — 4계층(지시·기억·검증·실행), 자동화 병목, 거버넌스, 세일즈·CS 경계, 1인 사업 규칙 파일, Uber MCP Gateway, Google Workspace MCP 규정, MCP Tasks, agent-browser, 결정 검토·캐시 경계·pstack·지식 4층, agentproof·ServerBench·기억 선별·리뷰 용량, 하네스 해부·컴팩션·게이팅, 멀티에이전트 오케스트레이션 (25개)
 - [`00-threads-automation-inbox/`](00-threads-automation-inbox/) **검수 대기 (Threads 자동화 2026-12-03~14)** — 2026-12-03: 콘텐츠·발행·수집 8건(RSS 메일 다이제스트, Threads/Instagram 공식 API 발행, 일지·명단 메일, 가격 추적, changedetection, n8n MCP) + AI·브라우저·업무 8건(HyCLI, Aside, Playwright 세션, 아침 글감 RSS, 건축물대장·등기, 상시 PC·원격, 엑셀 대량 수정, 조용한 실패→12-05와 통합) + 인덱스. 2026-12-04: 검증·완료조건 8건(격리, 덮어쓰기, 이관 누락, merge-ready 평가, 모델 라우팅, 원격 MCP, Skills over MCP, done_line) + 개발자 파이프라인 8건(Claude Security CI, PDF 파싱, Beszel 감시, SQLite 상태, 시각 회귀, 훅, 링크·HTML 게이트, 웹앱 MCP) + 인덱스. 2026-12-05: 토큰 축감 5건(접두사 캐시+TTL 워밍, 의미 캐시 가드, LLMLingua, llama-bench, target-size) + 기억·검색 6건(funes, L0~L3, 문맥 청킹, Bridge, SpecCompact, 코드 그래프 색인) + 개발 루프 4건(ExecCritic, open-code-review, dmux, PDD Kit) + 수집·검증·스트리밍 5건(Jina Reader, Scrapling, Structured Outputs 값 검증, LiteLLM 예산, SSE 취소) + 무인 운영 4건(Langfuse 트레이스, 도구 호출 게이트, 서킷 브레이커, 워치독·저널 재개+조용한 0건) + 추가 편입 2건(페르소나 에이전트 UX 측정, LLM Wiki on DynamoDB) + 인덱스. 2026-12-10: 하네스 안티패턴·덜어내기 1건. 2026-12-14: 메모리 수명주기(툼스톤·반감기), Hindsight·GBrain(학습하는 기억), Pithio·Context Mode(손실 자기신고), ASSAY(하네스 편집 채점), 사건 깨우기·재개·스웜(MCP Events·Codex 0.175.0) 5건 + 인덱스 (67개)
-- [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구, 통합 로드맵, 지식 그래프, 7가지 에이전트 패턴, Basic Memory 공용 기억, SRS 퀴즈·리마인드 패턴, headroom 입력 토큰 압축, n8n Nod 개인 비서, Antigravity 약관 6조 개정(agy 헤드리스·하위 에이전트 허용) (21개)
+- [`01-agents-and-orchestration/`](01-agents-and-orchestration/) **에이전트 & 오케스트레이션** — 에이전트 프레임워크, 관제·시각화 UI, 훅/하네스, 원격 제어, 로컬 에이전트 앱, 비동기 공유 창구, 통합 로드맵, 지식 그래프, 7가지 에이전트 패턴, Basic Memory 공용 기억, SRS 퀴즈·리마인드 패턴, headroom 입력 토큰 압축, n8n Nod 개인 비서, Antigravity 약관 6조 개정(agy 헤드리스·하위 에이전트 허용), 3종 AI 범용 하네스(AGENTS.md 공용화·한도 자동 폴백·노력도 분리) (22개)
 - [`02-claude-code-and-mcp/`](02-claude-code-and-mcp/) **Claude Code & MCP** — 클로드 코드 모드·CLI·스킬·플러그인·Mod, MCP 커넥터, Duet/Mythos, 한도 폴백, 플러그인 34개 목록·트레이더 스킬, 브라우저 자동화(Playwright vs Playwriter), Chrome DevTools MCP(`--autoConnect`), CLI-Anything, Everything Claude Code(ECC) 종합 하네스 팩 (20개)
 - [`03-models-and-apis/`](03-models-and-apis/) **모델 & API** — 무료 LLM 비교, Gemini 4 계열, Hermes 다중 모델/폴백 (2개)
 - [`04-video-and-content-ai/`](04-video-and-content-ai/) **영상·콘텐츠 AI** — Higgsfield·OpenDesign·Isom Studio·papercraft 쇼츠 파이프라인·클로드 코드 릴스 편집 가이드·Earshot 효과음·판촉 쇼츠 페르소나 검수 (7개)
@@ -295,6 +297,7 @@ python3 -m unittest discover -s tests -v  # 스크립트 회귀 테스트
 | 2026-11-30 | [headroom-token-compression](01-agents-and-orchestration/2026-11-30-headroom-token-compression.md) | headroom — LLM 호출 직전 로그·JSON 가역 압축(21~57%), control-room Neon $10은 `compress()` in-process, `wrap hermes`는 anthropic/openai 프로바이더만 | — |
 | 2026-12-01 | [antigravity-terms-update](01-agents-and-orchestration/2026-12-01-antigravity-terms-update.md) | Antigravity 약관 6조 개정 — 수정 안 한 `agy`를 헤드리스·ACP·하위 에이전트로 부르기 허용, 원본 모델 프록시·토큰 복사·구독 공유는 금지 | — |
 | 2026-12-01 | [n8n-nod](01-agents-and-orchestration/2026-12-01-n8n-nod.md) | n8n Labs Nod — 자체 리눅스 샌드박스·Chromium을 든 Apache-2.0 개인 비서(`v0.10.5`), 모델은 내 키·ChatGPT 로그인, 서버 trust check·Vault·$5 체크인, self-host는 ARM64 지원 | — |
+| 2026-12-23 | [three-ai-universal-harness](01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md) | 3종 AI 범용 하네스 — `AGENTS.md` 공용화(34,686B→21,416B)·7종 표준 파일·Git worktree, 앱 예약 17건 자체 실행기·`agy Neon→agy Opus→Codex Sol→Claude` 폴백, `high/mid/low` 노력도·Ultra 주력 재편 | — |
 
 ## Claude Code & MCP (02-claude-code-and-mcp)
 
@@ -427,7 +430,7 @@ repo:stew0927-kr/tech-archive OracleCloud
 repo:stew0927-kr/tech-archive MCP
 ```
 
-주요 태그: `#agent` `#Hermes` `#ClaudeCode` `#MCP` `#스킬` `#하네스` `#bounded-autonomy` `#dryforge` `#훅` `#LLM` `#OracleCloud` `#VPS` `#도커` `#Cloudflare` `#안드로이드` `#영상AI` `#shorts-pipeline` `#control-room` `#herdr` `#Orca` `#tmux` `#약관` `#로드맵` `#phase` `#agy` `#Neon` `#quota` `#로컬모델` `#fallback` `#relations` `#지식그래프` `#GRAPH.json` `#에이전트패턴` `#서브에이전트` `#오케스트레이터` `#휴먼인더루프` `#개인비서` `#Nod` `#Vault` `#승인게이트` `#브라우저자동화` `#ChromeDevTools` `#autoConnect`
+주요 태그: `#agent` `#Hermes` `#ClaudeCode` `#MCP` `#스킬` `#하네스` `#bounded-autonomy` `#dryforge` `#훅` `#LLM` `#OracleCloud` `#VPS` `#도커` `#Cloudflare` `#안드로이드` `#영상AI` `#shorts-pipeline` `#control-room` `#herdr` `#Orca` `#tmux` `#약관` `#로드맵` `#phase` `#agy` `#Neon` `#quota` `#로컬모델` `#fallback` `#relations` `#지식그래프` `#GRAPH.json` `#에이전트패턴` `#서브에이전트` `#오케스트레이터` `#휴먼인더루프` `#개인비서` `#Nod` `#Vault` `#승인게이트` `#브라우저자동화` `#ChromeDevTools` `#autoConnect` `#AGENTS.md` `#GitWorktree` `#노력도`
 
 ## 수록 기준
 

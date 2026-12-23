@@ -98,6 +98,7 @@ git worktree prune                  # 잔여물 정리
 
 **이 문서를 참조하는 문서 (역참조)**
 
+- 🤝 이 문서와 함께 쓰기 (0.7): [3종 AI 범용 하네스 — Claude Code·Codex·Antigravity 중 누구를 메인으로 세워도 도는 "AI 회사" 개편기](../01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md) — 워커를 별도 worktree에서만 수정하게 해 같은 파일 덮어쓰기 충돌을 막는 근거
 - 🔗 이 문서를 선행 조건으로 참조함 (0.6): [LLM Wiki를 DynamoDB에 올리는 이유와 테이블 설계 — 여러 에이전트가 같은 지식을 동시에 쓸 때](2026-12-05-llm-wiki-on-dynamodb.md) — 에이전트를 병렬로 늘리는 순간 '같은 파일 동시 수정'이 문제가 된다 — 그 대안이 DB
 - ↔️ 비교/대안으로 참조함 (0.4): [코드 그래프 색인 — grep 대신 미리 만든 지식그래프, 토큰 10배·탐색 호출 88% 절감](2026-12-05-code-graph-index.md) — 탐색 비용을 줄이는 것과 편집 충돌을 줄이는 것은 다른 축이다
 

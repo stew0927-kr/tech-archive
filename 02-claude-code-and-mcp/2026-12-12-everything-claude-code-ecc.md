@@ -253,4 +253,8 @@ npx ecc-universal@2.2.3 install --profile minimal --target claude --skills tdd-w
 - ↔️ 비교/대안 (0.6): [하네스는 덜어낼 때 빨라진다 — Anthropic 안티패턴 9종·감사 명령 2개, 그리고 44티켓 벤치마크의 한계](../00-threads-automation-inbox/2026-12-10-unhobbling-agent-harnesses.md) — ECC는 규칙·훅·서브에이전트를 '더하는' 쪽 — 안티패턴 9종은 '덜어내는' 쪽이라 같은 주제의 반대 방향
 - ↔️ 비교/대안 (0.5): [클로드 코드 플러그인 34가지 — 설치 명령·저장소·라이선스 한 번에 (learn.bizni.us 원문 수록)](2026-11-30-claude-code-34-plugins.md) — 같은 '클로드 코드에 무엇을 붙일까'를 34개 목록에서 골라 하나씩 붙이는 방식 vs ECC 한 팩을 통째로(또는 스킬만 발췌해) 붙이는 방식
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- ↔️ 비교/대안으로 참조함 (0.3): [3종 AI 범용 하네스 — Claude Code·Codex·Antigravity 중 누구를 메인으로 세워도 도는 "AI 회사" 개편기](../01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md) — ECC는 통째로 깔는 하네스 팩, 이 글은 한 사람이 직접 굴리며 개편한 범용 하네스 사례
+
 <!-- GRAPH_LINKS_END -->

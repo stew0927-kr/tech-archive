@@ -140,5 +140,6 @@ relations:
 - 🤝 이 문서와 함께 쓰기 (0.7): [클로드로 에이전트 7가지 만드는 법 — 도구·스킬·순차·병렬·라우터·휴먼인더루프·오케스트레이터 (Notion 원문 수록)](2026-11-30-claude-7-agent-patterns.md) — 병렬 패턴을 실제로 굴리는 작업대(herdr pane) 선택 근거
 - 🤝 이 문서와 함께 쓰기 (0.7): [Antigravity 약관 6조 개정(2026-12-01) — agy를 다른 에이전트가 부려도 된다, 단 "원본 모델 프록시"는 금지](2026-12-01-antigravity-terms-update.md) — herdr-mcp로 agy pane에 일을 넣는 구성이 '하위 에이전트로 호출'로 허용됨
 - 🤝 이 문서와 함께 쓰기 (0.5): [클로드 CLI를 서버에 설치하기 — 비대화형(`claude -p`) 모드](../02-claude-code-and-mcp/2026-11-20-claude-cli-noninteractive.md) — CLI 세션을 pane에 띄워 병렬로 돌리는 전제
+- ↔️ 비교/대안으로 참조함 (0.3): [3종 AI 범용 하네스 — Claude Code·Codex·Antigravity 중 누구를 메인으로 세워도 도는 "AI 회사" 개편기](2026-12-23-three-ai-universal-harness.md) — Herdr·Orca는 사람이 여러 CLI 세션을 관제, 이 글은 본부장이 CLI로 회사를 굴리고 교대하는 쪽
 
 <!-- GRAPH_LINKS_END -->

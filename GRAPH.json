@@ -2,14 +2,14 @@
   "schema": "tech-archive-graph/v1",
   "generated_by": "scripts/build_graph.py",
   "counts": {
-    "documents": 165,
-    "edges": 553,
+    "documents": 166,
+    "edges": 569,
     "not_connected": 1,
     "by_type": {
-      "synergy": 325,
+      "synergy": 338,
       "depends_on": 62,
-      "guards": 81,
-      "alternative": 84,
+      "guards": 82,
+      "alternative": 86,
       "replaces": 1
     }
   },
@@ -411,7 +411,7 @@
         "#에이전트위임"
       ],
       "out_degree": 4,
-      "in_degree": 8
+      "in_degree": 9
     },
     {
       "id": "00-threads-automation-inbox/2026-12-04-eval-context-isolation.md",
@@ -468,7 +468,7 @@
         "#운영"
       ],
       "out_degree": 4,
-      "in_degree": 4
+      "in_degree": 5
     },
     {
       "id": "00-threads-automation-inbox/2026-12-04-overwrite-guard-read-diff.md",
@@ -823,7 +823,7 @@
         "#dmux"
       ],
       "out_degree": 3,
-      "in_degree": 2
+      "in_degree": 3
     },
     {
       "id": "00-threads-automation-inbox/2026-12-05-hierarchical-memory-l0-l3.md",
@@ -1156,7 +1156,7 @@
         "#게이트"
       ],
       "out_degree": 6,
-      "in_degree": 21
+      "in_degree": 22
     },
     {
       "id": "00-threads-automation-inbox/2026-12-10-unhobbling-agent-harnesses.md",
@@ -1221,7 +1221,7 @@
         "#MCP"
       ],
       "out_degree": 5,
-      "in_degree": 1
+      "in_degree": 2
     },
     {
       "id": "00-threads-automation-inbox/2026-12-14-long-run-wake-mcp-events-swarm.md",
@@ -1389,7 +1389,7 @@
         "#평가"
       ],
       "out_degree": 4,
-      "in_degree": 5
+      "in_degree": 6
     },
     {
       "id": "00-threads-inbox/2026-12-02-agent-memory-salience.md",
@@ -1476,7 +1476,7 @@
         "#Threads"
       ],
       "out_degree": 4,
-      "in_degree": 10
+      "in_degree": 11
     },
     {
       "id": "00-threads-inbox/2026-12-02-agentproof-task-contract.md",
@@ -1789,7 +1789,7 @@
         "#Threads"
       ],
       "out_degree": 5,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "00-threads-inbox/2026-12-02-threads-research-overview.md",
@@ -1961,7 +1961,7 @@
         "#decisions"
       ],
       "out_degree": 3,
-      "in_degree": 6
+      "in_degree": 7
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
@@ -2005,7 +2005,7 @@
         "#BrainAdapter"
       ],
       "out_degree": 3,
-      "in_degree": 9
+      "in_degree": 10
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
@@ -2026,7 +2026,7 @@
         "#tmux"
       ],
       "out_degree": 1,
-      "in_degree": 7
+      "in_degree": 8
     },
     {
       "id": "01-agents-and-orchestration/2026-11-29-hermes-hook-harness.md",
@@ -2080,7 +2080,7 @@
         "#MCP"
       ],
       "out_degree": 8,
-      "in_degree": 22
+      "in_degree": 23
     },
     {
       "id": "01-agents-and-orchestration/2026-11-30-basic-memory-mcp.md",
@@ -2210,7 +2210,7 @@
         "#BrainAdapter"
       ],
       "out_degree": 4,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
@@ -2233,6 +2233,34 @@
       ],
       "out_degree": 7,
       "in_degree": 7
+    },
+    {
+      "id": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "category": "01-agents-and-orchestration",
+      "title": "3종 AI 범용 하네스 — Claude Code·Codex·Antigravity 중 누구를 메인으로 세워도 도는 \"AI 회사\" 개편기",
+      "date": "2026-12-23",
+      "summary": "맥미니 한 대에서 Claude Code·Codex·Antigravity(`agy`) 3종을 \"본부장이 교대해도 그대로 도는 AI 회사\"로 뜯어고친 개편기 — `AGENTS.md` 공용화(34,686B→21,416B, 규칙 75개 빠짐 0건)와 7종 표준 파일·Git worktree 격리, 앱 예약 17건을 맥미니 자체 실행기로 옮기고 `agy Neon → agy Opus → Codex Sol → Claude` 순 자동 폴백, 같은 Neon도 `high/mid/low` 노력도로 나누고 Claude Max x5를 Pro로 내려 Google AI Ultra를 주력으로 재편",
+      "tags": [
+        "#Threads",
+        "#하네스",
+        "#AGENTS.md",
+        "#멀티에이전트",
+        "#Orchestration",
+        "#Antigravity",
+        "#agy",
+        "#Neon",
+        "#Codex",
+        "#ClaudeCode",
+        "#GitWorktree",
+        "#fallback",
+        "#quota",
+        "#노력도",
+        "#구독",
+        "#예약작업",
+        "#control-room"
+      ],
+      "out_degree": 16,
+      "in_degree": 0
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-11-claude-code-modes.md",
@@ -2277,7 +2305,7 @@
         "#팩트체크"
       ],
       "out_degree": 0,
-      "in_degree": 5
+      "in_degree": 6
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-17-codex-guide-and-connectors.md",
@@ -2467,7 +2495,7 @@
         "#Windows"
       ],
       "out_degree": 2,
-      "in_degree": 5
+      "in_degree": 6
     },
     {
       "id": "02-claude-code-and-mcp/2026-11-30-claude-trader-skill-sec.md",
@@ -2566,7 +2594,7 @@
         "#agent-toolkit"
       ],
       "out_degree": 6,
-      "in_degree": 0
+      "in_degree": 1
     },
     {
       "id": "03-models-and-apis/2026-11-29-free-llm-compare.md",
@@ -6237,6 +6265,118 @@
       "note": "남의 사이트에 로그인해 결제·해지를 대신하는 도구라, 서비스 약관·차단 리스크를 먼저 확인하는 안전장치"
     },
     {
+      "source": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "target": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "규칙을 덮어쓰기 전에 한 줄 원복 스크립트·13개 파일 왕복 시험으로 되돌릴 수 있게 한 절차"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "target": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "예약 17건 이관과 첫날 한도 문구 패턴 누락 — 이관 직후 첫 실행을 확인해야 하는 이유"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "target": "00-threads-automation-inbox/2026-12-05-git-worktree-parallel-agents.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "워커를 별도 worktree에서만 수정하게 해 같은 파일 덮어쓰기 충돌을 막는 근거"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "target": "00-threads-automation-inbox/2026-12-05-unattended-run-recovery.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "무인 예약 실행기·권한 프로파일 잠금·한도 문구 패턴 감지가 멈추지 않게 하는 장치"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "target": "00-threads-automation-inbox/2026-12-14-hindsight-gbrain-learning-memory.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "`LESSONS.md`·`HANDOFF.md`로 세션·모델이 바뀌어도 배운 것을 이어받는 발상"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "target": "00-threads-inbox/2026-12-02-agent-instruction-layer.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "어느 에이전트가 들어와도 같은 규칙 파일에서 시작하는 지시 계층의 실제 구현"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "target": "00-threads-inbox/2026-12-02-agent-verification-layer.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "같은 모델이 짜고 채점하지 않게 Codex Plus를 교차 검증 전담으로 둔 분리"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "target": "00-threads-inbox/2026-12-02-solo-business-rule-files.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "규칙·기억·상태를 폴더마다 파일로 두는 7종 표준 파일과 같은 계열"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "target": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "`agent-inbox` 폴더 이동 선점 락 ↔ 이 글의 `backlog.json`·`REPORT_TO_HQ.md`·3초 순찰"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "target": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "`BrainAdapter`·3단 라우팅은 이 글의 '교대 가능한 본부장·한도 자동 폴백'을 이미 일부 구현한 조각"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "target": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "Herdr·Orca는 사람이 여러 CLI 세션을 관제, 이 글은 본부장이 CLI로 회사를 굴리고 교대하는 쪽"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "target": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "통합 로드맵 Phase 2~4의 \"도구 하나에 묶이지 않는 두뇌\" 목표에 붙는 운영 사례"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "target": "01-agents-and-orchestration/2026-12-01-antigravity-terms-update.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "`agy`(Neon)를 래퍼·워커로 불러도 되는지 — 2026-12-01 약관 개정 6조를 먼저 확인"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "target": "02-claude-code-and-mcp/2026-11-16-agent-instruction-file-limits.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "`AGENTS.md` 공용화와 34,686B→21,416B 압축의 근거 — Codex의 32KB 뒤 잘림 상한과 함께 읽는다"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "target": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "한도 소진 시 다른 모델·도구로 넘기는 두 방식 — StopFailure 훅/keep going vs 예약 실행기 폴백"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "target": "02-claude-code-and-mcp/2026-12-12-everything-claude-code-ecc.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "ECC는 통째로 깔는 하네스 팩, 이 글은 한 사람이 직접 굴리며 개편한 범용 하네스 사례"
+    },
+    {
       "source": "02-claude-code-and-mcp/2026-11-11-claude-code-modes.md",
       "target": "02-claude-code-and-mcp/2026-11-27-claude-code-mods-4.md",
       "type": "synergy",
@@ -7381,6 +7521,13 @@
     },
     {
       "source": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
+      "target": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "규칙을 덮어쓰기 전에 한 줄 원복 스크립트·13개 파일 왕복 시험으로 되돌릴 수 있게 한 절차"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-done-line-rollback.md",
       "target": "07-claude-duet-and-muse/2026-12-12-claude-duet-execution-and-cost.md",
       "type": "guards",
       "weight": 0.8,
@@ -7483,6 +7630,13 @@
       "type": "depends_on",
       "weight": 0.6,
       "note": "스케줄이 등록됐다는 전제 위에서, 이 문서는 조건 대기·재시작에서 깨지는 실패를 다룬다"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
+      "target": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "예약 17건 이관과 첫날 한도 문구 패턴 누락 — 이관 직후 첫 실행을 확인해야 하는 이유"
     },
     {
       "source": "00-threads-automation-inbox/2026-12-04-migration-schedule-gap.md",
@@ -7847,6 +8001,13 @@
       "type": "depends_on",
       "weight": 0.6,
       "note": "에이전트를 병렬로 늘리는 순간 '같은 파일 동시 수정'이 문제가 된다 — 그 대안이 DB"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-git-worktree-parallel-agents.md",
+      "target": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "워커를 별도 worktree에서만 수정하게 해 같은 파일 덮어쓰기 충돌을 막는 근거"
     },
     {
       "source": "00-threads-automation-inbox/2026-12-05-hierarchical-memory-l0-l3.md",
@@ -8228,6 +8389,13 @@
     },
     {
       "source": "00-threads-automation-inbox/2026-12-05-unattended-run-recovery.md",
+      "target": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "무인 예약 실행기·권한 프로파일 잠금·한도 문구 패턴 감지가 멈추지 않게 하는 장치"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-05-unattended-run-recovery.md",
       "target": "07-claude-duet-and-muse/2026-12-12-claude-duet-execution-and-cost.md",
       "type": "synergy",
       "weight": 0.8,
@@ -8274,6 +8442,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "같은 회차의 \"학습하는 기억\" — 저장·폐기 규칙(이 문서)과 세션에서 배우는 루프(저 문서)가 짝"
+    },
+    {
+      "source": "00-threads-automation-inbox/2026-12-14-hindsight-gbrain-learning-memory.md",
+      "target": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "type": "synergy",
+      "weight": 0.5,
+      "note": "`LESSONS.md`·`HANDOFF.md`로 세션·모델이 바뀌어도 배운 것을 이어받는 발상"
     },
     {
       "source": "00-threads-automation-inbox/2026-12-14-long-run-wake-mcp-events-swarm.md",
@@ -8407,6 +8582,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "① 지시 계층 상세"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-agent-instruction-layer.md",
+      "target": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "어느 에이전트가 들어와도 같은 규칙 파일에서 시작하는 지시 계층의 실제 구현"
     },
     {
       "source": "00-threads-inbox/2026-12-02-agent-memory-salience.md",
@@ -8596,6 +8778,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "③ 검증 계층 상세"
+    },
+    {
+      "source": "00-threads-inbox/2026-12-02-agent-verification-layer.md",
+      "target": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "같은 모델이 짜고 채점하지 않게 Codex Plus를 교차 검증 전담으로 둔 분리"
     },
     {
       "source": "00-threads-inbox/2026-12-02-agentproof-task-contract.md",
@@ -8864,6 +9053,13 @@
       "note": "'무엇을 한 단위로 채점하나'를 사람 리뷰 단위와 맞춘다"
     },
     {
+      "source": "00-threads-inbox/2026-12-02-solo-business-rule-files.md",
+      "target": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "규칙·기억·상태를 폴더마다 파일로 두는 7종 표준 파일과 같은 계열"
+    },
+    {
       "source": "00-threads-inbox/2026-12-02-threads-research-overview.md",
       "target": "00-threads-automation-inbox/2026-12-03-threads-automation-overview.md",
       "type": "synergy",
@@ -8981,6 +9177,13 @@
       "type": "alternative",
       "weight": 0.4,
       "note": "에이전트끼리 상태를 넘기는 두 방식 — 폴더 이동(우리 쪽) vs MCP 읽기·쓰기(Basic Memory)"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-async-agent-inbox-protocol.md",
+      "target": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "`agent-inbox` 폴더 이동 선점 락 ↔ 이 글의 `backlog.json`·`REPORT_TO_HQ.md`·3초 순찰"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-29-dryforge-bounded-autonomy.md",
@@ -9165,6 +9368,13 @@
       "note": "BrainAdapter·라우터·기억 주입이 개정 약관의 허용선 안에 있는지 확인하는 안전장치"
     },
     {
+      "source": "01-agents-and-orchestration/2026-11-29-gemini-neon-dashboard-orchestrator.md",
+      "target": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "`BrainAdapter`·3단 라우팅은 이 글의 '교대 가능한 본부장·한도 자동 폴백'을 이미 일부 구현한 조각"
+    },
+    {
       "source": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
       "target": "00-threads-automation-inbox/2026-12-14-long-run-wake-mcp-events-swarm.md",
       "type": "synergy",
@@ -9205,6 +9415,13 @@
       "type": "synergy",
       "weight": 0.7,
       "note": "herdr-mcp로 agy pane에 일을 넣는 구성이 '하위 에이전트로 호출'로 허용됨"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
+      "target": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "Herdr·Orca는 사람이 여러 CLI 세션을 관제, 이 글은 본부장이 CLI로 회사를 굴리고 교대하는 쪽"
     },
     {
       "source": "01-agents-and-orchestration/2026-11-29-herdr-and-orca-strategy.md",
@@ -9516,6 +9733,13 @@
     },
     {
       "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
+      "target": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "type": "synergy",
+      "weight": 0.6,
+      "note": "통합 로드맵 Phase 2~4의 \"도구 하나에 묶이지 않는 두뇌\" 목표에 붙는 운영 사례"
+    },
+    {
+      "source": "01-agents-and-orchestration/2026-11-30-agent-architecture-roadmap.md",
       "target": "05-infra-and-device/2026-12-01-gcp-300-credit-and-oracle-arm64.md",
       "type": "synergy",
       "weight": 0.7,
@@ -9753,6 +9977,13 @@
       "note": "같은 '문서를 잇는 지식 그래프'지만 이쪽은 가중치·관계 타입이 없는 [[링크]] 수준 — 대체가 아니라 역할 분담"
     },
     {
+      "source": "01-agents-and-orchestration/2026-12-01-antigravity-terms-update.md",
+      "target": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "type": "guards",
+      "weight": 0.8,
+      "note": "`agy`(Neon)를 래퍼·워커로 불러도 되는지 — 2026-12-01 약관 개정 6조를 먼저 확인"
+    },
+    {
       "source": "01-agents-and-orchestration/2026-12-01-n8n-nod.md",
       "target": "00-threads-automation-inbox/2026-12-03-n8n-mcp-claude-code.md",
       "type": "depends_on",
@@ -9877,6 +10108,13 @@
       "type": "depends_on",
       "weight": 1.0,
       "note": "규칙 파일·MEMORY.md의 분량 상한 — 150줄·500줄 같은 숫자의 근거"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-16-agent-instruction-file-limits.md",
+      "target": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "`AGENTS.md` 공용화와 34,686B→21,416B 압축의 근거 — Codex의 32KB 뒤 잘림 상한과 함께 읽는다"
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-16-agent-instruction-file-limits.md",
@@ -10160,6 +10398,13 @@
     },
     {
       "source": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
+      "target": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "type": "synergy",
+      "weight": 0.7,
+      "note": "한도 소진 시 다른 모델·도구로 넘기는 두 방식 — StopFailure 훅/keep going vs 예약 실행기 폴백"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-11-30-claude-code-local-limit-switch.md",
       "target": "02-claude-code-and-mcp/2026-11-11-claude-code-modes.md",
       "type": "synergy",
       "weight": 0.7,
@@ -10241,6 +10486,13 @@
       "type": "synergy",
       "weight": 0.8,
       "note": "Playwright/Playwriter로 로그인 없이 클립 목록·태그·mp4 URL을 수집하는 구조"
+    },
+    {
+      "source": "02-claude-code-and-mcp/2026-12-12-everything-claude-code-ecc.md",
+      "target": "01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md",
+      "type": "alternative",
+      "weight": 0.3,
+      "note": "ECC는 통째로 깔는 하네스 팩, 이 글은 한 사람이 직접 굴리며 개편한 범용 하네스 사례"
     },
     {
       "source": "03-models-and-apis/2026-11-29-free-llm-compare.md",

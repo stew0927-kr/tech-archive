@@ -154,5 +154,6 @@ BMW/AWS 사례: 파이프라인에서 **검증(결정론적 회귀 테스트)이
 - 🛡️ 이 문서를 안전장치로 참조함 (0.7): [하네스는 사서 쓴다 — pstack의 실체와 '검증 스킬만 먼저 이식' 규칙](2026-12-02-harness-adoption-pstack.md) — 이식 전에 eval로 '순정보다 나은지'를 재야 한다 — 효과 주장의 안전장치
 - 🤝 이 문서와 함께 쓰기 (0.7): [멀티에이전트 오케스트레이션 — 토폴로지·조정·재개·프로토콜·팬아웃·프레임워크](2026-12-02-multi-agent-orchestration-topology.md) — 팬아웃 결과의 검증자·리듀서 설계
 - 🤝 이 문서와 함께 쓰기 (0.7): [쓰레드 리서치 인덱스 — 3갈래 13문서 + 추가 4갈래 12문서 (2026-12-02)](2026-12-02-threads-research-overview.md) — ③ 검증 계층 상세
+- 🤝 이 문서와 함께 쓰기 (0.6): [3종 AI 범용 하네스 — Claude Code·Codex·Antigravity 중 누구를 메인으로 세워도 도는 "AI 회사" 개편기](../01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md) — 같은 모델이 짜고 채점하지 않게 Codex Plus를 교차 검증 전담으로 둔 분리
 
 <!-- GRAPH_LINKS_END -->

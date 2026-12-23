@@ -147,5 +147,6 @@ relations:
 **이 문서를 참조하는 문서 (역참조)**
 
 - 🤝 이 문서와 함께 쓰기 (0.7): [기억은 지우지 말고 표시하고 감쇠시킨다 — PostgreSQL 툼스톤·반감기 신호·주입 게이트](2026-12-14-memory-lifecycle-tombstone-half-life.md) — 같은 회차의 "학습하는 기억" — 저장·폐기 규칙(이 문서)과 세션에서 배우는 루프(저 문서)가 짝
+- 🤝 이 문서와 함께 쓰기 (0.5): [3종 AI 범용 하네스 — Claude Code·Codex·Antigravity 중 누구를 메인으로 세워도 도는 "AI 회사" 개편기](../01-agents-and-orchestration/2026-12-23-three-ai-universal-harness.md) — `LESSONS.md`·`HANDOFF.md`로 세션·모델이 바뀌어도 배운 것을 이어받는 발상
 
 <!-- GRAPH_LINKS_END -->

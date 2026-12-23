@@ -116,4 +116,8 @@ relations:
 - 🤝 함께 쓰기 (0.7): [herdr · Orca 비교와 1차 전략 — 에이전트용 터미널 작업대 vs 사람용 관제 앱](2026-11-29-herdr-and-orca-strategy.md) — herdr-mcp로 agy pane에 일을 넣는 구성이 '하위 에이전트로 호출'로 허용됨
 - 🤝 함께 쓰기 (0.7): [Gemini 4 Neon / Hydrogen — Hermes 두뇌로 쓸 수 있나](../03-models-and-apis/2026-11-29-gemini-4-neon-hydrogen.md) — 구독(agy) 경로와 API 키 경로 중 어느 쪽을 쓸지 다시 나누는 근거
 
+**이 문서를 참조하는 문서 (역참조)**
+
+- 🛡️ 이 문서를 안전장치로 참조함 (0.8): [3종 AI 범용 하네스 — Claude Code·Codex·Antigravity 중 누구를 메인으로 세워도 도는 "AI 회사" 개편기](2026-12-23-three-ai-universal-harness.md) — `agy`(Neon)를 래퍼·워커로 불러도 되는지 — 2026-12-01 약관 개정 6조를 먼저 확인
+
 <!-- GRAPH_LINKS_END -->
